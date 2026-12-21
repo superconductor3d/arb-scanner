@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Paper-trading arbitrage scanner: Kalshi vs Polymarket public prices.
+No accounts, no orders, no money. Writes data.json for the website."""
+import json, re, urllib.request, datetime, math
+
+STOP = set("will the a an in on of to be by at for and or is are this that with from before after during win wins winner".split())
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "arb-scanner-paper/1.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+def tokens(s):
+    return set(w for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in STOP and len(w) > 1)
+
+def kalshi_fee(p):  # per contract, general taker rate
+    return math.ceil(0.07 * p * (1 - p) * 10000) / 10000 if 0 < p < 1 else 0
+
+def fetch_kalshi():
+    out, cursor = [], ""
+    for _ in range(6):
+        url = "https://api.elections.kalshi.com/trade-api/v2/markets?limit=1000&status=open&mve_filter=exclude"
+        if cursor: url += "&cursor=" + cursor
+        d = get(url)
+        for m in d.get("markets", []):
+            if m.get("mve_collection_ticker"): continue
+            try:
+                ya, na = float(m["yes_ask_dollars"]), float(m["no_ask_dollars"])
+            except Exception: continue
+            if not (0 < ya < 1 and 0 < na < 1): continue
+            title = (m.get("title") or "").strip()
+            sub = (m.get("yes_sub_title") or "").strip()
+            label = title + ((" — " + sub) if sub and sub.lower() not in title.lower() else "")
+            out.append({"venue": "Kalshi", "title": label, "match_text": title + " " + sub,
+                        "yes_ask": ya, "no_ask": na, "close": m.get("close_time"),
+                        "ticker": m.get("ticker"), "volume": float(m.get("volume_fp") or 0)})
+        cursor = d.get("cursor") or ""
+        if not cursor: break
+    return out
+
+def fetch_poly():
+    out = []
+    for offset in range(0, 2000, 100):
+        d = get(f"https://gamma-api.polymarket.com/markets?limit=100&offset={offset}&active=true&closed=false&order=volume24hr&ascending=false")
+        for m in d:
+            try:
+                prices = [float(x) for x in json.loads(m["outcomePrices"])]
+                yes_ask = float(m.get("bestAsk") or prices[0])
+                best_bid = float(m.get("bestBid") or prices[0])
+                no_ask = round(1 - best_bid, 4)
+            except Exception: continue
+            if not (0 < yes_ask < 1 and 0 < no_ask < 1): continue
+            out.append({"venue": "Polymarket", "title": m.get("question", ""),
+                        "match_text": m.get("question", ""), "yes_ask": yes_ask, "no_ask": no_ask,
+                        "close": m.get("endDate"), "slug": m.get("slug"),
+                        "volume": float(m.get("volume24hr") or 0)})
+    return out
+
+def main():
+    kal, poly = fetch_kalshi(), fetch_poly()
+    for m in kal + poly: m["_tok"] = tokens(m["match_text"])
+    # index polymarket by token for speed
+    idx = {}
+    for i, p in enumerate(poly):
+        for t in p["_tok"]: idx.setdefault(t, []).append(i)
+    rows = []
+    for k in kal:
+        cand = {}
+        for t in k["_tok"]:
+            for i in idx.get(t, []): cand[i] = cand.get(i, 0) + 1
+        best, best_score = None, 0
+        for i, shared in cand.items():
+            p = poly[i]
+            union = len(k["_tok"] | p["_tok"]) or 1
+            score = shared / union
+            contain = shared / max(1, min(len(k["_tok"]), len(p["_tok"])))
+            kn = set(t for t in k["_tok"] if any(c.isdigit() for c in t))
+            pn = set(t for t in p["_tok"] if any(c.isdigit() for c in t))
+            if contain < 0.85 or shared < 4 or (kn and pn and kn != pn): continue
+            if score > best_score: best, best_score = p, score
+        if not best or best_score < 0.55: continue
+        p = best
+        # Combo A: Kalshi YES + Polymarket NO ; Combo B: Polymarket YES + Kalshi NO
+        a = k["yes_ask"] + kalshi_fee(k["yes_ask"]) + p["no_ask"]
+        b = p["yes_ask"] + k["no_ask"] + kalshi_fee(k["no_ask"])
+        total, combo = (a, "Kalshi YES + Polymarket NO") if a <= b else (b, "Polymarket YES + Kalshi NO")
+        rows.append({
+            "kalshi_title": k["title"], "poly_title": p["title"], "match_score": round(best_score, 2),
+            "kalshi_yes": k["yes_ask"], "kalshi_no": k["no_ask"],
+            "poly_yes": p["yes_ask"], "poly_no": p["no_ask"],
+            "combo": combo, "total_cost": round(total, 4), "edge": round(1 - total, 4),
+            "close": k["close"], "ticker": k["ticker"], "slug": p["slug"]})
+    rows.sort(key=lambda r: -r["edge"])
+    # de-dupe same polymarket slug keeping best edge
+    seen, dedup = set(), []
+    for r in rows:
+        if r["slug"] in seen: continue
+        seen.add(r["slug"]); dedup.append(r)
+    data = {"generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "kalshi_markets": len(kal), "poly_markets": len(poly),
+            "matched": len(dedup), "arbs_found": sum(1 for r in dedup if r["edge"] > 0),
+            "rows": dedup[:60],
+            "kalshi_board": sorted(
+                ({"title": k["title"], "yes_ask": k["yes_ask"], "no_ask": k["no_ask"],
+                  "total": round(k["yes_ask"] + kalshi_fee(k["yes_ask"]) + k["no_ask"] + kalshi_fee(k["no_ask"]), 4),
+                  "ticker": k["ticker"], "close": k["close"]} for k in kal if k["volume"] > 100),
+                key=lambda r: r["total"])[:30]}
+    with open("data.json", "w") as f: json.dump(data, f, indent=1)
+    print(f"Kalshi {len(kal)} Polymarket {len(poly)} matched {len(dedup)} arbs {data['arbs_found']}")
+    for r in dedup[:5]: print(r["edge"], r["combo"], "|", r["kalshi_title"][:70], "||", r["poly_title"][:70])
+
+if __name__ == "__main__":
+    main()

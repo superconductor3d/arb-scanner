@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Arbitrage Scanner — Kalshi vs Polymarket</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#0b0f14;color:#e8eef4}
+main{max-width:900px;margin:auto;padding:18px 14px 60px}h1{font-size:26px;margin:6px 0}p{color:#a9b8c6;line-height:1.5}
+.card{background:#131a22;border:1px solid #243140;border-radius:14px;padding:14px;margin:12px 0}
+.warn{border-color:#7a5a1e;background:#211a0d;color:#f3d9a4}.good{color:#3ddc84}.bad{color:#ff7a7a}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid #243140;text-align:left;vertical-align:top}
+input,button{font-size:16px;padding:10px;border-radius:10px;border:1px solid #33465c;background:#0b0f14;color:#fff;width:100%}
+button{background:#14532d;border:0;font-weight:700;cursor:pointer}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{font-size:13px;color:#a9b8c6;display:block;margin-bottom:4px}.big{font-size:22px;font-weight:800}
+small{color:#8fa3b5}@media(max-width:640px){.grid{grid-template-columns:1fr}td,th{font-size:13px}}
+</style></head><body><main>
+<h1>Paper Arbitrage Scanner</h1>
+<p>Kalshi vs Polymarket public prices. <b>Paper only — no account, no orders, no money.</b>
+A real arbitrage = buy YES on one venue + NO on the other for <b>less than $1.00 total after fees</b>. One side pays $1.</p>
+<div class="card warn"><b>Before trusting any row:</b> both contracts must be the <i>exact same question, same date, same settlement rules</i>.
+Similar titles with different rules are not an arbitrage — that is how people lose money.</div>
+<div class="card"><div id="status">Loading latest scan…</div></div>
+
+<div class="card"><h2>Cross-venue candidates</h2><div id="rows">—</div></div>
+
+<div class="card"><h2>Arbitrage calculator</h2>
+<div class="grid">
+<div><label>YES price (cents)</label><input id="yes" type="number" value="45" min="1" max="99"></div>
+<div><label>NO price, other venue (cents)</label><input id="no" type="number" value="52" min="1" max="99"></div>
+<div><label>Contracts (each side)</label><input id="n" type="number" value="100" min="1"></div>
+<div><label>&nbsp;</label><button id="calc">Calculate</button></div>
+</div><p id="out" class="big"></p><small>Includes Kalshi taker fee estimate 0.07 × P × (1−P) on one leg. Check the live order screen for the exact fee.</small></div>
+
+<div class="card"><h2>Paper trade log (this phone only)</h2>
+<button id="logbtn">Log calculator trade as paper trade</button>
+<div id="log"></div></div>
+
+<div class="card"><h2>Closest Kalshi-only totals</h2>
+<p>YES + NO on Kalshi alone. Above $1.00 = no arbitrage, which is normal — fees and spread eat it.</p>
+<div id="board">—</div></div>
+<p><small>Data: Kalshi and Polymarket public APIs, refreshed by GitHub Actions. Prices move fast; a gap on this page may be gone in seconds. Not financial advice.</small></p>
+</main><script>
+const $=id=>document.getElementById(id), fmt=x=>'$'+Number(x).toFixed(2);
+function fee(p){return Math.ceil(0.07*p*(1-p)*10000)/10000}
+function calc(){const y=+$('yes').value/100,n=+$('no').value/100,c=+$('n').value;
+ const total=y+fee(y)+n, cost=total*c, payout=c, profit=payout-cost;
+ $('out').innerHTML=`Total per pair: ${fmt(total)} · Cost ${fmt(cost)} · Guaranteed payout ${fmt(payout)} · <span class="${profit>0?'good':'bad'}">${profit>0?'Profit':'Loss'} ${fmt(Math.abs(profit))}</span>`;
+ return {y,n,c,total,profit}}
+$('calc').onclick=calc;calc();
+function renderLog(){const log=JSON.parse(localStorage.getItem('paperArb')||'[]');
+ $('log').innerHTML=log.length?log.map(t=>`<p>${t.when} — YES ${t.y*100}¢ + NO ${t.n*100}¢ × ${t.c} → <b class="${t.profit>0?'good':'bad'}">${fmt(t.profit)}</b></p>`).join(''):'<p>No paper trades yet.</p>'}
+$('logbtn').onclick=()=>{const t=calc();const log=JSON.parse(localStorage.getItem('paperArb')||'[]');
+ log.unshift({...t,when:new Date().toLocaleString()});localStorage.setItem('paperArb',JSON.stringify(log.slice(0,50)));renderLog()};
+renderLog();
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ $('status').innerHTML=`Last scan: <b>${new Date(d.generated_at).toLocaleString()}</b><br>Kalshi markets checked: ${d.kalshi_markets} · Polymarket: ${d.poly_markets} · Strict matches: ${d.matched} · Candidates under $1: <b>${d.arbs_found}</b>`;
+ $('rows').innerHTML=d.rows.length?`<table><tr><th>Match</th><th>Combo</th><th>Total</th><th>Edge</th></tr>${d.rows.map(r=>`<tr><td><b>Kalshi:</b> ${r.kalshi_title}<br><b>Polymarket:</b> ${r.poly_title}<br><small>match score ${r.match_score} — verify rules match exactly</small></td><td>${r.combo}<br><small>K YES ${r.kalshi_yes} / NO ${r.kalshi_no}<br>P YES ${r.poly_yes} / NO ${r.poly_no}</small></td><td>${fmt(r.total_cost)}</td><td class="${r.edge>0?'good':'bad'}">${fmt(r.edge)}</td></tr>`).join('')}</table>`:'<p>No strict cross-venue matches right now. That is normal — real gaps are rare and small.</p>';
+ $('board').innerHTML=`<table><tr><th>Kalshi market</th><th>YES</th><th>NO</th><th>Total+fees</th></tr>${d.kalshi_board.slice(0,15).map(r=>`<tr><td>${r.title}</td><td>${r.yes_ask}</td><td>${r.no_ask}</td><td>${fmt(r.total)}</td></tr>`).join('')}</table>`;
+}).catch(e=>{$('status').textContent='Could not load data.json — scan may still be running.'});
+</script></body></html>
