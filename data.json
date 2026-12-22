@@ -1,281 +1,266 @@
 {
- "generated_at": "2026-12-21T22:27:36.881191+00:00",
- "kalshi_markets": 5548,
- "poly_markets": 1923,
- "matched": 2,
- "arbs_found": 2,
+ "generated_at": "2026-12-22T07:08:35.862412+00:00",
+ "kalshi_markets": 5299,
+ "poly_markets": 1978,
+ "matched": 1,
+ "arbs_found": 1,
  "rows": [
   {
-   "kalshi_title": "Will Marco Rubio announce a 2028 presidential run first?",
-   "poly_title": "Will Marco Rubio announce a presidential run before 2028?",
-   "match_score": 0.86,
-   "kalshi_yes": 0.36,
-   "kalshi_no": 0.74,
-   "poly_yes": 0.49,
-   "poly_no": 0.54,
+   "kalshi_title": "Anthony Richardson Sr.: 4+ passing touchdowns (Protected)",
+   "poly_title": "Anthony Richardson Sr.: Passing Touchdowns O/U 3.5",
+   "match_score": 0.83,
+   "kalshi_yes": 0.09,
+   "kalshi_no": 0.98,
+   "poly_yes": 0.89,
+   "poly_no": 0.555,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 0.9162,
-   "edge": 0.0838,
-   "close": "2028-11-07T04:59:00Z",
-   "ticker": "KXVANCERUBIOFIRST-28NOV07-MRUB",
-   "slug": "will-marco-rubio-announce-a-presidential-run-before-2028-20260803143241646"
-  },
-  {
-   "kalshi_title": "Will JD Vance announce a 2028 presidential run first?",
-   "poly_title": "Will J.D. Vance announce a presidential run before 2028?",
-   "match_score": 0.71,
-   "kalshi_yes": 0.7,
-   "kalshi_no": 0.4,
-   "poly_yes": 0.732,
-   "poly_no": 0.273,
-   "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 0.9878,
-   "edge": 0.0122,
-   "close": "2028-11-07T04:59:00Z",
-   "ticker": "KXVANCERUBIOFIRST-28NOV07-JVAN",
-   "slug": "will-jptdpt-vance-announce-a-presidential-run-before-2028-20260803143241645"
+   "total_cost": 0.6508,
+   "edge": 0.3492,
+   "close": "2026-12-28T21:30:00Z",
+   "ticker": "KXNFLPASSTDSPROT-26DEC26CININD-INDARICHARDSON5-4",
+   "slug": "nfl-cin-ind-2026-12-27-ptd-anthony-richardson-sr-3pt5"
   }
  ],
  "kalshi_board": [
   {
-   "title": "Will the temp in Coastal Los Angeles be above 61.99\u00b0 on Dec 21, 2026 at 6pm EST? \u2014 62\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXTEMPLAXHS-26DEC2118-T61.99",
-   "close": "2026-12-21T23:00:00Z"
-  },
-  {
-   "title": "Will the temp in New York City be above 44.99\u00b0 on Dec 21, 2026 at 6pm EST? \u2014 45\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXTEMPNYCHS-26DEC2118-T44.99",
-   "close": "2026-12-21T23:00:00Z"
-  },
-  {
-   "title": "Will the temp in Miami be above 73.99\u00b0 on Dec 21, 2026 at 6pm EST? \u2014 74\u00b0 or above",
+   "title": "Will the temp in Chicago Metro Area be above 47.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 48\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXTEMPMIAH-26DEC2118-T73.99",
-   "close": "2026-12-21T23:00:00Z"
+   "ticker": "KXTEMPCHIHS-26DEC2203-T47.99",
+   "close": "2026-12-22T08:00:00Z"
   },
   {
-   "title": "Porto wins by more than 3.5 goals?",
+   "title": "Shai Gilgeous-Alexander: Triple Double",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXLIGAPORTUGALSPREAD-26DEC21FAMFCP-FCP4",
-   "close": "2026-12-23T20:45:00Z"
+   "ticker": "KXNBA3D-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2",
+   "close": "2026-12-25T01:00:00Z"
   },
   {
-   "title": "Texas St. wins by over 48.5 points",
+   "title": "Dohnte Meyers: 2+ touchdowns",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNFLTD-26DEC26CININD-CINDMEYERS81-2",
+   "close": "2026-12-28T21:30:00Z"
+  },
+  {
+   "title": "Will BTC\u2019s trimmed mean be below $44,700.00 before 3 AM EST?",
+   "yes_ask": 0.98,
+   "no_ask": 0.03,
+   "total": 1.0135,
+   "ticker": "KXBTCMINH-BTC-26DEC2203-4470000",
+   "close": "2026-12-22T08:00:00Z"
+  },
+  {
+   "title": "Shai Gilgeous-Alexander: Triple Double",
    "yes_ask": 0.03,
    "no_ask": 0.98,
    "total": 1.0135,
-   "ticker": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST49",
-   "close": "2026-12-23T19:30:00Z"
+   "ticker": "KXNBA3DPROT-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2",
+   "close": "2026-12-25T01:00:00Z"
   },
   {
-   "title": "Conor Garland: First Goalscorer",
-   "yes_ask": 0.03,
-   "no_ask": 0.98,
-   "total": 1.0135,
-   "ticker": "KXNHLFIRSTGOAL-26DEC21CBJPHI-CBJCGARLAND83",
-   "close": "2026-12-24T00:00:00Z"
-  },
-  {
-   "title": "Will over 4.5 goals be scored? \u2014 Over 4.5 goals scored",
+   "title": "Will the temp in New York City be above 35.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 36\u00b0 or above",
    "yes_ask": 0.04,
    "no_ask": 0.97,
    "total": 1.0148,
-   "ticker": "KXEGYPLTOTAL-26DEC22GHAMOK-5",
-   "close": "2026-12-24T18:00:00Z"
+   "ticker": "KXTEMPNYCHS-26DEC2203-T35.99",
+   "close": "2026-12-22T08:00:00Z"
   },
   {
-   "title": "Arsenal (Alicia) wins",
+   "title": "Full Game: Over 197.5 points scored",
+   "yes_ask": 0.97,
+   "no_ask": 0.04,
+   "total": 1.0148,
+   "ticker": "KXNBATOTAL-26DEC22DALGSW-198",
+   "close": "2026-12-25T03:30:00Z"
+  },
+  {
+   "title": "Full Game: Over 190.5 points scored",
+   "yes_ask": 0.97,
+   "no_ask": 0.04,
+   "total": 1.0148,
+   "ticker": "KXNBATOTAL-26DEC22TORWAS-191",
+   "close": "2026-12-25T00:00:00Z"
+  },
+  {
+   "title": "Tennessee Tech wins by over 35.5 points",
+   "yes_ask": 0.04,
+   "no_ask": 0.97,
+   "total": 1.0148,
+   "ticker": "KXNCAAMBSPREAD-26DEC22MERTNTC-TNTC36",
+   "close": "2026-12-25T00:30:00Z"
+  },
+  {
+   "title": "Indiana Pacers (Tatum) wins",
+   "yes_ask": 0.96,
+   "no_ask": 0.05,
+   "total": 1.0161,
+   "ticker": "KXEBASKETBALLGAME-26DEC220152TATUCONO-TATU",
+   "close": "2027-01-05T06:52:00Z"
+  },
+  {
+   "title": "New Orleans Pelicans (Conor) wins",
    "yes_ask": 0.05,
    "no_ask": 0.96,
    "total": 1.0161,
-   "ticker": "KXESOCCERGAME-26DEC211721NICOALIC-ALIC",
-   "close": "2027-01-04T22:21:00Z"
+   "ticker": "KXEBASKETBALLGAME-26DEC220152TATUCONO-CONO",
+   "close": "2027-01-05T06:52:00Z"
   },
   {
-   "title": "VMI wins the 1st half by over 1.5 points \u2014 VMI wins by over 1.5 points",
-   "yes_ask": 0.05,
-   "no_ask": 0.96,
-   "total": 1.0161,
-   "ticker": "KXNCAAMB1HSPREAD-26DEC21VMIVT-VMI2",
-   "close": "2026-12-23T23:00:00Z"
+   "title": "John Collins: 4+ assists",
+   "yes_ask": 0.07,
+   "no_ask": 0.94,
+   "total": 1.0186,
+   "ticker": "KXNBAAST-26DEC22DETOKC-DETJCOLLINS20-4",
+   "close": "2026-12-25T01:00:00Z"
   },
   {
-   "title": "Will the temp in Chicago Metro Area be above 39.99\u00b0 on Dec 21, 2026 at 6pm EST? \u2014 40\u00b0 or above",
-   "yes_ask": 0.95,
-   "no_ask": 0.06,
-   "total": 1.0174,
-   "ticker": "KXTEMPCHIHS-26DEC2118-T39.99",
-   "close": "2026-12-21T23:00:00Z"
-  },
-  {
-   "title": "Vanderbilt wins by over 6.5 points",
-   "yes_ask": 0.95,
-   "no_ask": 0.06,
-   "total": 1.0174,
-   "ticker": "KXNCAAMBSPREAD-26DEC21MILWVAN-VAN7",
-   "close": "2026-12-23T22:00:00Z"
-  },
-  {
-   "title": "Keaton Wagler: 8+ assists",
-   "yes_ask": 0.08,
-   "no_ask": 0.93,
-   "total": 1.0198,
-   "ticker": "KXNBAAST-26DEC21DENLAC-LACKWAGLER1-8",
-   "close": "2026-12-24T03:30:00Z"
-  },
-  {
-   "title": "Texas St. wins by over 45.5 points",
+   "title": "1st Quarter: Over 65.5 points scored",
    "yes_ask": 0.09,
    "no_ask": 0.92,
    "total": 1.021,
-   "ticker": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST46",
-   "close": "2026-12-23T19:30:00Z"
+   "ticker": "KXNBA1QTOTAL-26DEC22TORWAS-66",
+   "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Stephon Castle player points escalator",
-   "yes_ask": 0.1139,
-   "no_ask": 0.8944,
-   "total": 1.0221,
-   "ticker": "KXNBAESCALATORPTS-26DEC21MILSAS-SASSCASTLE5",
-   "close": "2026-12-24T01:00:00Z"
+   "title": "Anthony Davis: 16+ rebounds",
+   "yes_ask": 0.11,
+   "no_ask": 0.9,
+   "total": 1.0232,
+   "ticker": "KXNBAREB-26DEC22TORWAS-WASADAVIS23-16",
+   "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Anthropic market share this week (OpenRouter) \u2014 Above 6.9%",
-   "yes_ask": 0.1,
-   "no_ask": 0.91,
-   "total": 1.0222,
-   "ticker": "KXANTHSHARE-26DEC28-6.9",
-   "close": "2027-01-03T15:00:00Z"
-  },
-  {
-   "title": "Will the temp in Chicago Metro Area be above 41.99\u00b0 on Dec 21, 2026 at 6pm EST? \u2014 42\u00b0 or above",
-   "yes_ask": 0.03,
-   "no_ask": 0.99,
-   "total": 1.0228,
-   "ticker": "KXTEMPCHIHS-26DEC2118-T41.99",
-   "close": "2026-12-21T23:00:00Z"
-  },
-  {
-   "title": "Kyle Monangai: 3+ touchdowns",
-   "yes_ask": 0.03,
-   "no_ask": 0.99,
-   "total": 1.0228,
-   "ticker": "KXNFLTD-26DEC25GBCHI-CHIKMONANGAI25-3",
-   "close": "2026-12-27T18:00:00Z"
-  },
-  {
-   "title": "Vanderbilt wins the 1st half by over 1.5 points \u2014 Vanderbilt wins by over 1.5 points",
+   "title": "Full Game: Over 200.5 points scored",
    "yes_ask": 0.9,
    "no_ask": 0.11,
    "total": 1.0232,
-   "ticker": "KXNCAAMB1HSPREAD-26DEC21MILWVAN-VAN2",
-   "close": "2026-12-23T22:00:00Z"
+   "ticker": "KXNBATOTAL-26DEC22TORWAS-201",
+   "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Will over 9.5 goals be scored? \u2014 Over 9.5 goals scored",
-   "yes_ask": 0.04,
-   "no_ask": 0.98,
-   "total": 1.0241,
-   "ticker": "KXLIGAPORTUGALTOTAL-26DEC21FAMFCP-10",
-   "close": "2026-12-23T20:45:00Z"
+   "title": "Full Game: Over 207.5 points scored",
+   "yes_ask": 0.89,
+   "no_ask": 0.12,
+   "total": 1.0243,
+   "ticker": "KXNBATOTAL-26DEC22DALGSW-208",
+   "close": "2026-12-25T03:30:00Z"
   },
   {
-   "title": "Will the temp in New York City be above 46.99\u00b0 on Dec 21, 2026 at 6pm EST? \u2014 47\u00b0 or above",
+   "title": "Manchester Utd (Adri) wins",
    "yes_ask": 0.13,
    "no_ask": 0.88,
    "total": 1.0254,
-   "ticker": "KXTEMPNYCHS-26DEC2118-T46.99",
-   "close": "2026-12-21T23:00:00Z"
+   "ticker": "KXESOCCERGAME-26DEC220203ADRIROSE-ADRI",
+   "close": "2027-01-05T07:03:00Z"
   },
   {
-   "title": "Texas St. wins by over 42.5 points",
-   "yes_ask": 0.13,
-   "no_ask": 0.88,
-   "total": 1.0254,
-   "ticker": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST43",
-   "close": "2026-12-23T19:30:00Z"
-  },
-  {
-   "title": "Ryan Rollins: 25+ points",
-   "yes_ask": 0.13,
-   "no_ask": 0.88,
-   "total": 1.0254,
-   "ticker": "KXNBAPTS-26DEC21MILSAS-MILRROLLINS13-25",
-   "close": "2026-12-24T01:00:00Z"
-  },
-  {
-   "title": "Julian Champagnie: 6+ threes",
-   "yes_ask": 0.13,
-   "no_ask": 0.88,
-   "total": 1.0254,
-   "ticker": "KXNBA3PT-26DEC21MILSAS-SASJCHAMPAGNIE30-6",
-   "close": "2026-12-24T01:00:00Z"
-  },
-  {
-   "title": "Over 3.5 1H goals scored",
+   "title": "Collin Murray-Boyles: 6+ assists",
    "yes_ask": 0.05,
    "no_ask": 0.97,
    "total": 1.0255,
-   "ticker": "KXEFLL11HTOTAL-26DEC22MATLEY-4",
-   "close": "2026-12-24T19:45:00Z"
+   "ticker": "KXNBAAST-26DEC22TORWAS-TORCMURRAYBOYLES30-6",
+   "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Milwaukee wins the 1st half by over 2.5 points \u2014 Milwaukee wins by over 2.5 points",
-   "yes_ask": 0.05,
-   "no_ask": 0.97,
-   "total": 1.0255,
-   "ticker": "KXNCAAMB1HSPREAD-26DEC21MILWVAN-MILW3",
-   "close": "2026-12-23T22:00:00Z"
-  },
-  {
-   "title": "Will over 8.5 goals be scored? \u2014 Over 8.5 goals scored",
+   "title": "Game ends in a tie",
    "yes_ask": 0.14,
    "no_ask": 0.87,
    "total": 1.0265,
-   "ticker": "KXLIGAPORTUGALTOTAL-26DEC21FAMFCP-9",
-   "close": "2026-12-23T20:45:00Z"
+   "ticker": "KXESOCCERGAME-26DEC220218NAZAFRAN-TIE",
+   "close": "2027-01-05T07:18:00Z"
   },
   {
-   "title": "1st Half: Over 54.5 points scored",
-   "yes_ask": 0.87,
-   "no_ask": 0.14,
+   "title": "1st Quarter: Over 63.5 points scored",
+   "yes_ask": 0.14,
+   "no_ask": 0.87,
    "total": 1.0265,
-   "ticker": "KXNCAAMB1HTOTAL-26DEC21CBUPUR-55",
-   "close": "2026-12-23T23:00:00Z"
+   "ticker": "KXNBA1QTOTAL-26DEC22TORWAS-64",
+   "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Stephon Castle: Triple Double",
-   "yes_ask": 0.06,
-   "no_ask": 0.96,
-   "total": 1.0267,
-   "ticker": "KXNBA3DPROT-26DEC21MILSAS-SASSCASTLE5",
-   "close": "2026-12-24T01:00:00Z"
-  },
-  {
-   "title": "Stephon Castle: Triple Double",
-   "yes_ask": 0.06,
-   "no_ask": 0.96,
-   "total": 1.0267,
-   "ticker": "KXNBA3D-26DEC21MILSAS-SASSCASTLE5",
-   "close": "2026-12-24T01:00:00Z"
-  },
-  {
-   "title": "Derik Queen: 30+ combined points, rebounds, and assists",
+   "title": "Washington wins by 1 to 5 points \u2014 Washington wins by 1-5 points",
    "yes_ask": 0.15,
    "no_ask": 0.86,
    "total": 1.0275,
-   "ticker": "KXNBAPRA-26DEC21MEMNOP-NOPDQUEEN22-30",
-   "close": "2026-12-24T01:00:00Z"
+   "ticker": "KXNBAWINMARGIN-26DEC22TORWAS-WAS1TO5",
+   "close": "2026-12-25T00:00:00Z"
+  },
+  {
+   "title": "San Francisco wins",
+   "yes_ask": 0.85,
+   "no_ask": 0.16,
+   "total": 1.0285,
+   "ticker": "KXNFLGAME-27JAN03PHISF-SF",
+   "close": "2027-01-06T01:20:00Z"
+  },
+  {
+   "title": "Philadelphia wins",
+   "yes_ask": 0.16,
+   "no_ask": 0.85,
+   "total": 1.0285,
+   "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
+   "close": "2027-01-06T01:20:00Z"
+  },
+  {
+   "title": "Alex Sarr: 20+ points",
+   "yes_ask": 0.08,
+   "no_ask": 0.94,
+   "total": 1.0292,
+   "ticker": "KXNBAPTS-26DEC22TORWAS-WASASARR20-20",
+   "close": "2026-12-25T00:00:00Z"
+  },
+  {
+   "title": "Full Game: Over 193.5 points scored",
+   "yes_ask": 0.94,
+   "no_ask": 0.08,
+   "total": 1.0292,
+   "ticker": "KXNBATOTAL-26DEC22DETOKC-194",
+   "close": "2026-12-25T01:00:00Z"
+  },
+  {
+   "title": "Dallas wins by over 16.5 points",
+   "yes_ask": 0.09,
+   "no_ask": 0.93,
+   "total": 1.0304,
+   "ticker": "KXNBASPREAD-26DEC22DALGSW-DAL17",
+   "close": "2026-12-25T03:30:00Z"
+  },
+  {
+   "title": "Will there be over 3.5 2Q points scored? \u2014 Over 3.5 points",
+   "yes_ask": 0.92,
+   "no_ask": 0.1,
+   "total": 1.0316,
+   "ticker": "KXNFL2QTOTAL-26DEC26WASMIN-4",
+   "close": "2026-12-29T01:00:00Z"
+  },
+  {
+   "title": "Collin Murray-Boyles: 4+ assists",
+   "yes_ask": 0.2,
+   "no_ask": 0.81,
+   "total": 1.0321,
+   "ticker": "KXNBAAST-26DEC22TORWAS-TORCMURRAYBOYLES30-4",
+   "close": "2026-12-25T00:00:00Z"
+  },
+  {
+   "title": "Game ends in a tie",
+   "yes_ask": 0.2,
+   "no_ask": 0.81,
+   "total": 1.0321,
+   "ticker": "KXESOCCERGAME-26DEC220203ADRIROSE-TIE",
+   "close": "2027-01-05T07:03:00Z"
+  },
+  {
+   "title": "1st Quarter: Over 61.5 points scored",
+   "yes_ask": 0.2,
+   "no_ask": 0.81,
+   "total": 1.0321,
+   "ticker": "KXNBA1QTOTAL-26DEC22TORWAS-62",
+   "close": "2026-12-25T00:00:00Z"
   }
  ]
 }
