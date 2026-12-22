@@ -89,6 +89,7 @@ def main():
             "kalshi_yes": k["yes_ask"], "kalshi_no": k["no_ask"],
             "poly_yes": p["yes_ask"], "poly_no": p["no_ask"],
             "combo": combo, "total_cost": round(total, 4), "edge": round(1 - total, 4),
+            "verdict": ("CHECK RULES" if (1-total) >= 0.02 and best_score >= 0.9 else "not proven"),
             "close": k["close"], "ticker": k["ticker"], "slug": p["slug"]})
     rows.sort(key=lambda r: -r["edge"])
     # de-dupe same polymarket slug keeping best edge
@@ -98,7 +99,7 @@ def main():
         seen.add(r["slug"]); dedup.append(r)
     data = {"generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
             "kalshi_markets": len(kal), "poly_markets": len(poly),
-            "matched": len(dedup), "arbs_found": sum(1 for r in dedup if r["edge"] > 0),
+            "matched": len(dedup), "arbs_found": sum(1 for r in dedup if r["verdict"] == "CHECK RULES"),
             "rows": dedup[:60],
             "kalshi_board": sorted(
                 ({"title": k["title"], "yes_ask": k["yes_ask"], "no_ask": k["no_ask"],
