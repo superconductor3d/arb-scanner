@@ -144,7 +144,7 @@ def main():
         if not cursor: break
     event_arbs.sort(key=lambda r:-r["edge"])
     # Crypto cross-exchange: same coin, buy at lowest ask, sell at highest bid.
-    # Public tickers only. Net edge subtracts 0.6% round-trip fee/spread buffer.
+    # Public tickers only. Net edge subtracts 2.0% round-trip fees (Coinbase/Gemini taker + transfer).
     crypto=[]
     coins=["BTC","ETH","SOL","XRP","DOGE","ADA","LTC","LINK","AVAX","DOT"]
     quotes={c:[] for c in coins}
@@ -169,7 +169,7 @@ def main():
     for c,qs in quotes.items():
         if len(qs)<2: continue
         buy=min(qs,key=lambda x:x["ask"]); sell=max(qs,key=lambda x:x["bid"])
-        gross=(sell["bid"]-buy["ask"])/buy["ask"]; net=gross-0.006
+        gross=(sell["bid"]-buy["ask"])/buy["ask"]; net=gross-0.020
         crypto.append({"coin":c,"buy_venue":buy["venue"],"buy_ask":buy["ask"],
           "sell_venue":sell["venue"],"sell_bid":sell["bid"],"gross_pct":round(gross*100,3),
           "net_pct":round(net*100,3),"venues":len(qs),
