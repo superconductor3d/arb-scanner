@@ -43,6 +43,9 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 5px;b
 <div id="rows">Loading…</div>
 <p><small>Only “CHECK RULES” with 2¢ or more edge is worth a look. “Not proven” means the wording differs — do not trade it.</small></p></section>
 
+<section class="card"><h2>Kalshi multi-outcome deals</h2>
+<p>Some Kalshi events have many outcomes and exactly one wins. If buying YES on <b>every</b> outcome costs under $1 total, profit is locked — no second site needed.</p>
+<div id="events">Loading…</div></section>
 <section id="how" class="card"><h2>How it works — 3 steps</h2>
 <div class="step"><div class="num">1</div><p><b>Buy YES on one site.</b><br>Example: YES costs 45¢ on Kalshi.</p></div>
 <div class="step"><div class="num">2</div><p><b>Buy NO on the other site.</b><br>Example: NO costs 50¢ on Polymarket.</p></div>
@@ -101,6 +104,12 @@ function render(d){
  $('verdict').innerHTML=ok.length?`<span class="good">${ok.length} deal${ok.length>1?'s':''} worth checking</span>`:'No proven deal right now';
  $('status').innerHTML=`That is normal — real gaps are rare.<br>Last scan <b>${new Date(d.generated_at).toLocaleString()}</b><br>Checked ${d.kalshi_markets.toLocaleString()} Kalshi + ${d.poly_markets.toLocaleString()} Polymarket markets · ${d.matched} close matches`;
  renderRows();
+ $('events').innerHTML=(d.event_arbs&&d.event_arbs.length)?d.event_arbs.map(r=>`<div class="cand">
+  <span class="tag ${r.verdict==='CHECK RULES'?'ok':''}">${r.verdict}</span>
+  <p><b>${r.outcomes} outcomes</b> · buy YES on all of them<br>${r.titles.join('<br>')}</p>
+  <p class="price">Pay ${fmt(r.total_cost)} → get $1.00<br><span class="${r.edge>0?'good':'bad'}">Edge ${cent(Math.max(r.edge,0))} per set</span></p>
+  <small>Verify the event is mutually exclusive and complete before any trade.</small></div>`).join('')
+  :'<p>No multi-outcome deal under $1.02 right now. That is normal.</p>';
  $('board').innerHTML=`<table><tr><th>Market</th><th>YES</th><th>NO</th><th>Total</th></tr>${d.kalshi_board.slice(0,15).map(r=>`<tr><td>${r.title}</td><td>${cent(r.yes_ask)}</td><td>${cent(r.no_ask)}</td><td>${fmt(r.total)}</td></tr>`).join('')}</table>`;
 }
 $('refresh').onclick=load;load();setInterval(load,60000);

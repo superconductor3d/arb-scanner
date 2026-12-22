@@ -33,7 +33,7 @@ def fetch_kalshi():
             label = title + ((" — " + sub) if sub and sub.lower() not in title.lower() else "")
             out.append({"venue": "Kalshi", "title": label, "match_text": title + " " + sub,
                         "yes_ask": ya, "no_ask": na, "close": m.get("close_time"),
-                        "ticker": m.get("ticker"), "volume": float(m.get("volume_fp") or 0), "liquidity": float(m.get("liquidity_dollars") or 0)})
+                        "ticker": m.get("ticker"), "event": m.get("event_ticker"), "volume": float(m.get("volume_fp") or 0), "liquidity": float(m.get("liquidity_dollars") or 0)})
         cursor = d.get("cursor") or ""
         if not cursor: break
     return out
@@ -106,10 +106,37 @@ def main():
     for r in rows:
         if r["slug"] in seen: continue
         seen.add(r["slug"]); dedup.append(r)
+    # Kalshi multi-outcome: only events Kalshi flags mutually_exclusive, using
+    # the event's own nested market list (complete outcome set). Exactly one
+    # YES pays $1, so buying YES on every outcome under $1 after fees is locked.
+    event_arbs=[]; cursor=""
+    for _ in range(12):
+        url="https://api.elections.kalshi.com/trade-api/v2/events?limit=200&status=open&with_nested_markets=true"
+        if cursor: url+="&cursor="+cursor
+        try: d=get(url)
+        except Exception: break
+        for e in d.get("events",[]):
+            if not e.get("mutually_exclusive"): continue
+            ms=[m for m in e.get("markets",[]) if m.get("status") in ("active","open",None)]
+            asks=[]
+            for m in ms:
+                try: asks.append(float(m["yes_ask_dollars"]))
+                except Exception: asks=[]
+                if not asks or not (0<asks[-1]<1): asks=[];break
+            if len(asks)<3 or len(asks)>40: continue
+            total=sum(a+kalshi_fee(a) for a in asks)
+            if total<1.02:
+                event_arbs.append({"event":e.get("event_ticker"),"title":e.get("title"),
+                  "outcomes":len(asks),"total_cost":round(total,4),"edge":round(1-total,4),
+                  "titles":[(m.get("yes_sub_title") or m.get("title") or "") for m in ms][:15],
+                  "verdict":("CHECK RULES" if total<=0.98 and any(any(w in (m.get("yes_sub_title") or "").lower() for w in ("other","field","none","someone else")) for m in ms) else "not proven — outcome list may be incomplete")})
+        cursor=d.get("cursor") or ""
+        if not cursor: break
+    event_arbs.sort(key=lambda r:-r["edge"])
     data = {"generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
             "kalshi_markets": len(kal), "poly_markets": len(poly),
             "matched": len(dedup), "arbs_found": sum(1 for r in dedup if r["verdict"] == "CHECK RULES"),
-            "rows": dedup[:60],
+            "rows": dedup[:60], "event_arbs": event_arbs[:20],
             "kalshi_board": sorted(
                 ({"title": k["title"], "yes_ask": k["yes_ask"], "no_ask": k["no_ask"],
                   "total": round(k["yes_ask"] + kalshi_fee(k["yes_ask"]) + k["no_ask"] + kalshi_fee(k["no_ask"]), 4),
