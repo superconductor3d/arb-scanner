@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T07:08:35.862412+00:00",
- "kalshi_markets": 5299,
- "poly_markets": 1978,
+ "generated_at": "2026-12-22T07:51:18.962099+00:00",
+ "kalshi_markets": 5274,
+ "poly_markets": 1980,
  "matched": 1,
- "arbs_found": 1,
+ "arbs_found": 0,
  "rows": [
   {
    "kalshi_title": "Anthony Richardson Sr.: 4+ passing touchdowns (Protected)",
@@ -16,6 +16,7 @@
    "combo": "Kalshi YES + Polymarket NO",
    "total_cost": 0.6508,
    "edge": 0.3492,
+   "verdict": "not proven",
    "close": "2026-12-28T21:30:00Z",
    "ticker": "KXNFLPASSTDSPROT-26DEC26CININD-INDARICHARDSON5-4",
    "slug": "nfl-cin-ind-2026-12-27-ptd-anthony-richardson-sr-3pt5"
@@ -23,11 +24,11 @@
  ],
  "kalshi_board": [
   {
-   "title": "Will the temp in Chicago Metro Area be above 47.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 48\u00b0 or above",
+   "title": "Will the temp in Chicago Metro Area be above 46.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 47\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXTEMPCHIHS-26DEC2203-T47.99",
+   "ticker": "KXTEMPCHIHS-26DEC2203-T46.99",
    "close": "2026-12-22T08:00:00Z"
   },
   {
@@ -45,30 +46,6 @@
    "total": 1.0121,
    "ticker": "KXNFLTD-26DEC26CININD-CINDMEYERS81-2",
    "close": "2026-12-28T21:30:00Z"
-  },
-  {
-   "title": "Will BTC\u2019s trimmed mean be below $44,700.00 before 3 AM EST?",
-   "yes_ask": 0.98,
-   "no_ask": 0.03,
-   "total": 1.0135,
-   "ticker": "KXBTCMINH-BTC-26DEC2203-4470000",
-   "close": "2026-12-22T08:00:00Z"
-  },
-  {
-   "title": "Shai Gilgeous-Alexander: Triple Double",
-   "yes_ask": 0.03,
-   "no_ask": 0.98,
-   "total": 1.0135,
-   "ticker": "KXNBA3DPROT-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2",
-   "close": "2026-12-25T01:00:00Z"
-  },
-  {
-   "title": "Will the temp in New York City be above 35.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 36\u00b0 or above",
-   "yes_ask": 0.04,
-   "no_ask": 0.97,
-   "total": 1.0148,
-   "ticker": "KXTEMPNYCHS-26DEC2203-T35.99",
-   "close": "2026-12-22T08:00:00Z"
   },
   {
    "title": "Full Game: Over 197.5 points scored",
@@ -95,28 +72,28 @@
    "close": "2026-12-25T00:30:00Z"
   },
   {
-   "title": "Indiana Pacers (Tatum) wins",
-   "yes_ask": 0.96,
-   "no_ask": 0.05,
-   "total": 1.0161,
-   "ticker": "KXEBASKETBALLGAME-26DEC220152TATUCONO-TATU",
-   "close": "2027-01-05T06:52:00Z"
+   "title": "Will the temp in Miami be above 73.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 74\u00b0 or above",
+   "yes_ask": 0.95,
+   "no_ask": 0.06,
+   "total": 1.0174,
+   "ticker": "KXTEMPMIAH-26DEC2203-T73.99",
+   "close": "2026-12-22T08:00:00Z"
   },
   {
-   "title": "New Orleans Pelicans (Conor) wins",
-   "yes_ask": 0.05,
-   "no_ask": 0.96,
-   "total": 1.0161,
-   "ticker": "KXEBASKETBALLGAME-26DEC220152TATUCONO-CONO",
-   "close": "2027-01-05T06:52:00Z"
-  },
-  {
-   "title": "John Collins: 4+ assists",
-   "yes_ask": 0.07,
-   "no_ask": 0.94,
+   "title": "Will the gold close price be above 3589.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3589.99",
+   "yes_ask": 0.94,
+   "no_ask": 0.07,
    "total": 1.0186,
-   "ticker": "KXNBAAST-26DEC22DETOKC-DETJCOLLINS20-4",
-   "close": "2026-12-25T01:00:00Z"
+   "ticker": "KXGOLDH-26DEC2203-T3589.99",
+   "close": "2026-12-22T08:00:00Z"
+  },
+  {
+   "title": "Will there be over 3.5 2Q points scored? \u2014 Over 3.5 points",
+   "yes_ask": 0.92,
+   "no_ask": 0.09,
+   "total": 1.021,
+   "ticker": "KXNFL2QTOTAL-26DEC26WASMIN-4",
+   "close": "2026-12-29T01:00:00Z"
   },
   {
    "title": "1st Quarter: Over 65.5 points scored",
@@ -127,6 +104,30 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
+   "title": "Will the temp in New York City be above 33.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 34\u00b0 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.03,
+   "total": 1.0228,
+   "ticker": "KXTEMPNYCHS-26DEC2203-T33.99",
+   "close": "2026-12-22T08:00:00Z"
+  },
+  {
+   "title": "Will the temp in Miami be above 74.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 75\u00b0 or above",
+   "yes_ask": 0.03,
+   "no_ask": 0.99,
+   "total": 1.0228,
+   "ticker": "KXTEMPMIAH-26DEC2203-T74.99",
+   "close": "2026-12-22T08:00:00Z"
+  },
+  {
+   "title": "Shai Gilgeous-Alexander: Triple Double",
+   "yes_ask": 0.03,
+   "no_ask": 0.99,
+   "total": 1.0228,
+   "ticker": "KXNBA3DPROT-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2",
+   "close": "2026-12-25T01:00:00Z"
+  },
+  {
    "title": "Anthony Davis: 16+ rebounds",
    "yes_ask": 0.11,
    "no_ask": 0.9,
@@ -135,12 +136,28 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Full Game: Over 200.5 points scored",
-   "yes_ask": 0.9,
-   "no_ask": 0.11,
+   "title": "Manchester Utd (Adri) wins",
+   "yes_ask": 0.11,
+   "no_ask": 0.9,
    "total": 1.0232,
-   "ticker": "KXNBATOTAL-26DEC22TORWAS-201",
-   "close": "2026-12-25T00:00:00Z"
+   "ticker": "KXESOCCERGAME-26DEC220245ADRIROSE-ADRI",
+   "close": "2027-01-05T07:45:00Z"
+  },
+  {
+   "title": "Will the gold close price be above 3587.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3587.99",
+   "yes_ask": 0.98,
+   "no_ask": 0.04,
+   "total": 1.0241,
+   "ticker": "KXGOLDH-26DEC2203-T3587.99",
+   "close": "2026-12-22T08:00:00Z"
+  },
+  {
+   "title": "Will the temp in Coastal Los Angeles be above 53.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 54\u00b0 or above",
+   "yes_ask": 0.98,
+   "no_ask": 0.04,
+   "total": 1.0241,
+   "ticker": "KXTEMPLAXHS-26DEC2203-T53.99",
+   "close": "2026-12-22T08:00:00Z"
   },
   {
    "title": "Full Game: Over 207.5 points scored",
@@ -151,14 +168,6 @@
    "close": "2026-12-25T03:30:00Z"
   },
   {
-   "title": "Manchester Utd (Adri) wins",
-   "yes_ask": 0.13,
-   "no_ask": 0.88,
-   "total": 1.0254,
-   "ticker": "KXESOCCERGAME-26DEC220203ADRIROSE-ADRI",
-   "close": "2027-01-05T07:03:00Z"
-  },
-  {
    "title": "Collin Murray-Boyles: 6+ assists",
    "yes_ask": 0.05,
    "no_ask": 0.97,
@@ -167,12 +176,12 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Game ends in a tie",
-   "yes_ask": 0.14,
-   "no_ask": 0.87,
-   "total": 1.0265,
-   "ticker": "KXESOCCERGAME-26DEC220218NAZAFRAN-TIE",
-   "close": "2027-01-05T07:18:00Z"
+   "title": "Full Game: Over 189.5 points scored",
+   "yes_ask": 0.97,
+   "no_ask": 0.05,
+   "total": 1.0255,
+   "ticker": "KXNBATOTAL-26DEC22DETOKC-190",
+   "close": "2026-12-25T01:00:00Z"
   },
   {
    "title": "1st Quarter: Over 63.5 points scored",
@@ -183,11 +192,35 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
+   "title": "Full Game: Over 191.5 points scored",
+   "yes_ask": 0.96,
+   "no_ask": 0.06,
+   "total": 1.0267,
+   "ticker": "KXNBATOTAL-26DEC22DETOKC-192",
+   "close": "2026-12-25T01:00:00Z"
+  },
+  {
+   "title": "Oklahoma City wins by 1 to 5 points \u2014 Oklahoma City wins by 1-5 points",
+   "yes_ask": 0.15,
+   "no_ask": 0.86,
+   "total": 1.0275,
+   "ticker": "KXNBAWINMARGIN-26DEC22DETOKC-OKC1TO5",
+   "close": "2026-12-25T01:00:00Z"
+  },
+  {
    "title": "Washington wins by 1 to 5 points \u2014 Washington wins by 1-5 points",
    "yes_ask": 0.15,
    "no_ask": 0.86,
    "total": 1.0275,
    "ticker": "KXNBAWINMARGIN-26DEC22TORWAS-WAS1TO5",
+   "close": "2026-12-25T00:00:00Z"
+  },
+  {
+   "title": "Collin Murray-Boyles: 25+ points",
+   "yes_ask": 0.07,
+   "no_ask": 0.95,
+   "total": 1.028,
+   "ticker": "KXNBAPTS-26DEC22TORWAS-TORCMURRAYBOYLES30-25",
    "close": "2026-12-25T00:00:00Z"
   },
   {
@@ -223,44 +256,12 @@
    "close": "2026-12-25T01:00:00Z"
   },
   {
-   "title": "Dallas wins by over 16.5 points",
-   "yes_ask": 0.09,
-   "no_ask": 0.93,
-   "total": 1.0304,
-   "ticker": "KXNBASPREAD-26DEC22DALGSW-DAL17",
-   "close": "2026-12-25T03:30:00Z"
-  },
-  {
-   "title": "Will there be over 3.5 2Q points scored? \u2014 Over 3.5 points",
-   "yes_ask": 0.92,
-   "no_ask": 0.1,
-   "total": 1.0316,
-   "ticker": "KXNFL2QTOTAL-26DEC26WASMIN-4",
-   "close": "2026-12-29T01:00:00Z"
-  },
-  {
-   "title": "Collin Murray-Boyles: 4+ assists",
-   "yes_ask": 0.2,
-   "no_ask": 0.81,
-   "total": 1.0321,
-   "ticker": "KXNBAAST-26DEC22TORWAS-TORCMURRAYBOYLES30-4",
-   "close": "2026-12-25T00:00:00Z"
-  },
-  {
-   "title": "Game ends in a tie",
-   "yes_ask": 0.2,
-   "no_ask": 0.81,
-   "total": 1.0321,
-   "ticker": "KXESOCCERGAME-26DEC220203ADRIROSE-TIE",
-   "close": "2027-01-05T07:03:00Z"
-  },
-  {
-   "title": "1st Quarter: Over 61.5 points scored",
-   "yes_ask": 0.2,
-   "no_ask": 0.81,
-   "total": 1.0321,
-   "ticker": "KXNBA1QTOTAL-26DEC22TORWAS-62",
-   "close": "2026-12-25T00:00:00Z"
+   "title": "Oklahoma City wins by over 14.5 points",
+   "yes_ask": 0.17,
+   "no_ask": 0.84,
+   "total": 1.0294,
+   "ticker": "KXNBASPREAD-26DEC22DETOKC-OKC15",
+   "close": "2026-12-25T01:00:00Z"
   }
  ]
 }
