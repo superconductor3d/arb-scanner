@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T07:55:08.733714+00:00",
- "kalshi_markets": 5259,
- "poly_markets": 1980,
+ "generated_at": "2026-12-22T07:57:43.606481+00:00",
+ "kalshi_markets": 5249,
+ "poly_markets": 1979,
  "matched": 1,
  "arbs_found": 0,
  "rows": [
@@ -27,21 +27,199 @@
    "slug": "nfl-cin-ind-2026-12-27-ptd-anthony-richardson-sr-3pt5"
   }
  ],
- "kalshi_board": [
+ "event_arbs": [
   {
-   "title": "Will the gold close price be above 3587.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3587.99",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXGOLDH-26DEC2203-T3587.99",
-   "close": "2026-12-22T08:00:00Z"
+   "event": "KXNEWPOPE-70",
+   "title": "Who will the next Pope be?",
+   "outcomes": 7,
+   "total_cost": 0.3343,
+   "edge": 0.6657,
+   "titles": [
+    "Pierbattista Pizzaballa",
+    "Pietro Parolin",
+    "Fridolin Ambongo",
+    "Luis Antonio Tagle",
+    "Matteo Zuppi",
+    "Peter Erdo",
+    "Anders Arborelius"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
   },
+  {
+   "event": "KXBELGRADEMAYOR-28JUN30",
+   "title": "Mayor of Belgrade after the next citywide election?",
+   "outcomes": 8,
+   "total_cost": 0.6349,
+   "edge": 0.3651,
+   "titles": [
+    "Savo Manojlovi\u0107",
+    "Dobrica Veselinovi\u0107",
+    "Aleksandar Mirkovi\u0107",
+    "Vesna Vidovi\u0107",
+    "Aleksandar \u0160api\u0107",
+    "Stefan Simi\u0107",
+    "Milo\u0161 Pavlovi\u0107",
+    "Nikola Nikodijevi\u0107"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXNEXTATLFED-30JAN01",
+   "title": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
+   "outcomes": 5,
+   "total_cost": 0.6357,
+   "edge": 0.3643,
+   "titles": [
+    "Rebecca Patterson",
+    "Michael Faulkender",
+    "Marc Sumerlin",
+    "Paula Tkac",
+    "David Altig"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXNEWROLEGS-30DEC",
+   "title": "Who will be the next COO of Goldman Sachs?",
+   "outcomes": 5,
+   "total_cost": 0.6794,
+   "edge": 0.3206,
+   "titles": [
+    "Dan Dees",
+    "Marc Nachmann",
+    "Ashok Varadhan",
+    "Kim Posnett",
+    "Matt McClure"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXXISUCCESSOR-45JAN01",
+   "title": "Who will be named as Xi Jinping's successor?",
+   "outcomes": 16,
+   "total_cost": 0.8029,
+   "edge": 0.1971,
+   "titles": [
+    "Ding Xuexiang",
+    "Chen Jining",
+    "Li Qiang",
+    "Cai Qi",
+    "Li Xi",
+    "Yin Li",
+    "Li Ganjie",
+    "Zhao Leji",
+    "Wang Huning",
+    "He Lifeng",
+    "Ma Xingrui",
+    "Chen Min'er",
+    "Zhang Guoqing",
+    "Yin Yong",
+    "Liu Guozhong"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXJAPANHOUSE-30FEB07",
+   "title": "Next Japanese general election winner?",
+   "outcomes": 7,
+   "total_cost": 0.9817,
+   "edge": 0.0183,
+   "titles": [
+    "Liberal Democratic Party",
+    "Constitutional Democratic Party",
+    "Democratic Reform Party",
+    "Japan Innovation Party",
+    "Democratic Party for the People",
+    "Sanseit\u014d",
+    "Team Mirai"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXAFRICALEADEROUT-35",
+   "title": "Which of these African leaders will leave office next?",
+   "outcomes": 10,
+   "total_cost": 0.9982,
+   "edge": 0.0018,
+   "titles": [
+    "William Ruto",
+    "Cyril Ramaphosa",
+    "Abdel Fattah el-Sisi",
+    "Paul Kagame",
+    "Taye Atske Selassie",
+    "Bola Tinubu",
+    "F\u00e9lix Tshisekedi",
+    "Emmerson Mnangagwa",
+    "John Mahama",
+    "Abdelmadjid Tebboune"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXNEXTNATOSECGEN-99",
+   "title": "Who will be the next Secretary General of NATO?",
+   "outcomes": 8,
+   "total_cost": 1.0042,
+   "edge": -0.0042,
+   "titles": [
+    "Klaus Iohannis",
+    "Kaja Kallas",
+    "Ben Wallace",
+    "Mette Frederiksen",
+    "Ursula von der Leyen",
+    "Petr Pavel",
+    "Alexander Stubb",
+    "Keir Starmer"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXBRAZILPRESPARTY-30OCT27",
+   "title": "2030 Brazil Presidential election winner? (Party)",
+   "outcomes": 7,
+   "total_cost": 1.0138,
+   "edge": -0.0138,
+   "titles": [
+    "PT",
+    "Republicanos",
+    "PL",
+    "PSD",
+    "PSB",
+    "NOVO",
+    "Miss\u00e3o"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXMEXICOPRESPARTY-30JUN02",
+   "title": "2030 Mexico Presidential election winner? (Party)",
+   "outcomes": 4,
+   "total_cost": 1.0192,
+   "edge": -0.0192,
+   "titles": [
+    "Morena",
+    "PAN",
+    "PRI",
+    "MC"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  }
+ ],
+ "kalshi_board": [
   {
    "title": "Will the temp in Chicago Metro Area be above 46.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 47\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXTEMPCHIHS-26DEC2203-T46.99",
+   "close": "2026-12-22T08:00:00Z"
+  },
+  {
+   "title": "Will the temp in New York City be above 33.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 34\u00b0 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXTEMPNYCHS-26DEC2203-T33.99",
    "close": "2026-12-22T08:00:00Z"
   },
   {
@@ -93,14 +271,6 @@
    "close": "2026-12-25T00:30:00Z"
   },
   {
-   "title": "Will the gold close price be above 3597.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3597.99",
-   "yes_ask": 0.08,
-   "no_ask": 0.93,
-   "total": 1.0198,
-   "ticker": "KXGOLDH-26DEC2203-T3597.99",
-   "close": "2026-12-22T08:00:00Z"
-  },
-  {
    "title": "Will there be over 3.5 2Q points scored? \u2014 Over 3.5 points",
    "yes_ask": 0.92,
    "no_ask": 0.09,
@@ -117,28 +287,12 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Will the temp in New York City be above 33.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 34\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.03,
-   "total": 1.0228,
-   "ticker": "KXTEMPNYCHS-26DEC2203-T33.99",
-   "close": "2026-12-22T08:00:00Z"
-  },
-  {
    "title": "Shai Gilgeous-Alexander: Triple Double",
    "yes_ask": 0.03,
    "no_ask": 0.99,
    "total": 1.0228,
    "ticker": "KXNBA3DPROT-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2",
    "close": "2026-12-25T01:00:00Z"
-  },
-  {
-   "title": "Will the gold close price be above 3599.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3599.99",
-   "yes_ask": 0.03,
-   "no_ask": 0.99,
-   "total": 1.0228,
-   "ticker": "KXGOLDH-26DEC2203-T3599.99",
-   "close": "2026-12-22T08:00:00Z"
   },
   {
    "title": "Anthony Davis: 16+ rebounds",
@@ -149,12 +303,36 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
+   "title": "Brooklyn Nets (Jalen) wins",
+   "yes_ask": 0.04,
+   "no_ask": 0.98,
+   "total": 1.0241,
+   "ticker": "KXEBASKETBALLGAME-26DEC220248BRYCJALE-JALE",
+   "close": "2027-01-05T07:48:00Z"
+  },
+  {
+   "title": "Will the temp in New York City be above 34.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 35\u00b0 or above",
+   "yes_ask": 0.12,
+   "no_ask": 0.89,
+   "total": 1.0243,
+   "ticker": "KXTEMPNYCHS-26DEC2203-T34.99",
+   "close": "2026-12-22T08:00:00Z"
+  },
+  {
    "title": "Full Game: Over 207.5 points scored",
    "yes_ask": 0.89,
    "no_ask": 0.12,
    "total": 1.0243,
    "ticker": "KXNBATOTAL-26DEC22DALGSW-208",
    "close": "2026-12-25T03:30:00Z"
+  },
+  {
+   "title": "Will the temp in Miami be above 73.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 74\u00b0 or above",
+   "yes_ask": 0.97,
+   "no_ask": 0.05,
+   "total": 1.0255,
+   "ticker": "KXTEMPMIAH-26DEC2203-T73.99",
+   "close": "2026-12-22T08:00:00Z"
   },
   {
    "title": "Collin Murray-Boyles: 6+ assists",
@@ -181,14 +359,6 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Will the gold close price be above 3589.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3589.99",
-   "yes_ask": 0.96,
-   "no_ask": 0.06,
-   "total": 1.0267,
-   "ticker": "KXGOLDH-26DEC2203-T3589.99",
-   "close": "2026-12-22T08:00:00Z"
-  },
-  {
    "title": "Full Game: Over 191.5 points scored",
    "yes_ask": 0.96,
    "no_ask": 0.06,
@@ -211,14 +381,6 @@
    "total": 1.0275,
    "ticker": "KXNBAWINMARGIN-26DEC22TORWAS-WAS1TO5",
    "close": "2026-12-25T00:00:00Z"
-  },
-  {
-   "title": "Will the temp in Miami be above 73.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 74\u00b0 or above",
-   "yes_ask": 0.95,
-   "no_ask": 0.07,
-   "total": 1.028,
-   "ticker": "KXTEMPMIAH-26DEC2203-T73.99",
-   "close": "2026-12-22T08:00:00Z"
   },
   {
    "title": "Collin Murray-Boyles: 25+ points",
@@ -245,27 +407,43 @@
    "close": "2027-01-06T01:20:00Z"
   },
   {
-   "title": "Brooklyn Nets (Jalen) wins",
-   "yes_ask": 0.08,
-   "no_ask": 0.94,
-   "total": 1.0292,
-   "ticker": "KXEBASKETBALLGAME-26DEC220248BRYCJALE-JALE",
-   "close": "2027-01-05T07:48:00Z"
-  },
-  {
-   "title": "Golden State Warriors (Bryce) wins",
-   "yes_ask": 0.94,
-   "no_ask": 0.08,
-   "total": 1.0292,
-   "ticker": "KXEBASKETBALLGAME-26DEC220248BRYCJALE-BRYC",
-   "close": "2027-01-05T07:48:00Z"
-  },
-  {
    "title": "Alex Sarr: 20+ points",
    "yes_ask": 0.08,
    "no_ask": 0.94,
    "total": 1.0292,
    "ticker": "KXNBAPTS-26DEC22TORWAS-WASASARR20-20",
+   "close": "2026-12-25T00:00:00Z"
+  },
+  {
+   "title": "Full Game: Over 193.5 points scored",
+   "yes_ask": 0.94,
+   "no_ask": 0.08,
+   "total": 1.0292,
+   "ticker": "KXNBATOTAL-26DEC22DETOKC-194",
+   "close": "2026-12-25T01:00:00Z"
+  },
+  {
+   "title": "Oklahoma City wins by over 14.5 points",
+   "yes_ask": 0.17,
+   "no_ask": 0.84,
+   "total": 1.0294,
+   "ticker": "KXNBASPREAD-26DEC22DETOKC-OKC15",
+   "close": "2026-12-25T01:00:00Z"
+  },
+  {
+   "title": "Full Game: Over 238.5 points scored",
+   "yes_ask": 0.17,
+   "no_ask": 0.84,
+   "total": 1.0294,
+   "ticker": "KXNBATOTAL-26DEC22TORWAS-239",
+   "close": "2026-12-25T00:00:00Z"
+  },
+  {
+   "title": "Kyshawn George: 10+ points",
+   "yes_ask": 0.83,
+   "no_ask": 0.18,
+   "total": 1.0303,
+   "ticker": "KXNBAPTS-26DEC22TORWAS-WASKGEORGE18-10",
    "close": "2026-12-25T00:00:00Z"
   }
  ]
