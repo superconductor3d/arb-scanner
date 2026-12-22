@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T07:51:18.962099+00:00",
- "kalshi_markets": 5274,
- "poly_markets": 1980,
+ "generated_at": "2026-12-22T07:54:46.647965+00:00",
+ "kalshi_markets": 5264,
+ "poly_markets": 1978,
  "matched": 1,
  "arbs_found": 0,
  "rows": [
@@ -17,12 +17,25 @@
    "total_cost": 0.6508,
    "edge": 0.3492,
    "verdict": "not proven",
+   "date_gap_hours": 48.0,
+   "kalshi_close": "2026-12-28T21:30:00Z",
+   "poly_close": "2026-12-26T21:30:00Z",
+   "kalshi_volume": 0.0,
+   "poly_volume24h": 2604.0,
    "close": "2026-12-28T21:30:00Z",
    "ticker": "KXNFLPASSTDSPROT-26DEC26CININD-INDARICHARDSON5-4",
    "slug": "nfl-cin-ind-2026-12-27-ptd-anthony-richardson-sr-3pt5"
   }
  ],
  "kalshi_board": [
+  {
+   "title": "Will the gold close price be above 3587.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3587.99",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXGOLDH-26DEC2203-T3587.99",
+   "close": "2026-12-22T08:00:00Z"
+  },
   {
    "title": "Will the temp in Chicago Metro Area be above 46.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 47\u00b0 or above",
    "yes_ask": 0.02,
@@ -32,12 +45,36 @@
    "close": "2026-12-22T08:00:00Z"
   },
   {
+   "title": "Will the temp in Miami be above 74.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 75\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXTEMPMIAH-26DEC2203-T74.99",
+   "close": "2026-12-22T08:00:00Z"
+  },
+  {
+   "title": "Real Madrid (Kroupi) wins",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXESOCCERGAME-26DEC220246KROULEO-KROU",
+   "close": "2027-01-05T07:46:00Z"
+  },
+  {
    "title": "Shai Gilgeous-Alexander: Triple Double",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXNBA3D-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2",
    "close": "2026-12-25T01:00:00Z"
+  },
+  {
+   "title": "Will the gold close price be above 3599.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3599.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXGOLDH-26DEC2203-T3599.99",
+   "close": "2026-12-22T08:00:00Z"
   },
   {
    "title": "Dohnte Meyers: 2+ touchdowns",
@@ -56,14 +93,6 @@
    "close": "2026-12-25T03:30:00Z"
   },
   {
-   "title": "Full Game: Over 190.5 points scored",
-   "yes_ask": 0.97,
-   "no_ask": 0.04,
-   "total": 1.0148,
-   "ticker": "KXNBATOTAL-26DEC22TORWAS-191",
-   "close": "2026-12-25T00:00:00Z"
-  },
-  {
    "title": "Tennessee Tech wins by over 35.5 points",
    "yes_ask": 0.04,
    "no_ask": 0.97,
@@ -72,19 +101,19 @@
    "close": "2026-12-25T00:30:00Z"
   },
   {
-   "title": "Will the temp in Miami be above 73.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 74\u00b0 or above",
-   "yes_ask": 0.95,
-   "no_ask": 0.06,
-   "total": 1.0174,
-   "ticker": "KXTEMPMIAH-26DEC2203-T73.99",
+   "title": "Will the temp in Coastal Los Angeles be above 54.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 55\u00b0 or above",
+   "yes_ask": 0.08,
+   "no_ask": 0.93,
+   "total": 1.0198,
+   "ticker": "KXTEMPLAXHS-26DEC2203-T54.99",
    "close": "2026-12-22T08:00:00Z"
   },
   {
-   "title": "Will the gold close price be above 3589.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3589.99",
-   "yes_ask": 0.94,
-   "no_ask": 0.07,
-   "total": 1.0186,
-   "ticker": "KXGOLDH-26DEC2203-T3589.99",
+   "title": "Will the gold close price be above 3597.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3597.99",
+   "yes_ask": 0.08,
+   "no_ask": 0.93,
+   "total": 1.0198,
+   "ticker": "KXGOLDH-26DEC2203-T3597.99",
    "close": "2026-12-22T08:00:00Z"
   },
   {
@@ -112,14 +141,6 @@
    "close": "2026-12-22T08:00:00Z"
   },
   {
-   "title": "Will the temp in Miami be above 74.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 75\u00b0 or above",
-   "yes_ask": 0.03,
-   "no_ask": 0.99,
-   "total": 1.0228,
-   "ticker": "KXTEMPMIAH-26DEC2203-T74.99",
-   "close": "2026-12-22T08:00:00Z"
-  },
-  {
    "title": "Shai Gilgeous-Alexander: Triple Double",
    "yes_ask": 0.03,
    "no_ask": 0.99,
@@ -136,28 +157,12 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Manchester Utd (Adri) wins",
-   "yes_ask": 0.11,
-   "no_ask": 0.9,
-   "total": 1.0232,
-   "ticker": "KXESOCCERGAME-26DEC220245ADRIROSE-ADRI",
-   "close": "2027-01-05T07:45:00Z"
-  },
-  {
-   "title": "Will the gold close price be above 3587.99 USD/ounce on December 22, 2026 at 3:00 AM ET? \u2014 Above $3587.99",
+   "title": "Full Game: Over 190.5 points scored",
    "yes_ask": 0.98,
    "no_ask": 0.04,
    "total": 1.0241,
-   "ticker": "KXGOLDH-26DEC2203-T3587.99",
-   "close": "2026-12-22T08:00:00Z"
-  },
-  {
-   "title": "Will the temp in Coastal Los Angeles be above 53.99\u00b0 on Dec 22, 2026 at 3am EST? \u2014 54\u00b0 or above",
-   "yes_ask": 0.98,
-   "no_ask": 0.04,
-   "total": 1.0241,
-   "ticker": "KXTEMPLAXHS-26DEC2203-T53.99",
-   "close": "2026-12-22T08:00:00Z"
+   "ticker": "KXNBATOTAL-26DEC22TORWAS-191",
+   "close": "2026-12-25T00:00:00Z"
   },
   {
    "title": "Full Game: Over 207.5 points scored",
@@ -166,14 +171,6 @@
    "total": 1.0243,
    "ticker": "KXNBATOTAL-26DEC22DALGSW-208",
    "close": "2026-12-25T03:30:00Z"
-  },
-  {
-   "title": "Collin Murray-Boyles: 6+ assists",
-   "yes_ask": 0.05,
-   "no_ask": 0.97,
-   "total": 1.0255,
-   "ticker": "KXNBAAST-26DEC22TORWAS-TORCMURRAYBOYLES30-6",
-   "close": "2026-12-25T00:00:00Z"
   },
   {
    "title": "Full Game: Over 189.5 points scored",
@@ -216,12 +213,12 @@
    "close": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Collin Murray-Boyles: 25+ points",
+   "title": "Real Sociedad (Andres) wins",
    "yes_ask": 0.07,
    "no_ask": 0.95,
    "total": 1.028,
-   "ticker": "KXNBAPTS-26DEC22TORWAS-TORCMURRAYBOYLES30-25",
-   "close": "2026-12-25T00:00:00Z"
+   "ticker": "KXESOCCERGAME-26DEC220246ANDRNAZA-ANDR",
+   "close": "2027-01-05T07:46:00Z"
   },
   {
    "title": "San Francisco wins",
@@ -262,6 +259,14 @@
    "total": 1.0294,
    "ticker": "KXNBASPREAD-26DEC22DETOKC-OKC15",
    "close": "2026-12-25T01:00:00Z"
+  },
+  {
+   "title": "Kyshawn George: 10+ points",
+   "yes_ask": 0.83,
+   "no_ask": 0.18,
+   "total": 1.0303,
+   "ticker": "KXNBAPTS-26DEC22TORWAS-WASKGEORGE18-10",
+   "close": "2026-12-25T00:00:00Z"
   }
  ]
 }

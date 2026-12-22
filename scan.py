@@ -33,7 +33,7 @@ def fetch_kalshi():
             label = title + ((" — " + sub) if sub and sub.lower() not in title.lower() else "")
             out.append({"venue": "Kalshi", "title": label, "match_text": title + " " + sub,
                         "yes_ask": ya, "no_ask": na, "close": m.get("close_time"),
-                        "ticker": m.get("ticker"), "volume": float(m.get("volume_fp") or 0)})
+                        "ticker": m.get("ticker"), "volume": float(m.get("volume_fp") or 0), "liquidity": float(m.get("liquidity_dollars") or 0)})
         cursor = d.get("cursor") or ""
         if not cursor: break
     return out
@@ -52,7 +52,8 @@ def fetch_poly():
             if not (0 < yes_ask < 1 and 0 < no_ask < 1): continue
             out.append({"venue": "Polymarket", "title": m.get("question", ""),
                         "match_text": m.get("question", ""), "yes_ask": yes_ask, "no_ask": no_ask,
-                        "close": m.get("endDate"), "slug": m.get("slug"),
+                        "close": m.get("endDate"), "slug": m.get("slug"), "spread": float(m.get("spread") or 0),
+                        "liquidity": float(m.get("liquidityNum") or m.get("liquidity") or 0),
                         "volume": float(m.get("volume24hr") or 0)})
     return out
 
@@ -84,12 +85,20 @@ def main():
         a = k["yes_ask"] + kalshi_fee(k["yes_ask"]) + p["no_ask"]
         b = p["yes_ask"] + k["no_ask"] + kalshi_fee(k["no_ask"])
         total, combo = (a, "Kalshi YES + Polymarket NO") if a <= b else (b, "Polymarket YES + Kalshi NO")
+        def _dt(x):
+            try: return datetime.datetime.fromisoformat(str(x).replace("Z","+00:00"))
+            except Exception: return None
+        kd,pd=_dt(k["close"]),_dt(p["close"])
+        date_gap_h=abs((kd-pd).total_seconds())/3600 if kd and pd else 99999
+        liquid = k.get("volume",0) > 100 and p.get("volume",0) > 100
         rows.append({
             "kalshi_title": k["title"], "poly_title": p["title"], "match_score": round(best_score, 2),
             "kalshi_yes": k["yes_ask"], "kalshi_no": k["no_ask"],
             "poly_yes": p["yes_ask"], "poly_no": p["no_ask"],
             "combo": combo, "total_cost": round(total, 4), "edge": round(1 - total, 4),
-            "verdict": ("CHECK RULES" if (1-total) >= 0.02 and best_score >= 0.9 else "not proven"),
+            "verdict": ("CHECK RULES" if (1-total) >= 0.02 and best_score >= 0.9 and date_gap_h <= 48 and liquid else "not proven"),
+            "date_gap_hours": round(date_gap_h,1), "kalshi_close": k["close"], "poly_close": p["close"],
+            "kalshi_volume": k.get("volume",0), "poly_volume24h": p.get("volume",0),
             "close": k["close"], "ticker": k["ticker"], "slug": p["slug"]})
     rows.sort(key=lambda r: -r["edge"])
     # de-dupe same polymarket slug keeping best edge

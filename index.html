@@ -91,7 +91,7 @@ function renderRows(){if(!DATA)return;const q=$('q').value.toLowerCase(),min=+$(
   <p><b>Kalshi:</b> ${r.kalshi_title}<br><b>Polymarket:</b> ${r.poly_title}</p>
   <p class="price">Buy: ${r.combo}<br>Pay ${fmt(r.total_cost)} → get $1.00<br>
   <span class="${r.edge>0?'good':'bad'}">Edge ${cent(Math.max(r.edge,0))} per pair · ${(r.edge*100).toFixed(1)}% return</span></p>
-  <small>Kalshi YES ${cent(r.kalshi_yes)} / NO ${cent(r.kalshi_no)} · Polymarket YES ${cent(r.poly_yes)} / NO ${cent(r.poly_no)} · wording match ${r.match_score}</small>
+  <small>Kalshi YES ${cent(r.kalshi_yes)} / NO ${cent(r.kalshi_no)} · Polymarket YES ${cent(r.poly_yes)} / NO ${cent(r.poly_no)} · wording match ${r.match_score}<br>Closes: Kalshi ${r.kalshi_close?new Date(r.kalshi_close).toLocaleDateString():'?'} · Polymarket ${r.poly_close?new Date(r.poly_close).toLocaleDateString():'?'} · date gap ${r.date_gap_hours??'?'}h · volume K ${Math.round(r.kalshi_volume||0)} / P ${Math.round(r.poly_volume24h||0)}</small>
   <p><button onclick="navigator.clipboard&&navigator.clipboard.writeText('PAPER PLAN: ${r.combo} | Pay ${fmt(r.total_cost)} get $1 | Kalshi: ${r.kalshi_title.replace(/'/g,'')} | Polymarket: ${r.poly_title.replace(/'/g,'')} | VERIFY RULES MATCH EXACTLY')">Copy paper trade plan</button></p></div>`).join('')
   :'<p>No markets match those filters. Loosen the edge slider or clear search.</p>'}
 ['q','onlyok','minedge','sort'].forEach(id=>$(id).addEventListener('input',renderRows));
