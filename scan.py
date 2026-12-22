@@ -176,6 +176,33 @@ def main():
                   "total": round(k["yes_ask"] + kalshi_fee(k["yes_ask"]) + k["no_ask"] + kalshi_fee(k["no_ask"]), 4),
                   "ticker": k["ticker"], "close": k["close"]} for k in kal if k["volume"] > 100),
                 key=lambda r: r["total"])[:30]}
+    # Automated PAPER trader: enters only CHECK RULES deals, $1000 bankroll,
+    # max 10% per deal. Probability rule: locked-edge deals only, because a
+    # researched guess still loses at the market price. No real money/orders.
+    import os
+    paper={"bankroll":1000.0,"positions":[],"closed":[]}
+    if os.path.exists("paper.json"):
+        try: paper=json.load(open("paper.json"))
+        except Exception: pass
+    seen={x["id"] for x in paper["positions"]+paper["closed"]}
+    now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+    def enter(pid,label,edge_pct):
+        if pid in seen or edge_pct<=0: return
+        stake=round(min(paper["bankroll"]*0.10,100.0),2)
+        if stake<1: return
+        paper["bankroll"]=round(paper["bankroll"]-stake,2)
+        paper["positions"].append({"id":pid,"label":label,"stake":stake,
+          "expected_profit":round(stake*edge_pct,2),"entered_at":now,"status":"open-paper"})
+    for r in dedup:
+        if r["verdict"]=="CHECK RULES": enter("x-"+str(r["ticker"])+str(r["slug"]),r["combo"]+" | "+r["kalshi_title"],r["edge"]/r["total_cost"])
+    for r in event_arbs:
+        if r["verdict"]=="CHECK RULES": enter("e-"+str(r["event"]),"Multi-outcome | "+str(r["title"]),r["edge"]/r["total_cost"])
+    for r in crypto:
+        if r["verdict"]=="CHECK RULES": enter("c-"+r["coin"]+"-"+now[:13],f"Crypto {r['coin']} {r['buy_venue']}->{r['sell_venue']}",r["net_pct"]/100)
+    data["paper"]={"bankroll":paper["bankroll"],"open_positions":len(paper["positions"]),
+      "expected_profit_open":round(sum(x["expected_profit"] for x in paper["positions"]),2),
+      "positions":paper["positions"][-50:]}
+    with open("paper.json","w") as f: json.dump(paper,f,indent=1)
     with open("data.json", "w") as f: json.dump(data, f, indent=1)
     print(f"Kalshi {len(kal)} Polymarket {len(poly)} matched {len(dedup)} arbs {data['arbs_found']}")
     for r in dedup[:5]: print(r["edge"], r["combo"], "|", r["kalshi_title"][:70], "||", r["poly_title"][:70])

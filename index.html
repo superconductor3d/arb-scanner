@@ -123,6 +123,7 @@ function render(d){
   const deals=[...d.rows.filter(r=>r.verdict==='CHECK RULES').map(r=>r.edge/r.total_cost),
                ...(d.event_arbs||[]).filter(r=>r.verdict==='CHECK RULES').map(r=>r.edge/r.total_cost),
                ...(d.crypto||[]).filter(r=>r.verdict==='CHECK RULES').map(r=>r.net_pct/100)];
+  if(d.paper){$('income-note').innerHTML+=`<br>Auto paper trader: bankroll ${fmt(d.paper.bankroll)} · ${d.paper.open_positions} open positions · expected locked profit ${fmt(d.paper.expected_profit_open)}`}
   if(!deals.length){$('income').textContent='$0.00 paper income';$('income-note').innerHTML=`Initial investment ${fmt(cap)} · <b>0 qualifying deals right now</b> across prediction markets + crypto, worldwide. Automated scan keeps looking every 15 minutes. $0 is the honest number — not a fake 3.8%.`;return}
   const per=cap/deals.length,total=deals.reduce((a,e)=>a+per*e,0);
   $('income').textContent=fmt(total)+' paper income';
