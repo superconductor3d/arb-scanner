@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T09:59:09.591601+00:00",
- "kalshi_markets": 20120,
- "poly_markets": 2068,
+ "generated_at": "2026-12-22T10:19:11.978377+00:00",
+ "kalshi_markets": 20033,
+ "poly_markets": 2065,
  "matched": 3,
  "arbs_found": 0,
  "rows": [
@@ -32,7 +32,7 @@
    "match_score": 0.86,
    "kalshi_yes": 0.14,
    "kalshi_no": 0.952,
-   "poly_yes": 0.75,
+   "poly_yes": 0.76,
    "poly_no": 0.29,
    "combo": "Kalshi YES + Polymarket NO",
    "total_cost": 0.4385,
@@ -63,7 +63,7 @@
    "kalshi_close": "2028-11-07T04:59:00Z",
    "poly_close": "2028-01-01T04:59:00Z",
    "kalshi_volume": 0.0,
-   "poly_volume24h": 6605.776958,
+   "poly_volume24h": 6612.616902,
    "close": "2028-11-07T04:59:00Z",
    "ticker": "KXVANCERUBIOFIRST-28NOV07-JVAN",
    "slug": "will-jptdpt-vance-announce-a-presidential-run-before-2028-20260803143241645"
@@ -109,8 +109,8 @@
    "event": "KXNEXTLIKUDLEADER-28JAN01",
    "title": "Who will be announced as the next leader of Likud before 2028?",
    "outcomes": 7,
-   "total_cost": 0.5498,
-   "edge": 0.4502,
+   "total_cost": 0.556,
+   "edge": 0.444,
    "titles": [
     "Nir Barkat",
     "Amir Ohana",
@@ -119,24 +119,6 @@
     "Gideon Sa'ar",
     "Eli Cohen",
     "Tally Gotliv"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXBELGRADEMAYOR-28JUN30",
-   "title": "Mayor of Belgrade after the next citywide election?",
-   "outcomes": 8,
-   "total_cost": 0.6349,
-   "edge": 0.3651,
-   "titles": [
-    "Savo Manojlovi\u0107",
-    "Dobrica Veselinovi\u0107",
-    "Aleksandar Mirkovi\u0107",
-    "Vesna Vidovi\u0107",
-    "Aleksandar \u0160api\u0107",
-    "Stefan Simi\u0107",
-    "Milo\u0161 Pavlovi\u0107",
-    "Nikola Nikodijevi\u0107"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -177,6 +159,24 @@
     "Jon Ossoff and Gretchen Whitmer",
     "Alexandria Ocasio-Cortez and Andy Beshear",
     "Alexandria Ocasio-Cortez and Jon Ossoff"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXBELGRADEMAYOR-28JUN30",
+   "title": "Mayor of Belgrade after the next citywide election?",
+   "outcomes": 8,
+   "total_cost": 0.6615,
+   "edge": 0.3385,
+   "titles": [
+    "Savo Manojlovi\u0107",
+    "Dobrica Veselinovi\u0107",
+    "Aleksandar Mirkovi\u0107",
+    "Vesna Vidovi\u0107",
+    "Aleksandar \u0160api\u0107",
+    "Stefan Simi\u0107",
+    "Milo\u0161 Pavlovi\u0107",
+    "Nikola Nikodijevi\u0107"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -249,8 +249,8 @@
    "event": "KXXISUCCESSOR-45JAN01",
    "title": "Who will be named as Xi Jinping's successor?",
    "outcomes": 16,
-   "total_cost": 0.7891,
-   "edge": 0.2109,
+   "total_cost": 0.7924,
+   "edge": 0.2076,
    "titles": [
     "Ding Xuexiang",
     "Chen Jining",
@@ -342,8 +342,8 @@
    "event": "KXVPRESNOMR-28",
    "title": "2028 Republican VP nominee",
    "outcomes": 34,
-   "total_cost": 0.8863,
-   "edge": 0.1137,
+   "total_cost": 0.8865,
+   "edge": 0.1135,
    "titles": [
     "J.D. Vance",
     "Donald J. Trump",
@@ -456,8 +456,8 @@
    "event": "KXDECLAREPRESFIRSTD-28NOV07",
    "title": "Who will be the first Democrat listed to announce a presidential run?",
    "outcomes": 10,
-   "total_cost": 0.9352,
-   "edge": 0.0648,
+   "total_cost": 0.9342,
+   "edge": 0.0658,
    "titles": [
     "Gavin Newsom",
     "Alexandria Ocasio-Cortez",
@@ -486,25 +486,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXNEXTCOMMERCE-29",
-   "title": "Who will be Trump's next Secretary of Commerce?",
-   "outcomes": 9,
-   "total_cost": 0.9538,
-   "edge": 0.0462,
-   "titles": [
-    "Paul Dabbar",
-    "Jamieson Greer",
-    "Kevin Hassett",
-    "Bill Hagerty",
-    "Robert Lighthizer",
-    "Linda McMahon",
-    "William Kimmitt",
-    "No other person",
-    "Kelly Loeffler"
-   ],
-   "verdict": "CHECK RULES"
-  },
-  {
    "event": "KXSENATENOM-VTR-28",
    "title": "Vermont Republican Senate nominee? (2028)",
    "outcomes": 8,
@@ -521,6 +502,25 @@
     "Pattie McCoy"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXNEXTCOMMERCE-29",
+   "title": "Who will be Trump's next Secretary of Commerce?",
+   "outcomes": 9,
+   "total_cost": 0.9685,
+   "edge": 0.0315,
+   "titles": [
+    "Paul Dabbar",
+    "Jamieson Greer",
+    "Kevin Hassett",
+    "Bill Hagerty",
+    "Robert Lighthizer",
+    "Linda McMahon",
+    "William Kimmitt",
+    "No other person",
+    "Kelly Loeffler"
+   ],
+   "verdict": "CHECK RULES"
   },
   {
    "event": "KXRPRESPRIMARY-28DE",
@@ -585,22 +585,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXRPRESPRIMARY-28GU",
-   "title": "Guam Republican presidential caucus winner?",
-   "outcomes": 6,
-   "total_cost": 0.9905,
-   "edge": 0.0095,
-   "titles": [
-    "J.D. Vance",
-    "Marco Rubio",
-    "Ron DeSantis",
-    "Tucker Carlson",
-    "Thomas Massie",
-    "John McEntee"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXRPRESPRIMARY-28AS",
    "title": "American Samoa Republican presidential caucus winner?",
    "outcomes": 6,
@@ -642,6 +626,22 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXRPRESPRIMARY-28GU",
+   "title": "Guam Republican presidential caucus winner?",
+   "outcomes": 6,
+   "total_cost": 1.0,
+   "edge": 0.0,
+   "titles": [
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXUFCTITLE-LHW27",
    "title": "Light Heavyweight Title on Dec 31, 2027?",
    "outcomes": 10,
@@ -665,8 +665,8 @@
    "event": "KXDPRESPRIMARY-28WI",
    "title": "Wisconsin Democratic presidential primary winner?",
    "outcomes": 15,
-   "total_cost": 1.0059,
-   "edge": -0.0059,
+   "total_cost": 1.0048,
+   "edge": -0.0048,
    "titles": [
     "Jon Ossoff",
     "Alexandria Ocasio-Cortez",
@@ -735,8 +735,8 @@
    "event": "KXSEXYMAN-27",
    "title": "People\u2019s Sexiest Man Alive for 2027",
    "outcomes": 14,
-   "total_cost": 1.0112,
-   "edge": -0.0112,
+   "total_cost": 1.0113,
+   "edge": -0.0113,
    "titles": [
     "Harry Styles",
     "Pedro Pascal",
@@ -786,6 +786,31 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXDPRESPRIMARY-28CO",
+   "title": "Colorado Democratic presidential primary winner?",
+   "outcomes": 15,
+   "total_cost": 1.0183,
+   "edge": -0.0183,
+   "titles": [
+    "Jon Ossoff",
+    "Alexandria Ocasio-Cortez",
+    "Gavin Newsom",
+    "Pete Buttigieg",
+    "Andy Beshear",
+    "Josh Shapiro",
+    "Kamala Harris",
+    "James Talarico",
+    "Mark Kelly",
+    "Abdul El-Sayed",
+    "Raphael Warnock",
+    "Wes Moore",
+    "J.B. Pritzker",
+    "Ro Khanna",
+    "Rahm Emanuel"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXRPRESPRIMARY-28CT",
    "title": "Connecticut Republican presidential primary winner?",
    "outcomes": 6,
@@ -830,95 +855,70 @@
     "John McEntee"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXDPRESPRIMARY-28CO",
-   "title": "Colorado Democratic presidential primary winner?",
-   "outcomes": 15,
-   "total_cost": 1.0194,
-   "edge": -0.0194,
-   "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
   }
  ],
  "crypto": [
   {
    "coin": "DOGE",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.0474837,
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.047418,
    "sell_venue": "Gemini",
-   "sell_bid": 0.0477,
-   "gross_pct": 0.456,
-   "net_pct": -0.144,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "BTC",
-   "buy_venue": "Kraken",
-   "buy_ask": 45318.9,
-   "sell_venue": "Gemini",
-   "sell_bid": 45332.17,
-   "gross_pct": 0.029,
-   "net_pct": -0.571,
+   "sell_bid": 0.04766,
+   "gross_pct": 0.51,
+   "net_pct": -0.09,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "XRP",
    "buy_venue": "Kraken",
-   "buy_ask": 0.74637,
+   "buy_ask": 0.74627,
    "sell_venue": "Coinbase",
-   "sell_bid": 0.7465,
+   "sell_bid": 0.7464,
    "gross_pct": 0.017,
    "net_pct": -0.583,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "ETH",
+   "coin": "BTC",
    "buy_venue": "Coinbase",
-   "buy_ask": 1464.96,
-   "sell_venue": "Kraken",
-   "sell_bid": 1465.11,
-   "gross_pct": 0.01,
-   "net_pct": -0.59,
+   "buy_ask": 45283.35,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 45290.0,
+   "gross_pct": 0.015,
+   "net_pct": -0.585,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "ADA",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.1247,
+   "coin": "LTC",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 41.615,
    "sell_venue": "Kraken",
-   "sell_bid": 0.124702,
-   "gross_pct": 0.002,
-   "net_pct": -0.598,
-   "venues": 3,
+   "sell_bid": 41.62,
+   "gross_pct": 0.012,
+   "net_pct": -0.588,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ETH",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 1464.35,
+   "sell_venue": "Kraken",
+   "sell_bid": 1464.35,
+   "gross_pct": 0.0,
+   "net_pct": -0.6,
+   "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOT",
    "buy_venue": "Kraken",
-   "buy_ask": 0.5343,
+   "buy_ask": 0.5338,
    "sell_venue": "Coinbase",
-   "sell_bid": 0.5343,
+   "sell_bid": 0.5338,
    "gross_pct": 0.0,
    "net_pct": -0.6,
    "venues": 4,
@@ -927,45 +927,45 @@
   {
    "coin": "SOL",
    "buy_venue": "Bitstamp",
-   "buy_ask": 57.265,
+   "buy_ask": 57.244,
    "sell_venue": "Bitstamp",
-   "sell_bid": 57.264,
-   "gross_pct": -0.002,
-   "net_pct": -0.602,
+   "sell_bid": 57.242,
+   "gross_pct": -0.003,
+   "net_pct": -0.603,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LINK",
+   "buy_venue": "Coinbase",
+   "buy_ask": 7.584,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 7.5836,
+   "gross_pct": -0.005,
+   "net_pct": -0.605,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "AVAX",
    "buy_venue": "Kraken",
-   "buy_ask": 5.676,
+   "buy_ask": 5.669,
    "sell_venue": "Bitstamp",
-   "sell_bid": 5.6755,
-   "gross_pct": -0.009,
-   "net_pct": -0.609,
+   "sell_bid": 5.6686,
+   "gross_pct": -0.007,
+   "net_pct": -0.607,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "LINK",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 7.5951,
+   "coin": "ADA",
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.12442,
    "sell_venue": "Coinbase",
-   "sell_bid": 7.594,
-   "gross_pct": -0.014,
-   "net_pct": -0.614,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LTC",
-   "buy_venue": "Kraken",
-   "buy_ask": 41.61,
-   "sell_venue": "Kraken",
-   "sell_bid": 41.59,
-   "gross_pct": -0.048,
-   "net_pct": -0.648,
-   "venues": 4,
+   "sell_bid": 0.12441,
+   "gross_pct": -0.008,
+   "net_pct": -0.608,
+   "venues": 3,
    "verdict": "not proven"
   }
  ],
@@ -979,76 +979,28 @@
    "close": "2028-11-07T15:00:00Z"
   },
   {
-   "title": "HYPE price up in next 15 mins? \u2014 Target Price: $65.4133",
-   "yes_ask": 0.998,
-   "no_ask": 0.003,
-   "total": 1.0015,
-   "ticker": "KXHYPE15M-26DEC220500-00",
-   "close": "2026-12-22T10:00:00Z"
-  },
-  {
-   "title": "BNB price up in next 15 mins? \u2014 Target Price: $442.47",
-   "yes_ask": 0.996,
-   "no_ask": 0.005,
-   "total": 1.0017,
-   "ticker": "KXBNB15M-26DEC220500-00",
-   "close": "2026-12-22T10:00:00Z"
-  },
-  {
-   "title": "Silver price up in next 15 mins? \u2014 Target Price: $41.298",
-   "yes_ask": 0.006,
-   "no_ask": 0.995,
-   "total": 1.0019,
-   "ticker": "KXSILVER15M-26DEC220500-00",
-   "close": "2026-12-22T10:00:00Z"
-  },
-  {
-   "title": "Gold price up in next 15 mins? \u2014 Target Price: $3,592.04",
-   "yes_ask": 0.013,
-   "no_ask": 0.988,
-   "total": 1.0028,
-   "ticker": "KXGOLD15M-26DEC220500-00",
-   "close": "2026-12-22T10:00:00Z"
-  },
-  {
-   "title": "NEAR price up in next 15 mins? \u2014 Target Price: $2.1349",
-   "yes_ask": 0.009,
-   "no_ask": 0.993,
-   "total": 1.0032,
-   "ticker": "KXNEAR15M-26DEC220500-00",
-   "close": "2026-12-22T10:00:00Z"
-  },
-  {
-   "title": "DOGE price up in next 15 mins? \u2014 Target Price: $0.0474485",
-   "yes_ask": 0.969,
-   "no_ask": 0.032,
-   "total": 1.0054,
-   "ticker": "KXDOGE15M-26DEC220500-00",
-   "close": "2026-12-22T10:00:00Z"
-  },
-  {
    "title": "Will John Kennedy be the nominee for the Vice Presidency for the Republican party?",
-   "yes_ask": 0.01,
+   "yes_ask": 0.009,
    "no_ask": 0.999,
-   "total": 1.0098,
+   "total": 1.0088,
    "ticker": "KXVPRESNOMR-28-JKENN",
    "close": "2028-11-07T15:00:00Z"
   },
   {
-   "title": "Will the temp in Chicago Metro Area be above 49.99\u00b0 on Dec 22, 2026 at 5am EST? \u2014 50\u00b0 or above",
+   "title": "Will the temp in Chicago Metro Area be above 50.99\u00b0 on Dec 22, 2026 at 6am EST? \u2014 51\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXTEMPCHIHS-26DEC2205-T49.99",
-   "close": "2026-12-22T10:00:00Z"
+   "ticker": "KXTEMPCHIHS-26DEC2206-T50.99",
+   "close": "2026-12-22T11:00:00Z"
   },
   {
-   "title": "Will the gold close price be above 3585.99 USD/ounce on December 22, 2026 at 5:00 AM ET? \u2014 Above $3585.99",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
+   "title": "Will over 6.5 goals be scored? \u2014 Over 6.5 goals scored",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXGOLDH-26DEC2205-T3585.99",
-   "close": "2026-12-22T10:00:00Z"
+   "ticker": "KXIDNSLTOTAL-26DEC22MALSLE-7",
+   "close": "2026-12-24T08:30:00Z"
   },
   {
    "title": "Shai Gilgeous-Alexander: Triple Double",
@@ -1057,22 +1009,6 @@
    "total": 1.0121,
    "ticker": "KXNBA3D-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2",
    "close": "2026-12-25T01:00:00Z"
-  },
-  {
-   "title": "AUD/USD price up in next 15 mins? \u2014 Target price: 0.64974",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXAUDUSD15M-26DEC220500-30",
-   "close": "2026-12-22T10:00:00Z"
-  },
-  {
-   "title": "2-year U.S. Treasury yield up in next 15 mins? \u2014 Target Yield: 4.85525%",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KX2YRRATE15M-26DEC220500-00",
-   "close": "2026-12-22T10:00:00Z"
   },
   {
    "title": "Open-weight share of token volume above 57.6%",
@@ -1097,6 +1033,22 @@
    "total": 1.0121,
    "ticker": "KXNFLTD-26DEC25BUFDEN-BUFDKINCAID86-3",
    "close": "2026-12-27T21:30:00Z"
+  },
+  {
+   "title": "Yoana Moneva wins",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXITFWMATCH-26DEC22BOUMON-MON",
+   "close": "2026-12-29T09:00:00Z"
+  },
+  {
+   "title": "Sarah Boussaffir wins",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXITFWMATCH-26DEC22BOUMON-BOU",
+   "close": "2026-12-29T09:00:00Z"
   },
   {
    "title": "Will over 5.5 goals be scored? \u2014 Over 5.5 goals scored",
@@ -1155,6 +1107,14 @@
    "close": "2026-12-24T12:00:00Z"
   },
   {
+   "title": "Will the maximum temperature be 51-52\u00b0 on Dec 22, 2026? \u2014 51\u00b0 to 52\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTTTN-26DEC22-B51.5",
+   "close": "2026-12-23T04:59:00Z"
+  },
+  {
    "title": "Will the maximum temperature be <64\u00b0 on Dec 22, 2026? \u2014 63\u00b0 or below",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -1209,6 +1169,46 @@
    "total": 1.0121,
    "ticker": "KXHIGHTSFO-26DEC22-T53",
    "close": "2026-12-23T07:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 59-60\u00b0 on Dec 22, 2026? \u2014 59\u00b0 to 60\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTSFO-26DEC22-B59.5",
+   "close": "2026-12-23T07:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 78-79\u00b0 on Dec 22, 2026? \u2014 78\u00b0 to 79\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHAUS-26DEC22-B78.5",
+   "close": "2026-12-23T05:59:00Z"
+  },
+  {
+   "title": "Will the minimum temperature be 35-36\u00b0 on Dec 22, 2026? \u2014 35\u00b0 to 36\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXLOWTLV-26DEC22-B35.5",
+   "close": "2026-12-23T07:59:00Z"
+  },
+  {
+   "title": "Will over 5.5 goals be scored? \u2014 Over 5.5 goals scored",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXVLEAGUE1TOTAL-26DEC22LAIHON-6",
+   "close": "2026-12-24T10:00:00Z"
+  },
+  {
+   "title": "Ethereum price at Dec 22, 2026 at 6am EST? \u2014 $1,480 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXETHD-26DEC2206-T1479.99",
+   "close": "2026-12-22T11:00:00Z"
   }
  ],
  "paper": {
