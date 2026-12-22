@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
 """Paper-trading arbitrage scanner: Kalshi vs Polymarket public prices.
 No accounts, no orders, no money. Writes data.json for the website."""
-import json, re, urllib.request, datetime, math
+import json, re, time, urllib.error, urllib.request, datetime, math
 
 STOP = set("will the a an in on of to be by at for and or is are this that with from before after during win wins winner".split())
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "arb-scanner-paper/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    for attempt, wait in enumerate([0, 5, 15, 30, 60]):
+        if wait: time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "arb-scanner-paper/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 4: raise
 
 def tokens(s):
     return set(w for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in STOP and len(w) > 1)
@@ -21,7 +26,7 @@ def fetch_kalshi():
     for _ in range(30):
         url = "https://api.elections.kalshi.com/trade-api/v2/markets?limit=1000&status=open&mve_filter=exclude"
         if cursor: url += "&cursor=" + cursor
-        d = get(url)
+        d = get(url); time.sleep(0.35)
         for m in d.get("markets", []):
             if m.get("mve_collection_ticker"): continue
             try:
