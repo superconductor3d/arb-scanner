@@ -136,7 +136,10 @@ def main():
                 event_arbs.append({"event":e.get("event_ticker"),"title":e.get("title"),
                   "outcomes":len(asks),"total_cost":round(total,4),"edge":round(1-total,4),
                   "titles":[(m.get("yes_sub_title") or m.get("title") or "") for m in ms][:15],
-                  "verdict":("CHECK RULES" if total<=0.98 and any(any(w in (m.get("yes_sub_title") or "").lower() for w in ("other","field","none","someone else")) for m in ms) else "not proven — outcome list may be incomplete")})
+                  "verdict":("CHECK RULES" if total<=0.98 and any(
+                    (lambda t: ("someone else" in t or "field" in t or t.strip() in ("other","none of the above","any other person","other person"))
+                     and "no other" not in t and "no person" not in t)((m.get("yes_sub_title") or "").lower())
+                    for m in ms) else "not proven — outcome list may be incomplete")})
         cursor=d.get("cursor") or ""
         if not cursor: break
     event_arbs.sort(key=lambda r:-r["edge"])
