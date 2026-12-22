@@ -31,7 +31,16 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 5px;b
 <p id="status"></p>
 </section>
 
-<section class="card"><h2>What it found</h2><div id="rows">Loading…</div>
+<section class="card"><h2>What it found</h2>
+<div class="grid">
+<div><label>Search markets</label><input id="q" type="search" placeholder="Type a name…"></div>
+<div><label>Show</label><input id="onlyok" type="checkbox" style="width:auto;transform:scale(1.6);margin:12px"> <b>Only CHECK RULES</b></div>
+<div><label>Minimum edge: <span id="edgeval">0¢</span></label><input id="minedge" type="range" min="0" max="10" value="0"></div>
+<div><label>Sort by</label><select id="sort" style="font-size:18px;padding:13px;border-radius:12px;width:100%;background:#0b0f14;color:#fff"><option value="edge">Biggest edge</option><option value="match">Best wording match</option><option value="total">Cheapest total</option></select></div>
+</div>
+<p><button id="refresh">↻ Refresh prices now</button></p>
+<p><small id="countdown"></small></p>
+<div id="rows">Loading…</div>
 <p><small>Only “CHECK RULES” with 2¢ or more edge is worth a look. “Not proven” means the wording differs — do not trade it.</small></p></section>
 
 <section id="how" class="card"><h2>How it works — 3 steps</h2>
@@ -68,21 +77,32 @@ function calc(){const y=+$('yes').value/100,n=+$('no').value/100,c=+$('n').value
  return{y,n,c,total,profit}}
 $('calcbtn').onclick=calc;calc();
 function renderLog(){const log=JSON.parse(localStorage.getItem('paperArb')||'[]');
- $('loglist').innerHTML=log.length?log.map(t=>`<p>${t.when}<br>YES ${cent(t.y)} + NO ${cent(t.n)} × ${t.c} → <b class="${t.profit>0?'good':'bad'}">${fmt(t.profit)}</b></p>`).join(''):'<p>No paper trades yet.</p>'}
+ $('loglist').innerHTML=log.length?log.map(t=>`<p>${t.when}<br>YES ${cent(t.y)} + NO ${cent(t.n)} × ${t.c} → <b class="${t.profit>0?'good':'bad'}">${fmt(t.profit)}</b></p>`).join(''):'<p>No paper trades yet.</p>';if(log.length)$('loglist').innerHTML+=`<p class="big">Paper total: <span class="${log.reduce((a,t)=>a+t.profit,0)>0?'good':'bad'}">${fmt(log.reduce((a,t)=>a+t.profit,0))}</span> across ${log.length} trades</p>`}
 $('logbtn').onclick=()=>{const t=calc(),log=JSON.parse(localStorage.getItem('paperArb')||'[]');
  log.unshift({...t,when:new Date().toLocaleString()});localStorage.setItem('paperArb',JSON.stringify(log.slice(0,50)));renderLog()};
 renderLog();
-fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
- const ok=d.rows.filter(r=>r.verdict==='CHECK RULES');
- $('verdict').innerHTML=ok.length?`<span class="good">${ok.length} deal${ok.length>1?'s':''} worth checking</span>`:'No proven deal right now';
- $('status').innerHTML=`That is normal — real gaps are rare.<br>Last scan <b>${new Date(d.generated_at).toLocaleString()}</b><br>Checked ${d.kalshi_markets.toLocaleString()} Kalshi + ${d.poly_markets.toLocaleString()} Polymarket markets · ${d.matched} close matches`;
- $('rows').innerHTML=d.rows.length?d.rows.map(r=>`<div class="cand">
+let DATA=null;
+function renderRows(){if(!DATA)return;const q=$('q').value.toLowerCase(),min=+$('minedge').value/100,only=$('onlyok').checked;
+ $('edgeval').textContent=$('minedge').value+'¢';
+ let rows=DATA.rows.filter(r=>(!only||r.verdict==='CHECK RULES')&&r.edge>=min&&(!q||(r.kalshi_title+r.poly_title).toLowerCase().includes(q)));
+ const k=$('sort').value;rows.sort((a,b)=>k==='match'?b.match_score-a.match_score:k==='total'?a.total_cost-b.total_cost:b.edge-a.edge);
+ $('rows').innerHTML=rows.length?rows.map(r=>`<div class="cand">
   <span class="tag ${r.verdict==='CHECK RULES'?'ok':''}">${r.verdict||'not proven'}</span>
   <p><b>Kalshi:</b> ${r.kalshi_title}<br><b>Polymarket:</b> ${r.poly_title}</p>
   <p class="price">Buy: ${r.combo}<br>Pay ${fmt(r.total_cost)} → get $1.00<br>
-  <span class="${r.edge>0?'good':'bad'}">Edge ${cent(Math.max(r.edge,0))} per pair</span></p>
-  <small>Kalshi YES ${cent(r.kalshi_yes)} / NO ${cent(r.kalshi_no)} · Polymarket YES ${cent(r.poly_yes)} / NO ${cent(r.poly_no)} · wording match ${r.match_score}</small></div>`).join('')
-  :'<p>No close matches right now. Check back after the next scan.</p>';
+  <span class="${r.edge>0?'good':'bad'}">Edge ${cent(Math.max(r.edge,0))} per pair · ${(r.edge*100).toFixed(1)}% return</span></p>
+  <small>Kalshi YES ${cent(r.kalshi_yes)} / NO ${cent(r.kalshi_no)} · Polymarket YES ${cent(r.poly_yes)} / NO ${cent(r.poly_no)} · wording match ${r.match_score}</small>
+  <p><button onclick="navigator.clipboard&&navigator.clipboard.writeText('PAPER PLAN: ${r.combo} | Pay ${fmt(r.total_cost)} get $1 | Kalshi: ${r.kalshi_title.replace(/'/g,'')} | Polymarket: ${r.poly_title.replace(/'/g,'')} | VERIFY RULES MATCH EXACTLY')">Copy paper trade plan</button></p></div>`).join('')
+  :'<p>No markets match those filters. Loosen the edge slider or clear search.</p>'}
+['q','onlyok','minedge','sort'].forEach(id=>$(id).addEventListener('input',renderRows));
+function load(){fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render(d)}).catch(()=>{$('verdict').textContent='Could not load prices'})}
+function render(d){
+ const ok=d.rows.filter(r=>r.verdict==='CHECK RULES');
+ $('verdict').innerHTML=ok.length?`<span class="good">${ok.length} deal${ok.length>1?'s':''} worth checking</span>`:'No proven deal right now';
+ $('status').innerHTML=`That is normal — real gaps are rare.<br>Last scan <b>${new Date(d.generated_at).toLocaleString()}</b><br>Checked ${d.kalshi_markets.toLocaleString()} Kalshi + ${d.poly_markets.toLocaleString()} Polymarket markets · ${d.matched} close matches`;
+ renderRows();
  $('board').innerHTML=`<table><tr><th>Market</th><th>YES</th><th>NO</th><th>Total</th></tr>${d.kalshi_board.slice(0,15).map(r=>`<tr><td>${r.title}</td><td>${cent(r.yes_ask)}</td><td>${cent(r.no_ask)}</td><td>${fmt(r.total)}</td></tr>`).join('')}</table>`;
-}).catch(()=>{$('verdict').textContent='Could not load prices';$('status').textContent='Scan may still be running. Refresh in a minute.'});
+}
+$('refresh').onclick=load;load();setInterval(load,60000);
+let secs=60;setInterval(()=>{secs=secs<=1?60:secs-1;$('countdown').textContent='Auto-refresh in '+secs+'s · scanner rescans every 15 min'},1000);
 </script></body></html>
