@@ -18,7 +18,7 @@ def kalshi_fee(p):  # per contract, general taker rate
 
 def fetch_kalshi():
     out, cursor = [], ""
-    for _ in range(6):
+    for _ in range(30):
         url = "https://api.elections.kalshi.com/trade-api/v2/markets?limit=1000&status=open&mve_filter=exclude"
         if cursor: url += "&cursor=" + cursor
         d = get(url)
@@ -40,8 +40,10 @@ def fetch_kalshi():
 
 def fetch_poly():
     out = []
-    for offset in range(0, 2000, 100):
-        d = get(f"https://gamma-api.polymarket.com/markets?limit=100&offset={offset}&active=true&closed=false&order=volume24hr&ascending=false")
+    for offset in range(0, 6000, 100):
+        try: d = get(f"https://gamma-api.polymarket.com/markets?limit=100&offset={offset}&active=true&closed=false&order=volume24hr&ascending=false")
+        except Exception: break
+        if not d: break
         for m in d:
             try:
                 prices = [float(x) for x in json.loads(m["outcomePrices"])]
@@ -110,7 +112,7 @@ def main():
     # the event's own nested market list (complete outcome set). Exactly one
     # YES pays $1, so buying YES on every outcome under $1 after fees is locked.
     event_arbs=[]; cursor=""
-    for _ in range(12):
+    for _ in range(40):
         url="https://api.elections.kalshi.com/trade-api/v2/events?limit=200&status=open&with_nested_markets=true"
         if cursor: url+="&cursor="+cursor
         try: d=get(url)
@@ -133,10 +135,42 @@ def main():
         cursor=d.get("cursor") or ""
         if not cursor: break
     event_arbs.sort(key=lambda r:-r["edge"])
+    # Crypto cross-exchange: same coin, buy at lowest ask, sell at highest bid.
+    # Public tickers only. Net edge subtracts 0.6% round-trip fee/spread buffer.
+    crypto=[]
+    coins=["BTC","ETH","SOL","XRP","DOGE","ADA","LTC","LINK","AVAX","DOT"]
+    quotes={c:[] for c in coins}
+    def add(venue,coin,bid,ask):
+        try:
+            bid,ask=float(bid),float(ask)
+            if bid>0 and ask>0: quotes[coin].append({"venue":venue,"bid":bid,"ask":ask})
+        except Exception: pass
+    for c in coins:
+        try:
+            d=get(f"https://api.exchange.coinbase.com/products/{c}-USD/ticker"); add("Coinbase",c,d["bid"],d["ask"])
+        except Exception: pass
+        try:
+            d=get(f"https://api.kraken.com/0/public/Ticker?pair={c}USD"); r=list(d["result"].values())[0]; add("Kraken",c,r["b"][0],r["a"][0])
+        except Exception: pass
+        try:
+            d=get(f"https://www.bitstamp.net/api/v2/ticker/{c.lower()}usd/"); add("Bitstamp",c,d["bid"],d["ask"])
+        except Exception: pass
+        try:
+            d=get(f"https://api.gemini.com/v1/pubticker/{c.lower()}usd"); add("Gemini",c,d["bid"],d["ask"])
+        except Exception: pass
+    for c,qs in quotes.items():
+        if len(qs)<2: continue
+        buy=min(qs,key=lambda x:x["ask"]); sell=max(qs,key=lambda x:x["bid"])
+        gross=(sell["bid"]-buy["ask"])/buy["ask"]; net=gross-0.006
+        crypto.append({"coin":c,"buy_venue":buy["venue"],"buy_ask":buy["ask"],
+          "sell_venue":sell["venue"],"sell_bid":sell["bid"],"gross_pct":round(gross*100,3),
+          "net_pct":round(net*100,3),"venues":len(qs),
+          "verdict":("CHECK RULES" if net>=0.002 and buy["venue"]!=sell["venue"] else "not proven")})
+    crypto.sort(key=lambda r:-r["net_pct"])
     data = {"generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
             "kalshi_markets": len(kal), "poly_markets": len(poly),
             "matched": len(dedup), "arbs_found": sum(1 for r in dedup if r["verdict"] == "CHECK RULES"),
-            "rows": dedup[:60], "event_arbs": event_arbs[:20],
+            "rows": dedup, "event_arbs": event_arbs, "crypto": crypto,
             "kalshi_board": sorted(
                 ({"title": k["title"], "yes_ask": k["yes_ask"], "no_ask": k["no_ask"],
                   "total": round(k["yes_ask"] + kalshi_fee(k["yes_ask"]) + k["no_ask"] + kalshi_fee(k["no_ask"]), 4),

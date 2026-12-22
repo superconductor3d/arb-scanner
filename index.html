@@ -26,6 +26,9 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 5px;b
 <h1>Arbitrage Scanner</h1>
 <p><b>Paper only. No real money.</b> It checks Kalshi vs Polymarket every 15 minutes for one thing: the same bet priced two different ways.</p>
 
+<section class="card hero"><h2>Income dashboard (paper)</h2>
+<label>Initial investment ($)</label><input id="capital" type="number" value="1000" min="1" style="max-width:260px;margin:auto">
+<div class="verdict" id="income">—</div><p id="income-note"></p></section>
 <section id="now" class="card hero">
 <div class="verdict" id="verdict">Checking latest prices…</div>
 <p id="status"></p>
@@ -46,6 +49,9 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 5px;b
 <section class="card"><h2>Kalshi multi-outcome deals</h2>
 <p>Some Kalshi events have many outcomes and exactly one wins. If buying YES on <b>every</b> outcome costs under $1 total, profit is locked — no second site needed.</p>
 <div id="events">Loading…</div></section>
+<section class="card"><h2>Crypto — worldwide exchanges</h2>
+<p>Same coin on Coinbase, Kraken, Bitstamp, Gemini. Buy lowest ask, sell highest bid. Net subtracts a 0.6% fee buffer — most gaps die there, which is the honest answer.</p>
+<div id="crypto">Loading…</div></section>
 <section id="how" class="card"><h2>How it works — 3 steps</h2>
 <div class="step"><div class="num">1</div><p><b>Buy YES on one site.</b><br>Example: YES costs 45¢ on Kalshi.</p></div>
 <div class="step"><div class="num">2</div><p><b>Buy NO on the other site.</b><br>Example: NO costs 50¢ on Polymarket.</p></div>
@@ -82,7 +88,7 @@ $('calcbtn').onclick=calc;calc();
 function renderLog(){const log=JSON.parse(localStorage.getItem('paperArb')||'[]');
  $('loglist').innerHTML=log.length?log.map(t=>`<p>${t.when}<br>YES ${cent(t.y)} + NO ${cent(t.n)} × ${t.c} → <b class="${t.profit>0?'good':'bad'}">${fmt(t.profit)}</b></p>`).join(''):'<p>No paper trades yet.</p>';if(log.length)$('loglist').innerHTML+=`<p class="big">Paper total: <span class="${log.reduce((a,t)=>a+t.profit,0)>0?'good':'bad'}">${fmt(log.reduce((a,t)=>a+t.profit,0))}</span> across ${log.length} trades</p>`}
 $('logbtn').onclick=()=>{const t=calc(),log=JSON.parse(localStorage.getItem('paperArb')||'[]');
- log.unshift({...t,when:new Date().toLocaleString()});localStorage.setItem('paperArb',JSON.stringify(log.slice(0,50)));renderLog()};
+ log.unshift({...t,when:new Date().toLocaleString()});localStorage.setItem('paperArb',JSON.stringify(log));renderLog()};
 renderLog();
 let DATA=null;
 function renderRows(){if(!DATA)return;const q=$('q').value.toLowerCase(),min=+$('minedge').value/100,only=$('onlyok').checked;
@@ -110,7 +116,19 @@ function render(d){
   <p class="price">Pay ${fmt(r.total_cost)} → get $1.00<br><span class="${r.edge>0?'good':'bad'}">Edge ${cent(Math.max(r.edge,0))} per set</span></p>
   <small>Verify the event is mutually exclusive and complete before any trade.</small></div>`).join('')
   :'<p>No multi-outcome deal under $1.02 right now. That is normal.</p>';
- $('board').innerHTML=`<table><tr><th>Market</th><th>YES</th><th>NO</th><th>Total</th></tr>${d.kalshi_board.slice(0,15).map(r=>`<tr><td>${r.title}</td><td>${cent(r.yes_ask)}</td><td>${cent(r.no_ask)}</td><td>${fmt(r.total)}</td></tr>`).join('')}</table>`;
+ $('crypto').innerHTML=(d.crypto||[]).map(r=>`<div class="cand"><span class="tag ${r.verdict==='CHECK RULES'?'ok':''}">${r.verdict}</span>
+  <p class="price">${r.coin}: buy ${r.buy_venue} $${r.buy_ask} → sell ${r.sell_venue} $${r.sell_bid}</p>
+  <p>Gross ${r.gross_pct}% · <b class="${r.net_pct>0?'good':'bad'}">Net after fees ${r.net_pct}%</b> · ${r.venues} exchanges checked</p></div>`).join('')||'<p>No crypto data.</p>';
+ function income(){const cap=+$('capital').value||0;
+  const deals=[...d.rows.filter(r=>r.verdict==='CHECK RULES').map(r=>r.edge/r.total_cost),
+               ...(d.event_arbs||[]).filter(r=>r.verdict==='CHECK RULES').map(r=>r.edge/r.total_cost),
+               ...(d.crypto||[]).filter(r=>r.verdict==='CHECK RULES').map(r=>r.net_pct/100)];
+  if(!deals.length){$('income').textContent='$0.00 paper income';$('income-note').innerHTML=`Initial investment ${fmt(cap)} · <b>0 qualifying deals right now</b> across prediction markets + crypto, worldwide. Automated scan keeps looking every 15 minutes. $0 is the honest number — not a fake 3.8%.`;return}
+  const per=cap/deals.length,total=deals.reduce((a,e)=>a+per*e,0);
+  $('income').textContent=fmt(total)+' paper income';
+  $('income-note').innerHTML=`Initial investment ${fmt(cap)} split across ${deals.length} qualifying deals. Paper only — verify rules, fees, and that prices still exist before any real trade.`}
+ $('capital').oninput=income;income();
+ $('board').innerHTML=`<table><tr><th>Market</th><th>YES</th><th>NO</th><th>Total</th></tr>${d.kalshi_board.map(r=>`<tr><td>${r.title}</td><td>${cent(r.yes_ask)}</td><td>${cent(r.no_ask)}</td><td>${fmt(r.total)}</td></tr>`).join('')}</table>`;
 }
 $('refresh').onclick=load;load();setInterval(load,60000);
 let secs=60;setInterval(()=>{secs=secs<=1?60:secs-1;$('countdown').textContent='Auto-refresh in '+secs+'s · scanner rescans every 15 min'},1000);
