@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T19:06:49.018888+00:00",
- "kalshi_markets": 27085,
- "poly_markets": 2050,
+ "generated_at": "2026-12-23T19:55:43.725065+00:00",
+ "kalshi_markets": 26941,
+ "poly_markets": 2057,
  "matched": 4,
  "arbs_found": 0,
  "rows": [
@@ -9,19 +9,19 @@
    "kalshi_title": "Will MECCHA CHAMELEON win the Defies Description Award at the 2026 Steam Awards?",
    "poly_title": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
    "match_score": 0.88,
-   "kalshi_yes": 0.74,
+   "kalshi_yes": 0.72,
    "kalshi_no": 0.36,
-   "poly_yes": 0.621,
-   "poly_no": 0.439,
+   "poly_yes": 0.613,
+   "poly_no": 0.432,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 0.9972,
-   "edge": 0.0028,
+   "total_cost": 0.9892,
+   "edge": 0.0108,
    "verdict": "not proven",
    "date_gap_hours": 8746.0,
    "kalshi_close": "2028-01-02T15:00:00Z",
    "poly_close": "2027-01-03T04:59:00Z",
-   "kalshi_volume": 340.37,
-   "poly_volume24h": 3092.266317,
+   "kalshi_volume": 358.28,
+   "poly_volume24h": 3111.282874,
    "close": "2028-01-02T15:00:00Z",
    "ticker": "KXSTEAMAWARDS-DD27-MEC",
    "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102"
@@ -33,10 +33,10 @@
    "kalshi_yes": 0.057,
    "kalshi_no": 0.99,
    "poly_yes": 0.039,
-   "poly_no": 0.966,
+   "poly_no": 0.964,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.0268,
-   "edge": -0.0268,
+   "total_cost": 1.0248,
+   "edge": -0.0248,
    "verdict": "not proven",
    "date_gap_hours": 8746.0,
    "kalshi_close": "2029-11-07T15:00:00Z",
@@ -54,10 +54,10 @@
    "kalshi_yes": 0.32,
    "kalshi_no": 0.74,
    "poly_yes": 0.31,
-   "poly_no": 0.717,
+   "poly_no": 0.718,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.0523,
-   "edge": -0.0523,
+   "total_cost": 1.0533,
+   "edge": -0.0533,
    "verdict": "not proven",
    "date_gap_hours": 8746.0,
    "kalshi_close": "2028-01-02T15:00:00Z",
@@ -75,7 +75,7 @@
    "kalshi_yes": 0.93,
    "kalshi_no": 0.08,
    "poly_yes": 0.99,
-   "poly_no": 0.97,
+   "poly_no": 0.96,
    "combo": "Polymarket YES + Kalshi NO",
    "total_cost": 1.0752,
    "edge": -0.0752,
@@ -783,6 +783,26 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXUFCTITLE-LHW27",
+   "title": "Light Heavyweight Title on Dec 31, 2027?",
+   "outcomes": 10,
+   "total_cost": 1.0028,
+   "edge": -0.0028,
+   "titles": [
+    "Magomed Ankalaev",
+    "Alex Pereira",
+    "Ji\u0159\u00ed Proch\u00e1zka",
+    "Carlos Ulberg",
+    "Khalil Rountree Jr.",
+    "Jan B\u0142achowicz",
+    "Jamahal Hill",
+    "Aleksandar Raki\u0107",
+    "Khamzat Chimaev",
+    "Azamat Murzakanov"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXRPRESPRIMARY-28VT",
    "title": "Vermont Republican presidential primary winner?",
    "outcomes": 6,
@@ -906,27 +926,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXFRPRES1RDEPT1ST-27VALDEMARNE-1",
-   "title": "French presidential first round: who wins Val-de-Marne?",
-   "outcomes": 11,
-   "total_cost": 1.0174,
-   "edge": -0.0174,
-   "titles": [
-    "Jean-Luc M\u00e9lenchon",
-    "Rapha\u00ebl Glucksmann",
-    "David Lisnard",
-    "Marine Le Pen",
-    "Jordan Bardella",
-    "\u00c9douard Philippe",
-    "Gabriel Attal",
-    "Bruno Retailleau",
-    "Fran\u00e7ois Hollande",
-    "Dominique de Villepin",
-    "\u00c9ric Zemmour"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXDPRESPRIMARY-28CO",
    "title": "Colorado Democratic presidential primary winner?",
    "outcomes": 15,
@@ -954,88 +953,88 @@
  ],
  "crypto": [
   {
-   "coin": "ADA",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.12695,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.12696,
-   "gross_pct": 0.008,
-   "net_pct": -1.992,
-   "venues": 3,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOGE",
+   "coin": "XRP",
    "buy_venue": "Kraken",
-   "buy_ask": 0.0492116,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.049214,
-   "gross_pct": 0.005,
-   "net_pct": -1.995,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ETH",
-   "buy_venue": "Kraken",
-   "buy_ask": 1515.67,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 1515.71,
-   "gross_pct": 0.003,
-   "net_pct": -1.997,
+   "buy_ask": 0.77103,
+   "sell_venue": "Gemini",
+   "sell_bid": 0.77124,
+   "gross_pct": 0.027,
+   "net_pct": -1.973,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "BTC",
-   "buy_venue": "Coinbase",
-   "buy_ask": 46988.72,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 46989.88,
-   "gross_pct": 0.002,
-   "net_pct": -1.998,
+   "buy_venue": "Bitstamp",
+   "buy_ask": 47074.48,
+   "sell_venue": "Gemini",
+   "sell_bid": 47082.5,
+   "gross_pct": 0.017,
+   "net_pct": -1.983,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "XRP",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.77268,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.77269,
-   "gross_pct": 0.001,
-   "net_pct": -1.999,
+   "coin": "ETH",
+   "buy_venue": "Coinbase",
+   "buy_ask": 1513.32,
+   "sell_venue": "Kraken",
+   "sell_bid": 1513.58,
+   "gross_pct": 0.017,
+   "net_pct": -1.983,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "SOL",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 59.598,
+   "buy_venue": "Coinbase",
+   "buy_ask": 59.38,
    "sell_venue": "Bitstamp",
-   "sell_bid": 59.597,
-   "gross_pct": -0.002,
-   "net_pct": -2.002,
+   "sell_bid": 59.385,
+   "gross_pct": 0.008,
+   "net_pct": -1.992,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.049326,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.0493254,
+   "gross_pct": -0.001,
+   "net_pct": -2.001,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "AVAX",
    "buy_venue": "Bitstamp",
-   "buy_ask": 5.7574,
-   "sell_venue": "Coinbase",
-   "sell_bid": 5.757,
-   "gross_pct": -0.007,
-   "net_pct": -2.007,
+   "buy_ask": 5.7525,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 5.7518,
+   "gross_pct": -0.012,
+   "net_pct": -2.012,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "DOT",
+   "coin": "ADA",
    "buy_venue": "Coinbase",
-   "buy_ask": 0.5517,
-   "sell_venue": "Kraken",
-   "sell_bid": 0.5516,
+   "buy_ask": 0.12669,
+   "sell_venue": "Coinbase",
+   "sell_bid": 0.12667,
+   "gross_pct": -0.016,
+   "net_pct": -2.016,
+   "venues": 3,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LINK",
+   "buy_venue": "Kraken",
+   "buy_ask": 7.68335,
+   "sell_venue": "Coinbase",
+   "sell_bid": 7.682,
    "gross_pct": -0.018,
    "net_pct": -2.018,
    "venues": 4,
@@ -1044,49 +1043,89 @@
   {
    "coin": "LTC",
    "buy_venue": "Bitstamp",
-   "buy_ask": 42.823,
-   "sell_venue": "Coinbase",
-   "sell_bid": 42.812,
-   "gross_pct": -0.026,
-   "net_pct": -2.026,
+   "buy_ask": 42.703,
+   "sell_venue": "Kraken",
+   "sell_bid": 42.69,
+   "gross_pct": -0.03,
+   "net_pct": -2.03,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "LINK",
-   "buy_venue": "Coinbase",
-   "buy_ask": 7.717,
-   "sell_venue": "Coinbase",
-   "sell_bid": 7.715,
-   "gross_pct": -0.026,
-   "net_pct": -2.026,
+   "coin": "DOT",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.55,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.5498,
+   "gross_pct": -0.036,
+   "net_pct": -2.036,
    "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
   {
-   "title": "ETH price up in next 15 mins? \u2014 Target Price: $1,510.31",
-   "yes_ask": 0.956,
-   "no_ask": 0.045,
-   "total": 1.0071,
-   "ticker": "KXETH15M-26DEC231415-15",
-   "close": "2026-12-23T19:15:00Z"
+   "title": "Gold price up in next 15 mins? \u2014 Target Price: $3,607.58",
+   "yes_ask": 0.996,
+   "no_ask": 0.005,
+   "total": 1.0017,
+   "ticker": "KXGOLD15M-26DEC231500-00",
+   "close": "2026-12-23T20:00:00Z"
+  },
+  {
+   "title": "Silver price up in next 15 mins? \u2014 Target Price: $41.687",
+   "yes_ask": 0.992,
+   "no_ask": 0.009,
+   "total": 1.0023,
+   "ticker": "KXSILVER15M-26DEC231500-00",
+   "close": "2026-12-23T20:00:00Z"
+  },
+  {
+   "title": "SOL price up in next 15 mins? \u2014 Target Price: $59.2315",
+   "yes_ask": 0.986,
+   "no_ask": 0.015,
+   "total": 1.0031,
+   "ticker": "KXSOL15M-26DEC231500-00",
+   "close": "2026-12-23T20:00:00Z"
+  },
+  {
+   "title": "DOGE price up in next 15 mins? \u2014 Target Price: $0.0492205",
+   "yes_ask": 0.982,
+   "no_ask": 0.019,
+   "total": 1.0037,
+   "ticker": "KXDOGE15M-26DEC231500-00",
+   "close": "2026-12-23T20:00:00Z"
   },
   {
    "title": "Nikola Joki\u0107 player threes escalator",
-   "yes_ask": 0.0163,
+   "yes_ask": 0.0159,
    "no_ask": 0.9899,
-   "total": 1.0081,
+   "total": 1.0076,
    "ticker": "KXNBAESCALATOR3PT-26DEC23DENLAL-DENNJOKIC15",
    "close": "2026-12-26T03:00:00Z"
   },
   {
-   "title": "Will the temp in Coastal Los Angeles be above 61.99\u00b0 on Dec 23, 2026 at 3pm EST? \u2014 62\u00b0 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
+   "title": "HYPE price up in next 15 mins? \u2014 Target Price: $68.7985",
+   "yes_ask": 0.041,
+   "no_ask": 0.962,
+   "total": 1.0084,
+   "ticker": "KXHYPE15M-26DEC231500-00",
+   "close": "2026-12-23T20:00:00Z"
+  },
+  {
+   "title": "Paul George player threes escalator",
+   "yes_ask": 0.0519,
+   "no_ask": 0.9519,
+   "total": 1.0106,
+   "ticker": "KXNBAESCALATOR3PT-26DEC23PORBOS-BOSPGEORGE13",
+   "close": "2026-12-26T00:30:00Z"
+  },
+  {
+   "title": "Will the temp in Miami be above 80.99\u00b0 on Dec 23, 2026 at 3pm EST? \u2014 81\u00b0 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXTEMPLAXHS-26DEC2315-T61.99",
+   "ticker": "KXTEMPMIAH-26DEC2315-T80.99",
    "close": "2026-12-23T20:00:00Z"
   },
   {
@@ -1098,28 +1137,28 @@
    "close": "2026-12-31T13:29:00Z"
   },
   {
-   "title": "Xavier wins by over 7.5 points",
+   "title": "Full Game: Over 174.5 points scored",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNCAAWBSPREAD-26DEC23XAVHALL-XAV8",
-   "close": "2026-12-25T17:00:00Z"
+   "ticker": "KXNCAAMBTOTAL-26DEC23OHIORMU-175",
+   "close": "2026-12-25T19:00:00Z"
   },
   {
-   "title": "Over 179.5 points scored",
+   "title": "Loyola Chicago wins by over 6.5 points",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXFIBAECUPTOTAL-26DEC231230TRITRE-180",
-   "close": "2026-12-25T17:30:00Z"
+   "ticker": "KXNCAAWBSPREAD-26DEC23CSULCHI-LCHI7",
+   "close": "2026-12-25T18:00:00Z"
   },
   {
-   "title": "Will Diesel Price on December 24, 2026 be above $5.000?",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
+   "title": "SMU wins by over 1.5 points",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXDIESELD-26DEC24-T5.000",
-   "close": "2026-12-24T04:59:00Z"
+   "ticker": "KXNCAAWBSPREAD-26DEC23IWSMU-SMU2",
+   "close": "2026-12-25T18:00:00Z"
   },
   {
    "title": "Will Diesel Price on December 24, 2026 be above $4.975?",
@@ -1127,14 +1166,6 @@
    "no_ask": 0.02,
    "total": 1.0121,
    "ticker": "KXDIESELD-26DEC24-T4.975",
-   "close": "2026-12-24T04:59:00Z"
-  },
-  {
-   "title": "Will average **gas prices** be above $3.3650? \u2014 Above 3.3650",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXAAAGASD-26DEC24-3.3650",
    "close": "2026-12-24T04:59:00Z"
   },
   {
@@ -1270,40 +1301,8 @@
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBA3DPROT-26DEC23HOUPHI-HOUATHOMPSON1",
-   "close": "2026-12-26T00:30:00Z"
-  },
-  {
-   "title": "Amen Thompson: Triple Double",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
    "ticker": "KXNBA3D-26DEC23HOUPHI-HOUATHOMPSON1",
    "close": "2026-12-26T00:30:00Z"
-  },
-  {
-   "title": "Fernando Mendoza: 3+ touchdowns",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNFLTD-26DEC27TENLV-LVFMENDOZA15-3",
-   "close": "2026-12-29T21:05:00Z"
-  },
-  {
-   "title": "Marquette wins the 1st half by over 23.5 points \u2014 Marquette wins by over 23.5 points",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNCAAMB1HSPREAD-26DEC23MARQBUT-MARQ24",
-   "close": "2026-12-25T23:00:00Z"
-  },
-  {
-   "title": "Elijah Sarratt: 2+ touchdowns",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNFLTD-26DEC27CLEBAL-BALESARRATT13-2",
-   "close": "2026-12-29T18:00:00Z"
   }
  ],
  "paper": {
