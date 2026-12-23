@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T17:19:56.679089+00:00",
- "kalshi_markets": 26494,
- "poly_markets": 2031,
+ "generated_at": "2026-12-23T18:11:24.024588+00:00",
+ "kalshi_markets": 27125,
+ "poly_markets": 2062,
  "matched": 4,
  "arbs_found": 0,
  "rows": [
@@ -11,17 +11,17 @@
    "match_score": 0.88,
    "kalshi_yes": 0.73,
    "kalshi_no": 0.36,
-   "poly_yes": 0.629,
-   "poly_no": 0.396,
+   "poly_yes": 0.635,
+   "poly_no": 0.392,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0052,
-   "edge": -0.0052,
+   "total_cost": 1.0112,
+   "edge": -0.0112,
    "verdict": "not proven",
    "date_gap_hours": 8746.0,
    "kalshi_close": "2028-01-02T15:00:00Z",
    "poly_close": "2027-01-03T04:59:00Z",
    "kalshi_volume": 340.37,
-   "poly_volume24h": 3036.406202,
+   "poly_volume24h": 3033.378679,
    "close": "2028-01-02T15:00:00Z",
    "ticker": "KXSTEAMAWARDS-DD27-MEC",
    "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102"
@@ -42,7 +42,7 @@
    "kalshi_close": "2029-11-07T15:00:00Z",
    "poly_close": "2028-11-08T04:59:00Z",
    "kalshi_volume": 0.0,
-   "poly_volume24h": 156418.6368,
+   "poly_volume24h": 154645.5168,
    "close": "2029-11-07T15:00:00Z",
    "ticker": "KXPRESSTATEPERSON-IA-28-AELS",
    "slug": "will-abdul-el-sayed-win-the-2028-us-presidential-election"
@@ -52,18 +52,18 @@
    "poly_title": "Will \"ELDEN RING\" win Hall of Fame at the 2026 Steam Awards?",
    "match_score": 0.88,
    "kalshi_yes": 0.32,
-   "kalshi_no": 0.78,
-   "poly_yes": 0.287,
-   "poly_no": 0.736,
+   "kalshi_no": 0.77,
+   "poly_yes": 0.31,
+   "poly_no": 0.718,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.0713,
-   "edge": -0.0713,
+   "total_cost": 1.0533,
+   "edge": -0.0533,
    "verdict": "not proven",
    "date_gap_hours": 8746.0,
    "kalshi_close": "2028-01-02T15:00:00Z",
    "poly_close": "2027-01-03T04:59:00Z",
    "kalshi_volume": 0.0,
-   "poly_volume24h": 1770.392207,
+   "poly_volume24h": 1964.974147,
    "close": "2028-01-02T15:00:00Z",
    "ticker": "KXSTEAMAWARDS-HOF27-ELD",
    "slug": "will-elden-ring-win-hall-of-fame-steam-awards-20270102"
@@ -72,18 +72,18 @@
    "kalshi_title": "Wendell Carter Jr.: 4+ rebounds",
    "poly_title": "Wendell Carter Jr.: Rebounds O/U 1.5",
    "match_score": 1.0,
-   "kalshi_yes": 0.94,
-   "kalshi_no": 0.09,
+   "kalshi_yes": 0.93,
+   "kalshi_no": 0.08,
    "poly_yes": 0.99,
    "poly_no": 0.97,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0858,
-   "edge": -0.0858,
+   "total_cost": 1.0752,
+   "edge": -0.0752,
    "verdict": "not proven",
    "date_gap_hours": 48.0,
    "kalshi_close": "2026-12-26T00:00:00Z",
    "poly_close": "2026-12-24T00:00:00Z",
-   "kalshi_volume": 0.0,
+   "kalshi_volume": 1.43,
    "poly_volume24h": 2604.0,
    "close": "2026-12-26T00:00:00Z",
    "ticker": "KXNBAREB-26DEC23CHAORL-ORLWCARTER34-4",
@@ -162,8 +162,8 @@
    "event": "KXDTICKET-28NOV07",
    "title": "2028 Democratic Presidential ticket",
    "outcomes": 27,
-   "total_cost": 0.6462,
-   "edge": 0.3538,
+   "total_cost": 0.642,
+   "edge": 0.358,
    "titles": [
     "Gavin Newsom and Gretchen Whitmer",
     "Gavin Newsom and Alexandria Ocasio-Cortez",
@@ -245,8 +245,8 @@
    "event": "KXPRESMATCHUP-28NOV07",
    "title": "2028 Presidential matchup",
    "outcomes": 30,
-   "total_cost": 0.7437,
-   "edge": 0.2563,
+   "total_cost": 0.7406,
+   "edge": 0.2594,
    "titles": [
     "Gavin Newsom v. JD Vance",
     "Gavin Newsom v. Marco Rubio",
@@ -270,8 +270,8 @@
    "event": "KXXISUCCESSOR-45JAN01",
    "title": "Who will be named as Xi Jinping's successor?",
    "outcomes": 16,
-   "total_cost": 0.7923,
-   "edge": 0.2077,
+   "total_cost": 0.7966,
+   "edge": 0.2034,
    "titles": [
     "Ding Xuexiang",
     "Chen Jining",
@@ -457,6 +457,22 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXRPRESPRIMARY-28GU",
+   "title": "Guam Republican presidential caucus winner?",
+   "outcomes": 6,
+   "total_cost": 0.9269,
+   "edge": 0.0731,
+   "titles": [
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXNEXTTRILLIONAIRE-33",
    "title": "Who will be the world's second trillionaire?",
    "outcomes": 11,
@@ -566,11 +582,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXRPRESPRIMARY-28GU",
-   "title": "Guam Republican presidential caucus winner?",
+   "event": "KXRPRESPRIMARY-28AS",
+   "title": "American Samoa Republican presidential caucus winner?",
    "outcomes": 6,
-   "total_cost": 0.958,
-   "edge": 0.042,
+   "total_cost": 0.9585,
+   "edge": 0.0415,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -582,11 +598,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXRPRESPRIMARY-28AS",
-   "title": "American Samoa Republican presidential caucus winner?",
+   "event": "KXRPRESPRIMARY-28VI",
+   "title": "U.S. Virgin Islands Republican presidential caucus winner?",
    "outcomes": 6,
-   "total_cost": 0.9585,
-   "edge": 0.0415,
+   "total_cost": 0.9753,
+   "edge": 0.0247,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -672,8 +688,8 @@
    "event": "KXRPRESPRIMARY-28DE",
    "title": "Delaware Republican presidential primary winner?",
    "outcomes": 6,
-   "total_cost": 0.9882,
-   "edge": 0.0118,
+   "total_cost": 0.9871,
+   "edge": 0.0129,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -767,11 +783,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXRPRESPRIMARY-28VI",
-   "title": "U.S. Virgin Islands Republican presidential caucus winner?",
+   "event": "KXRPRESPRIMARY-28VT",
+   "title": "Vermont Republican presidential primary winner?",
    "outcomes": 6,
-   "total_cost": 1.0087,
-   "edge": -0.0087,
+   "total_cost": 1.0103,
+   "edge": -0.0103,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -783,23 +799,18 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXFRPRES1RDEPT1ST-27PARIS-1",
-   "title": "French presidential first round: who wins Paris?",
-   "outcomes": 11,
-   "total_cost": 1.0113,
-   "edge": -0.0113,
+   "event": "KXRPRESPRIMARY-28MP",
+   "title": "Northern Mariana Islands Republican presidential caucus winner?",
+   "outcomes": 6,
+   "total_cost": 1.0116,
+   "edge": -0.0116,
    "titles": [
-    "Jean-Luc M\u00e9lenchon",
-    "David Lisnard",
-    "Rapha\u00ebl Glucksmann",
-    "\u00c9douard Philippe",
-    "Marine Le Pen",
-    "Jordan Bardella",
-    "Gabriel Attal",
-    "Bruno Retailleau",
-    "Fran\u00e7ois Hollande",
-    "Dominique de Villepin",
-    "\u00c9ric Zemmour"
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -813,22 +824,6 @@
     "Significant decrease",
     "No significant difference",
     "Significant increase"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXRPRESPRIMARY-28VT",
-   "title": "Vermont Republican presidential primary winner?",
-   "outcomes": 6,
-   "total_cost": 1.0125,
-   "edge": -0.0125,
-   "titles": [
-    "J.D. Vance",
-    "Marco Rubio",
-    "Ron DeSantis",
-    "Tucker Carlson",
-    "Thomas Massie",
-    "John McEntee"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -959,124 +954,164 @@
  ],
  "crypto": [
   {
+   "coin": "ADA",
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.12607,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.126105,
+   "gross_pct": 0.028,
+   "net_pct": -1.972,
+   "venues": 3,
+   "verdict": "not proven"
+  },
+  {
    "coin": "BTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 46829.7,
-   "sell_venue": "Gemini",
-   "sell_bid": 46838.51,
-   "gross_pct": 0.019,
-   "net_pct": -1.981,
+   "buy_venue": "Coinbase",
+   "buy_ask": 46801.38,
+   "sell_venue": "Kraken",
+   "sell_bid": 46807.9,
+   "gross_pct": 0.014,
+   "net_pct": -1.986,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ETH",
    "buy_venue": "Coinbase",
-   "buy_ask": 1505.04,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 1505.25,
-   "gross_pct": 0.014,
-   "net_pct": -1.986,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "XRP",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.7634,
+   "buy_ask": 1510.83,
    "sell_venue": "Kraken",
-   "sell_bid": 0.76351,
-   "gross_pct": 0.014,
-   "net_pct": -1.986,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "SOL",
-   "buy_venue": "Coinbase",
-   "buy_ask": 58.69,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 58.695,
-   "gross_pct": 0.009,
-   "net_pct": -1.991,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LINK",
-   "buy_venue": "Coinbase",
-   "buy_ask": 7.641,
-   "sell_venue": "Kraken",
-   "sell_bid": 7.64149,
-   "gross_pct": 0.006,
-   "net_pct": -1.994,
+   "sell_bid": 1510.9,
+   "gross_pct": 0.005,
+   "net_pct": -1.995,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOGE",
    "buy_venue": "Kraken",
-   "buy_ask": 0.0486196,
+   "buy_ask": 0.0489934,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.048619,
-   "gross_pct": -0.001,
-   "net_pct": -2.001,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ADA",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.1254,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.12539,
-   "gross_pct": -0.008,
-   "net_pct": -2.008,
-   "venues": 3,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.6821,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 5.6814,
-   "gross_pct": -0.012,
-   "net_pct": -2.012,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 42.154,
-   "sell_venue": "Coinbase",
-   "sell_bid": 42.141,
-   "gross_pct": -0.031,
-   "net_pct": -2.031,
+   "sell_bid": 0.048996,
+   "gross_pct": 0.005,
+   "net_pct": -1.995,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOT",
    "buy_venue": "Coinbase",
-   "buy_ask": 0.5424,
+   "buy_ask": 0.5478,
    "sell_venue": "Kraken",
-   "sell_bid": 0.5421,
-   "gross_pct": -0.055,
-   "net_pct": -2.055,
+   "sell_bid": 0.5478,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "XRP",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.76731,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.7673,
+   "gross_pct": -0.001,
+   "net_pct": -2.001,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "SOL",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 58.985,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 58.984,
+   "gross_pct": -0.002,
+   "net_pct": -2.002,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "AVAX",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 5.731,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 5.7302,
+   "gross_pct": -0.014,
+   "net_pct": -2.014,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LINK",
+   "buy_venue": "Coinbase",
+   "buy_ask": 7.674,
+   "sell_venue": "Kraken",
+   "sell_bid": 7.67214,
+   "gross_pct": -0.024,
+   "net_pct": -2.024,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LTC",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 42.251,
+   "sell_venue": "Kraken",
+   "sell_bid": 42.24,
+   "gross_pct": -0.026,
+   "net_pct": -2.026,
    "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
   {
-   "title": "Will the temp in New York City be above 58.99\u00b0 on Dec 23, 2026 at 1pm EST? \u2014 59\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
+   "title": "Gold price up in next 15 mins? \u2014 Target Price: $3,610.61",
+   "yes_ask": 0.004,
+   "no_ask": 0.997,
+   "total": 1.0016,
+   "ticker": "KXGOLD15M-26DEC231315-15",
+   "close": "2026-12-23T18:15:00Z"
+  },
+  {
+   "title": "NEAR price up in next 15 mins? \u2014 Target Price: $2.1816",
+   "yes_ask": 0.996,
+   "no_ask": 0.005,
+   "total": 1.0017,
+   "ticker": "KXNEAR15M-26DEC231315-15",
+   "close": "2026-12-23T18:15:00Z"
+  },
+  {
+   "title": "Silver price up in next 15 mins? \u2014 Target Price: $41.766",
+   "yes_ask": 0.018,
+   "no_ask": 0.983,
+   "total": 1.0035,
+   "ticker": "KXSILVER15M-26DEC231315-15",
+   "close": "2026-12-23T18:15:00Z"
+  },
+  {
+   "title": "HYPE price up in next 15 mins? \u2014 Target Price: $67.8493",
+   "yes_ask": 0.987,
+   "no_ask": 0.015,
+   "total": 1.004,
+   "ticker": "KXHYPE15M-26DEC231315-15",
+   "close": "2026-12-23T18:15:00Z"
+  },
+  {
+   "title": "XRP price up in next 15 mins? \u2014 Target Price: $0.7660",
+   "yes_ask": 0.956,
+   "no_ask": 0.045,
+   "total": 1.0071,
+   "ticker": "KXXRP15M-26DEC231315-15",
+   "close": "2026-12-23T18:15:00Z"
+  },
+  {
+   "title": "Will Diesel Price on December 24, 2026 be above $5.000?",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXTEMPNYCHS-26DEC2313-T58.99",
-   "close": "2026-12-23T18:00:00Z"
+   "ticker": "KXDIESELD-26DEC24-T5.000",
+   "close": "2026-12-24T04:59:00Z"
   },
   {
    "title": "Will Diesel Price on December 24, 2026 be above $4.975?",
@@ -1084,6 +1119,14 @@
    "no_ask": 0.02,
    "total": 1.0121,
    "ticker": "KXDIESELD-26DEC24-T4.975",
+   "close": "2026-12-24T04:59:00Z"
+  },
+  {
+   "title": "Will average **gas prices** be above $3.3650? \u2014 Above 3.3650",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXAAAGASD-26DEC24-3.3650",
    "close": "2026-12-24T04:59:00Z"
   },
   {
@@ -1119,14 +1162,6 @@
    "close": "2026-12-25T04:59:00Z"
   },
   {
-   "title": "Will it rain in Springfield on Dec 24, 2026?",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXRAIN-26DEC24-SGF",
-   "close": "2026-12-25T06:00:00Z"
-  },
-  {
    "title": "Will it rain in San Francisco on Dec 24, 2026?",
    "yes_ask": 0.99,
    "no_ask": 0.02,
@@ -1151,6 +1186,14 @@
    "close": "2026-12-25T05:00:00Z"
   },
   {
+   "title": "Will it rain in New Orleans on Dec 24, 2026?",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXRAIN-26DEC24-NOLA",
+   "close": "2026-12-25T06:00:00Z"
+  },
+  {
    "title": "Victor Wembanyama: Triple Double",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -1167,12 +1210,20 @@
    "close": "2026-12-26T00:30:00Z"
   },
   {
-   "title": "Over 129.5 points scored",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
+   "title": "Dallas Goedert: 2+ touchdowns",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXEUROLEAGUETOTAL-26DEC231100PANDUB-130",
-   "close": "2026-12-25T16:00:00Z"
+   "ticker": "KXNFLTD-26DEC24HOUPHI-PHIDGOEDERT88-2",
+   "close": "2026-12-27T01:15:00Z"
+  },
+  {
+   "title": "Over 172.5 points scored",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXEUROCUPTOTAL-26DEC231200HAJRIG-173",
+   "close": "2026-12-25T17:00:00Z"
   },
   {
    "title": "Austin Reaves: Triple Double",
@@ -1188,14 +1239,6 @@
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXNFLTD-26DEC27CLEBAL-CLEHFANNIN44-3",
-   "close": "2026-12-29T18:00:00Z"
-  },
-  {
-   "title": "Audric Estime: 3+ touchdowns",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNFLTD-26DEC27ARINO-NOAESTIME30-3",
    "close": "2026-12-29T18:00:00Z"
   },
   {
@@ -1261,54 +1304,6 @@
    "total": 1.0121,
    "ticker": "KXNFLFIRSTTD-26DEC27SFKC-SFKJUSZCZYK44",
    "close": "2026-12-29T21:25:00Z"
-  },
-  {
-   "title": "Jordan Watkins: 2+ touchdowns",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNFLTD-26DEC27SFKC-SFJWATKINS17-2",
-   "close": "2026-12-29T21:25:00Z"
-  },
-  {
-   "title": "Brock Purdy: 2+ touchdowns",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNFLTD-26DEC27SFKC-SFBPURDY13-2",
-   "close": "2026-12-29T21:25:00Z"
-  },
-  {
-   "title": "Xavier Worthy: 2+ touchdowns",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNFLTD-26DEC27SFKC-KCXWORTHY1-2",
-   "close": "2026-12-29T21:25:00Z"
-  },
-  {
-   "title": "Will Godzilla Minus Zero win Visual Effects at the Oscars?",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXOSCARS-VFX27-GODZ",
-   "close": "2027-12-31T15:00:00Z"
-  },
-  {
-   "title": "John Metchie III: 2+ touchdowns",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNFLTD-26DEC27CARPIT-CARJMETCHIE13-2",
-   "close": "2026-12-29T18:00:00Z"
-  },
-  {
-   "title": "Georgetown wins by over 10.5 points",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNCAAMBSPREAD-26DEC23GTWNCONN-GTWN11",
-   "close": "2026-12-25T20:00:00Z"
   }
  ],
  "paper": {
