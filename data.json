@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T07:51:49.561203+00:00",
- "kalshi_markets": 22158,
- "poly_markets": 2078,
+ "generated_at": "2026-12-23T08:51:30.822254+00:00",
+ "kalshi_markets": 22184,
+ "poly_markets": 2072,
  "matched": 5,
  "arbs_found": 0,
  "rows": [
@@ -11,17 +11,17 @@
    "match_score": 0.75,
    "kalshi_yes": 0.081,
    "kalshi_no": 0.99,
-   "poly_yes": 0.036,
+   "poly_yes": 0.039,
    "poly_no": 0.971,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0267,
-   "edge": -0.0267,
+   "total_cost": 1.0297,
+   "edge": -0.0297,
    "verdict": "not proven",
    "date_gap_hours": 8746.0,
    "kalshi_close": "2029-11-07T15:00:00Z",
    "poly_close": "2028-11-08T04:59:00Z",
    "kalshi_volume": 0.0,
-   "poly_volume24h": 115556.590836,
+   "poly_volume24h": 252163.856735,
    "close": "2029-11-07T15:00:00Z",
    "ticker": "KXPRESSTATEPERSON-WI-28-AELS",
    "slug": "will-abdul-el-sayed-win-the-2028-us-presidential-election"
@@ -32,11 +32,11 @@
    "match_score": 0.89,
    "kalshi_yes": 0.58,
    "kalshi_no": 0.52,
-   "poly_yes": 0.59,
-   "poly_no": 0.44,
+   "poly_yes": 0.73,
+   "poly_no": 0.45,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.0371,
-   "edge": -0.0371,
+   "total_cost": 1.0471,
+   "edge": -0.0471,
    "verdict": "not proven",
    "date_gap_hours": 8746.0,
    "kalshi_close": "2028-01-02T15:00:00Z",
@@ -48,37 +48,16 @@
    "slug": "will-slay-the-spire-2-win-best-handheld-game-steam-awards-20270102"
   },
   {
-   "kalshi_title": "Will MECCHA CHAMELEON win the Defies Description Award at the 2026 Steam Awards?",
-   "poly_title": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
-   "match_score": 0.88,
-   "kalshi_yes": 0.65,
-   "kalshi_no": 0.44,
-   "poly_yes": 0.58,
-   "poly_no": 0.519,
-   "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0373,
-   "edge": -0.0373,
-   "verdict": "not proven",
-   "date_gap_hours": 8746.0,
-   "kalshi_close": "2028-01-02T15:00:00Z",
-   "poly_close": "2027-01-03T04:59:00Z",
-   "kalshi_volume": 58.84,
-   "poly_volume24h": 2750.786202,
-   "close": "2028-01-02T15:00:00Z",
-   "ticker": "KXSTEAMAWARDS-DD27-MEC",
-   "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102"
-  },
-  {
    "kalshi_title": "Will ELDEN RING win the Hall of Fame Award at the 2026 Steam Awards?",
    "poly_title": "Will \"ELDEN RING\" win Hall of Fame at the 2026 Steam Awards?",
    "match_score": 0.88,
-   "kalshi_yes": 0.3,
+   "kalshi_yes": 0.29,
    "kalshi_no": 0.8,
-   "poly_yes": 0.274,
-   "poly_no": 0.762,
-   "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.0767,
-   "edge": -0.0767,
+   "poly_yes": 0.257,
+   "poly_no": 0.764,
+   "combo": "Polymarket YES + Kalshi NO",
+   "total_cost": 1.0682,
+   "edge": -0.0682,
    "verdict": "not proven",
    "date_gap_hours": 8746.0,
    "kalshi_close": "2028-01-02T15:00:00Z",
@@ -90,16 +69,37 @@
    "slug": "will-elden-ring-win-hall-of-fame-steam-awards-20270102"
   },
   {
+   "kalshi_title": "Will MECCHA CHAMELEON win the Defies Description Award at the 2026 Steam Awards?",
+   "poly_title": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
+   "match_score": 0.88,
+   "kalshi_yes": 0.61,
+   "kalshi_no": 0.47,
+   "poly_yes": 0.583,
+   "poly_no": 0.446,
+   "combo": "Polymarket YES + Kalshi NO",
+   "total_cost": 1.0705,
+   "edge": -0.0705,
+   "verdict": "not proven",
+   "date_gap_hours": 8746.0,
+   "kalshi_close": "2028-01-02T15:00:00Z",
+   "poly_close": "2027-01-03T04:59:00Z",
+   "kalshi_volume": 62.59,
+   "poly_volume24h": 2750.786202,
+   "close": "2028-01-02T15:00:00Z",
+   "ticker": "KXSTEAMAWARDS-DD27-MEC",
+   "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102"
+  },
+  {
    "kalshi_title": "Wendell Carter Jr.: 4+ rebounds",
    "poly_title": "Wendell Carter Jr.: Rebounds O/U 1.5",
    "match_score": 1.0,
    "kalshi_yes": 0.94,
-   "kalshi_no": 0.1,
+   "kalshi_no": 0.08,
    "poly_yes": 0.99,
-   "poly_no": 0.94,
+   "poly_no": 0.98,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0964,
-   "edge": -0.0964,
+   "total_cost": 1.0752,
+   "edge": -0.0752,
    "verdict": "not proven",
    "date_gap_hours": 48.0,
    "kalshi_close": "2026-12-26T00:00:00Z",
@@ -266,8 +266,8 @@
    "event": "KXRTICKET-28NOV07",
    "title": "2028 Republican Presidential ticket",
    "outcomes": 26,
-   "total_cost": 0.7821,
-   "edge": 0.2179,
+   "total_cost": 0.7843,
+   "edge": 0.2157,
    "titles": [
     "JD Vance and Marco Rubio",
     "JD Vance and Erika Kirk",
@@ -291,8 +291,8 @@
    "event": "KXXISUCCESSOR-45JAN01",
    "title": "Who will be named as Xi Jinping's successor?",
    "outcomes": 16,
-   "total_cost": 0.7933,
-   "edge": 0.2067,
+   "total_cost": 0.7966,
+   "edge": 0.2034,
    "titles": [
     "Ding Xuexiang",
     "Chen Jining",
@@ -352,8 +352,8 @@
    "event": "KXRPRESPRIMARY-28SC",
    "title": "South Carolina Republican presidential primary winner?",
    "outcomes": 7,
-   "total_cost": 0.8456,
-   "edge": 0.1544,
+   "total_cost": 0.8434,
+   "edge": 0.1566,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -399,6 +399,52 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXNEXTTRILLIONAIRE-33",
+   "title": "Who will be the world's second trillionaire?",
+   "outcomes": 11,
+   "total_cost": 0.9019,
+   "edge": 0.0981,
+   "titles": [
+    "Larry Ellison",
+    "Mark Zuckerberg",
+    "Jeff Bezos",
+    "Bernard Arnault & family",
+    "Larry Page",
+    "Sergey Brin",
+    "Steve Ballmer",
+    "Jensen Huang",
+    "Sam Altman",
+    "Michael Dell",
+    "Changpeng Zhao"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXVPRESNOMR-28",
+   "title": "2028 Republican VP nominee",
+   "outcomes": 34,
+   "total_cost": 0.9043,
+   "edge": 0.0957,
+   "titles": [
+    "J.D. Vance",
+    "Donald J. Trump",
+    "Donald J. Trump Jr.",
+    "Ron DeSantis",
+    "Robert F. Kennedy Jr.",
+    "Marco Rubio",
+    "Glenn Youngkin",
+    "Nikki Haley",
+    "Greg Abbott",
+    "Elon Musk",
+    "Brian Kemp",
+    "Josh Hawley",
+    "Ted Cruz",
+    "Sarah Huckabee Sanders",
+    "Matt Gaetz"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXPHILIPPINESSENATE-28",
    "title": "Philippine Senate election winner?",
    "outcomes": 3,
@@ -432,36 +478,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXVPRESNOMR-28",
-   "title": "2028 Republican VP nominee",
-   "outcomes": 34,
-   "total_cost": 0.9169,
-   "edge": 0.0831,
-   "titles": [
-    "J.D. Vance",
-    "Donald J. Trump",
-    "Donald J. Trump Jr.",
-    "Ron DeSantis",
-    "Robert F. Kennedy Jr.",
-    "Marco Rubio",
-    "Glenn Youngkin",
-    "Nikki Haley",
-    "Greg Abbott",
-    "Elon Musk",
-    "Brian Kemp",
-    "Josh Hawley",
-    "Ted Cruz",
-    "Sarah Huckabee Sanders",
-    "Matt Gaetz"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXRPRESPRIMARY-28AK",
    "title": "Alaska Republican presidential caucus winner?",
    "outcomes": 6,
-   "total_cost": 0.9214,
-   "edge": 0.0786,
+   "total_cost": 0.9172,
+   "edge": 0.0828,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -524,6 +545,21 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXMN03SWINNER-27",
+   "title": "Who will win the MN-03 special election?",
+   "outcomes": 5,
+   "total_cost": 0.968,
+   "edge": 0.032,
+   "titles": [
+    "Melisa L\u00f3pez Franzen",
+    "Alex Falconer",
+    "Heather Edelson",
+    "John Hoffman",
+    "Tyler Bass"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXUKCABOUT-BURNN28JAN01",
    "title": "Who will be the next to leave the Burnham Cabinet?",
    "outcomes": 23,
@@ -549,6 +585,22 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXRPRESPRIMARY-28DE",
+   "title": "Delaware Republican presidential primary winner?",
+   "outcomes": 6,
+   "total_cost": 0.9744,
+   "edge": 0.0256,
+   "titles": [
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXSENATENOM-SDD-28",
    "title": "South Dakota Democratic Senate nominee? (2028)",
    "outcomes": 9,
@@ -568,23 +620,15 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXNEXTTRILLIONAIRE-33",
-   "title": "Who will be the world's second trillionaire?",
-   "outcomes": 11,
-   "total_cost": 0.9762,
-   "edge": 0.0238,
+   "event": "KXCOLUMBUSMAYOR-27",
+   "title": "Columbus Mayor winner?",
+   "outcomes": 3,
+   "total_cost": 0.9792,
+   "edge": 0.0208,
    "titles": [
-    "Larry Ellison",
-    "Mark Zuckerberg",
-    "Jeff Bezos",
-    "Bernard Arnault & family",
-    "Larry Page",
-    "Sergey Brin",
-    "Steve Ballmer",
-    "Jensen Huang",
-    "Sam Altman",
-    "Michael Dell",
-    "Changpeng Zhao"
+    "Andrew Ginther",
+    "Shannon Hardin",
+    "Munira Abdullahi"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -622,22 +666,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXRPRESPRIMARY-28DE",
-   "title": "Delaware Republican presidential primary winner?",
-   "outcomes": 6,
-   "total_cost": 0.9871,
-   "edge": 0.0129,
-   "titles": [
-    "J.D. Vance",
-    "Marco Rubio",
-    "Ron DeSantis",
-    "Tucker Carlson",
-    "Thomas Massie",
-    "John McEntee"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXSENATENOM-HIR-28",
    "title": "Hawaii Republican Senate nominee? (2028)",
    "outcomes": 10,
@@ -654,19 +682,6 @@
     "Andria Tupola",
     "Adriel Lam",
     "Samantha DeCorte"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXCOLUMBUSMAYOR-27",
-   "title": "Columbus Mayor winner?",
-   "outcomes": 3,
-   "total_cost": 0.9891,
-   "edge": 0.0109,
-   "titles": [
-    "Andrew Ginther",
-    "Shannon Hardin",
-    "Munira Abdullahi"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -696,41 +711,59 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXMN03SWINNER-27",
-   "title": "Who will win the MN-03 special election?",
-   "outcomes": 5,
-   "total_cost": 0.9998,
-   "edge": 0.0002,
+   "event": "KXRPRESPRIMARY-28NM",
+   "title": "New Mexico Republican presidential primary winner?",
+   "outcomes": 6,
+   "total_cost": 0.9996,
+   "edge": 0.0004,
    "titles": [
-    "Melisa L\u00f3pez Franzen",
-    "Alex Falconer",
-    "Heather Edelson",
-    "John Hoffman",
-    "Tyler Bass"
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXSEXYMAN-27",
-   "title": "People\u2019s Sexiest Man Alive for 2027",
-   "outcomes": 14,
-   "total_cost": 1.0007,
-   "edge": -0.0007,
+   "event": "KXDPRESPRIMARY-28NE",
+   "title": "Nebraska Democratic presidential primary winner?",
+   "outcomes": 15,
+   "total_cost": 1.0044,
+   "edge": -0.0044,
    "titles": [
-    "Harry Styles",
-    "Pedro Pascal",
-    "Jason Kelce",
-    "Shawn Mendes",
-    "Tramell Tillman",
-    "Michael B. Jordan",
-    "Ryan Gosling",
-    "Chris Evans",
-    "Oscar Isaac",
-    "Bad Bunny",
-    "Drake",
-    "Travis Kelce",
-    "Jimmy Garoppolo",
-    "Josh Allen"
+    "Jon Ossoff",
+    "Alexandria Ocasio-Cortez",
+    "Gavin Newsom",
+    "Pete Buttigieg",
+    "Andy Beshear",
+    "Josh Shapiro",
+    "Kamala Harris",
+    "James Talarico",
+    "Mark Kelly",
+    "Abdul El-Sayed",
+    "Raphael Warnock",
+    "Wes Moore",
+    "J.B. Pritzker",
+    "Ro Khanna",
+    "Rahm Emanuel"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXRPRESPRIMARY-28CT",
+   "title": "Connecticut Republican presidential primary winner?",
+   "outcomes": 6,
+   "total_cost": 1.0057,
+   "edge": -0.0057,
+   "titles": [
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -753,36 +786,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXDPRESPRIMARY-28NE",
-   "title": "Nebraska Democratic presidential primary winner?",
-   "outcomes": 15,
-   "total_cost": 1.0086,
-   "edge": -0.0086,
-   "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXRPRESPRIMARY-28NM",
-   "title": "New Mexico Republican presidential primary winner?",
+   "event": "KXRPRESPRIMARY-28AL",
+   "title": "Alabama Republican presidential primary winner?",
    "outcomes": 6,
-   "total_cost": 1.0122,
-   "edge": -0.0122,
+   "total_cost": 1.0094,
+   "edge": -0.0094,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -794,11 +802,35 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXSEXYMAN-27",
+   "title": "People\u2019s Sexiest Man Alive for 2027",
+   "outcomes": 14,
+   "total_cost": 1.0112,
+   "edge": -0.0112,
+   "titles": [
+    "Harry Styles",
+    "Pedro Pascal",
+    "Jason Kelce",
+    "Shawn Mendes",
+    "Tramell Tillman",
+    "Michael B. Jordan",
+    "Ryan Gosling",
+    "Chris Evans",
+    "Oscar Isaac",
+    "Bad Bunny",
+    "Drake",
+    "Travis Kelce",
+    "Jimmy Garoppolo",
+    "Josh Allen"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXDPRESPRIMARY-28NH",
    "title": "New Hampshire Democratic presidential primary winner?",
    "outcomes": 15,
-   "total_cost": 1.0131,
-   "edge": -0.0131,
+   "total_cost": 1.012,
+   "edge": -0.012,
    "titles": [
     "Jon Ossoff",
     "Alexandria Ocasio-Cortez",
@@ -815,6 +847,43 @@
     "J.B. Pritzker",
     "Ro Khanna",
     "Rahm Emanuel"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1",
+   "title": "French presidential first round: who wins Haute-Garonne?",
+   "outcomes": 11,
+   "total_cost": 1.0121,
+   "edge": -0.0121,
+   "titles": [
+    "Marine Le Pen",
+    "Jean-Luc M\u00e9lenchon",
+    "David Lisnard",
+    "Jordan Bardella",
+    "Rapha\u00ebl Glucksmann",
+    "\u00c9douard Philippe",
+    "Gabriel Attal",
+    "Bruno Retailleau",
+    "Fran\u00e7ois Hollande",
+    "Dominique de Villepin",
+    "\u00c9ric Zemmour"
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXRPRESPRIMARY-28ID",
+   "title": "Idaho Republican presidential caucus winner?",
+   "outcomes": 6,
+   "total_cost": 1.0128,
+   "edge": -0.0128,
+   "titles": [
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -879,11 +948,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXRPRESPRIMARY-28CT",
-   "title": "Connecticut Republican presidential primary winner?",
+   "event": "KXRPRESPRIMARY-28VT",
+   "title": "Vermont Republican presidential primary winner?",
    "outcomes": 6,
-   "total_cost": 1.0184,
-   "edge": -0.0184,
+   "total_cost": 1.0178,
+   "edge": -0.0178,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -907,130 +976,114 @@
     "MC"
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXRPRESPRIMARY-28ID",
-   "title": "Idaho Republican presidential caucus winner?",
-   "outcomes": 6,
-   "total_cost": 1.0192,
-   "edge": -0.0192,
-   "titles": [
-    "J.D. Vance",
-    "Marco Rubio",
-    "Ron DeSantis",
-    "Tucker Carlson",
-    "Thomas Massie",
-    "John McEntee"
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
   }
  ],
  "crypto": [
   {
    "coin": "XRP",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.77251,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.7727,
-   "gross_pct": 0.025,
-   "net_pct": -1.975,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "SOL",
-   "buy_venue": "Kraken",
-   "buy_ask": 59.05,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 59.063,
-   "gross_pct": 0.022,
-   "net_pct": -1.978,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOGE",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.0495123,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.049521,
-   "gross_pct": 0.018,
-   "net_pct": -1.982,
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.77157,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.77188,
+   "gross_pct": 0.04,
+   "net_pct": -1.96,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "BTC",
-   "buy_venue": "Kraken",
-   "buy_ask": 47286.2,
+   "buy_venue": "Coinbase",
+   "buy_ask": 47272.83,
    "sell_venue": "Bitstamp",
-   "sell_bid": 47289.7,
-   "gross_pct": 0.007,
-   "net_pct": -1.993,
+   "sell_bid": 47282.84,
+   "gross_pct": 0.021,
+   "net_pct": -1.979,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ETH",
+   "buy_venue": "Kraken",
+   "buy_ask": 1521.23,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 1521.47,
+   "gross_pct": 0.016,
+   "net_pct": -1.984,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "SOL",
    "buy_venue": "Bitstamp",
-   "buy_ask": 1525.04,
-   "sell_venue": "Coinbase",
-   "sell_bid": 1525.0,
-   "gross_pct": -0.003,
-   "net_pct": -2.003,
+   "buy_ask": 59.061,
+   "sell_venue": "Kraken",
+   "sell_bid": 59.07,
+   "gross_pct": 0.015,
+   "net_pct": -1.985,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.049726,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.0497312,
+   "gross_pct": 0.01,
+   "net_pct": -1.99,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "LINK",
    "buy_venue": "Coinbase",
-   "buy_ask": 7.689,
+   "buy_ask": 7.712,
    "sell_venue": "Kraken",
-   "sell_bid": 7.68848,
-   "gross_pct": -0.007,
-   "net_pct": -2.007,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.7096,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 5.7092,
-   "gross_pct": -0.007,
-   "net_pct": -2.007,
+   "sell_bid": 7.71178,
+   "gross_pct": -0.003,
+   "net_pct": -2.003,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ADA",
    "buy_venue": "Coinbase",
-   "buy_ask": 0.12684,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.12682,
-   "gross_pct": -0.016,
-   "net_pct": -2.016,
+   "buy_ask": 0.1276,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.12759,
+   "gross_pct": -0.008,
+   "net_pct": -2.008,
    "venues": 3,
    "verdict": "not proven"
   },
   {
    "coin": "LTC",
-   "buy_venue": "Kraken",
-   "buy_ask": 41.89,
-   "sell_venue": "Kraken",
-   "sell_bid": 41.88,
-   "gross_pct": -0.024,
-   "net_pct": -2.024,
+   "buy_venue": "Bitstamp",
+   "buy_ask": 41.926,
+   "sell_venue": "Coinbase",
+   "sell_bid": 41.92,
+   "gross_pct": -0.014,
+   "net_pct": -2.014,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "AVAX",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 5.7049,
+   "sell_venue": "Coinbase",
+   "sell_bid": 5.703,
+   "gross_pct": -0.033,
+   "net_pct": -2.033,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOT",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.5419,
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.5454,
    "sell_venue": "Coinbase",
-   "sell_bid": 0.5417,
+   "sell_bid": 0.5452,
    "gross_pct": -0.037,
    "net_pct": -2.037,
    "venues": 4,
@@ -1039,12 +1092,36 @@
  ],
  "kalshi_board": [
   {
-   "title": "Seattle (Fred) wins",
+   "title": "Will the temp in Chicago Metro Area be above 51.99\u00b0 on Dec 23, 2026 at 4am EST? \u2014 52\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXTEMPCHIHS-26DEC2304-T51.99",
+   "close": "2026-12-23T09:00:00Z"
+  },
+  {
+   "title": "Will the temp in Chicago Metro Area be above 49.99\u00b0 on Dec 23, 2026 at 4am EST? \u2014 50\u00b0 or above",
    "yes_ask": 0.99,
    "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXEFOOTBALLGAME-26DEC230239FREDMARL-FRED",
-   "close": "2027-01-06T07:39:00Z"
+   "ticker": "KXTEMPCHIHS-26DEC2304-T49.99",
+   "close": "2026-12-23T09:00:00Z"
+  },
+  {
+   "title": "Will the temp in New York City be above 39.99\u00b0 on Dec 23, 2026 at 4am EST? \u2014 40\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXTEMPNYCHS-26DEC2304-T39.99",
+   "close": "2026-12-23T09:00:00Z"
+  },
+  {
+   "title": "Will the temp in Miami be above 75.99\u00b0 on Dec 23, 2026 at 4am EST? \u2014 76\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXTEMPMIAH-26DEC2304-T75.99",
+   "close": "2026-12-23T09:00:00Z"
   },
   {
    "title": "Harold Fannin Jr.: 3+ touchdowns",
@@ -1077,22 +1154,6 @@
    "total": 1.0121,
    "ticker": "KXNFLTD-26DEC27TENLV-LVFMENDOZA15-3",
    "close": "2026-12-29T21:05:00Z"
-  },
-  {
-   "title": "Madhya Pradesh Women wins",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXWODIMATCH-26DEC222230MPWMNCHHW-MPWMN",
-   "close": "2026-12-25T11:30:00Z"
-  },
-  {
-   "title": "Chhattisgarh Women wins",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXWODIMATCH-26DEC222230MPWMNCHHW-CHHW",
-   "close": "2026-12-25T11:30:00Z"
   },
   {
    "title": "Elijah Sarratt: 2+ touchdowns",
@@ -1159,6 +1220,22 @@
    "close": "2026-12-25T18:00:00Z"
   },
   {
+   "title": "Min Young Choi wins",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXITFWMATCH-26DEC23BANCHO-CHO",
+   "close": "2026-12-30T08:00:00Z"
+  },
+  {
+   "title": "Amarni Banks wins",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXITFWMATCH-26DEC23BANCHO-BAN",
+   "close": "2026-12-30T08:00:00Z"
+  },
+  {
    "title": "Tahj Brooks: 3+ touchdowns",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -1167,20 +1244,12 @@
    "close": "2026-12-28T21:30:00Z"
   },
   {
-   "title": "Ikumi Yamazaki wins",
+   "title": "Rawalpindi Rams wins",
    "yes_ask": 0.99,
    "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXITFWMATCH-26DEC23YAMLUI-YAM",
-   "close": "2026-12-30T07:00:00Z"
-  },
-  {
-   "title": "Jennifer Luikham wins",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXITFWMATCH-26DEC23YAMLUI-LUI",
-   "close": "2026-12-30T07:00:00Z"
+   "ticker": "KXT20MATCH-26DEC230130QTABRSRWLRMS-RWLRMS",
+   "close": "2026-12-25T10:30:00Z"
   },
   {
    "title": "Will Trump's RCP approval average be exactly 37.3 on Dec 23, 2026? \u2014 37.3%",
@@ -1207,14 +1276,6 @@
    "close": "2026-12-25T11:00:00Z"
   },
   {
-   "title": "Will gas prices show a large increase?",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXAAAGASCDOK-26DEC23-LI",
-   "close": "2026-12-30T15:00:00Z"
-  },
-  {
    "title": "Will the minimum temperature be 29-30\u00b0 on Dec 23, 2026? \u2014 29\u00b0 to 30\u00b0",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -1223,11 +1284,11 @@
    "close": "2026-12-24T05:59:00Z"
   },
   {
-   "title": "Will the maximum temperature be >75\u00b0 on Dec 23, 2026? \u2014 76\u00b0 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
+   "title": "Will the maximum temperature be <48\u00b0 on Dec 23, 2026? \u2014 47\u00b0 or below",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXHIGHTHOU-26DEC23-T75",
+   "ticker": "KXHIGHTOKC-26DEC23-T48",
    "close": "2026-12-24T05:59:00Z"
   },
   {
@@ -1245,14 +1306,6 @@
    "total": 1.0121,
    "ticker": "KXHIGHTBOS-26DEC23-B57.5",
    "close": "2026-12-24T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 40-41\u00b0 on Dec 23, 2026? \u2014 40\u00b0 to 41\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTSEA-26DEC23-B40.5",
-   "close": "2026-12-24T07:59:00Z"
   },
   {
    "title": "Will the maximum temperature be <52\u00b0 on Dec 23, 2026? \u2014 51\u00b0 or below",
