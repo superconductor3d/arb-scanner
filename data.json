@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T08:52:26.545706+00:00",
- "kalshi_markets": 22421,
- "poly_markets": 2071,
- "matched": 7,
+ "generated_at": "2026-12-24T09:47:43.650895+00:00",
+ "kalshi_markets": 22299,
+ "poly_markets": 2070,
+ "matched": 8,
  "arbs_found": 0,
  "rows": [
   {
@@ -11,11 +11,11 @@
    "match_score": 0.86,
    "kalshi_yes": 0.32,
    "kalshi_no": 0.69,
-   "poly_yes": 0.55,
-   "poly_no": 0.51,
+   "poly_yes": 0.54,
+   "poly_no": 0.48,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 0.8453,
-   "edge": 0.1547,
+   "total_cost": 0.8153,
+   "edge": 0.1847,
    "verdict": "not proven",
    "date_gap_hours": 16253.0,
    "kalshi_close": "2028-11-07T04:59:00Z",
@@ -54,7 +54,7 @@
    "kalshi_yes": 0.07,
    "kalshi_no": 0.931,
    "poly_yes": 0.037,
-   "poly_no": 0.966,
+   "poly_no": 0.965,
    "combo": "Polymarket YES + Kalshi NO",
    "total_cost": 0.9725,
    "edge": 0.0275,
@@ -63,7 +63,7 @@
    "kalshi_close": "2029-11-07T15:00:00Z",
    "poly_close": "2028-11-08T04:59:00Z",
    "kalshi_volume": 200.0,
-   "poly_volume24h": 9134.605952,
+   "poly_volume24h": 8981.605952,
    "close": "2029-11-07T15:00:00Z",
    "ticker": "KXPRESSTATEPERSON-GA-28-AELS",
    "slug": "will-abdul-el-sayed-win-the-2028-us-presidential-election"
@@ -74,17 +74,17 @@
    "match_score": 0.7,
    "kalshi_yes": 0.08,
    "kalshi_no": 0.97,
-   "poly_yes": 0.48,
-   "poly_no": 0.91,
+   "poly_yes": 0.2,
+   "poly_no": 0.92,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 0.9952,
-   "edge": 0.0048,
+   "total_cost": 1.0052,
+   "edge": -0.0052,
    "verdict": "not proven",
    "date_gap_hours": 0.0,
    "kalshi_close": "2026-12-28T15:00:00Z",
    "poly_close": "2026-12-28T15:00:00Z",
    "kalshi_volume": 13951.42,
-   "poly_volume24h": 1056.02,
+   "poly_volume24h": 1106.02,
    "close": "2026-12-28T15:00:00Z",
    "ticker": "KXRT-ANG-35",
    "slug": "will-the-angry-birds-movie-3-score-at-least-35-on-the-rotten-tomatoes-tomatometer"
@@ -95,7 +95,7 @@
    "match_score": 0.64,
    "kalshi_yes": 0.46,
    "kalshi_no": 0.62,
-   "poly_yes": 0.488,
+   "poly_yes": 0.476,
    "poly_no": 0.579,
    "combo": "Kalshi YES + Polymarket NO",
    "total_cost": 1.0564,
@@ -116,7 +116,7 @@
    "match_score": 0.69,
    "kalshi_yes": 0.5,
    "kalshi_no": 0.54,
-   "poly_yes": 0.57,
+   "poly_yes": 0.52,
    "poly_no": 0.54,
    "combo": "Kalshi YES + Polymarket NO",
    "total_cost": 1.0576,
@@ -137,20 +137,41 @@
    "match_score": 0.6,
    "kalshi_yes": 0.61,
    "kalshi_no": 0.56,
-   "poly_yes": 0.54,
-   "poly_no": 0.49,
+   "poly_yes": 0.6,
+   "poly_no": 0.47,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.1167,
-   "edge": -0.1167,
+   "total_cost": 1.0967,
+   "edge": -0.0967,
    "verdict": "not proven",
    "date_gap_hours": 24.0,
    "kalshi_close": "2026-12-29T04:59:00Z",
    "poly_close": "2026-12-30T04:59:00Z",
    "kalshi_volume": 1791.84,
-   "poly_volume24h": 985.409995,
+   "poly_volume24h": 1025.409995,
    "close": "2026-12-29T04:59:00Z",
    "ticker": "KXNETFLIXRANKSHOWGLOBAL2-26DEC28-RAI",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229"
+  },
+  {
+   "kalshi_title": "Will Emily in Paris: Season 6 be #2 US Netflix Show on Dec 28, 2026?",
+   "poly_title": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
+   "match_score": 0.6,
+   "kalshi_yes": 0.68,
+   "kalshi_no": 0.52,
+   "poly_yes": 0.692,
+   "poly_no": 0.417,
+   "combo": "Kalshi YES + Polymarket NO",
+   "total_cost": 1.1123,
+   "edge": -0.1123,
+   "verdict": "not proven",
+   "date_gap_hours": 24.0,
+   "kalshi_close": "2026-12-29T04:59:00Z",
+   "poly_close": "2026-12-30T04:59:00Z",
+   "kalshi_volume": 2414.81,
+   "poly_volume24h": 884.470694,
+   "close": "2026-12-29T04:59:00Z",
+   "ticker": "KXNETFLIXRANKSHOWRUNNERUP-26DEC28-EMI",
+   "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229"
   }
  ],
  "event_arbs": [
@@ -338,141 +359,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXDTICKET-28NOV07",
-   "title": "2028 Democratic Presidential ticket",
-   "outcomes": 27,
-   "total_cost": 0.6992,
-   "edge": 0.3008,
-   "titles": [
-    "Gavin Newsom and Gretchen Whitmer",
-    "Gavin Newsom and Alexandria Ocasio-Cortez",
-    "Gavin Newsom and Andy Beshear",
-    "Gavin Newsom and Jon Ossoff",
-    "Gavin Newsom and Ruben Gallego",
-    "Gavin Newsom and Pete Buttigieg",
-    "Gavin Newsom and Mark Kelly",
-    "Gavin Newsom and Wes Moore",
-    "Gavin Newsom and Josh Shapiro",
-    "Gavin Newsom and James Talarico",
-    "Alexandria Ocasio-Cortez and Gretchen Whitmer",
-    "Gavin Newsom and Elissa Slotkin",
-    "Jon Ossoff and Gretchen Whitmer",
-    "Alexandria Ocasio-Cortez and Andy Beshear",
-    "Alexandria Ocasio-Cortez and Jon Ossoff"
-   ],
-   "legs": [
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWGWHI",
-     "yes_ask": 0.028
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWAOC",
-     "yes_ask": 0.029
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWABES",
-     "yes_ask": 0.029
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWJOSS",
-     "yes_ask": 0.021
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWRGAL",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWPBUT",
-     "yes_ask": 0.029
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWMKEL",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWWMOO",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWJSHA",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWJTAL",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-AOCGWHI",
-     "yes_ask": 0.01
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-GNEWESLO",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-JOSSGWHI",
-     "yes_ask": 0.045
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-AOCABES",
-     "yes_ask": 0.01
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-AOCJOSS",
-     "yes_ask": 0.01
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-AOCRGAL",
-     "yes_ask": 0.007
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-KHARGWHI",
-     "yes_ask": 0.015
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-AOCPBUT",
-     "yes_ask": 0.01
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-JOSSAOC",
-     "yes_ask": 0.014
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-PBUTGWHI",
-     "yes_ask": 0.03
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-JSHAGWHI",
-     "yes_ask": 0.036
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-AOCMKEL",
-     "yes_ask": 0.008
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-AOCWMOO",
-     "yes_ask": 0.01
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-KHARAOC",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-JOSSABES",
-     "yes_ask": 0.038
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-JOSSPBUT",
-     "yes_ask": 0.045
-    },
-    {
-     "ticker": "KXDTICKET-28NOV07-JOSSWMOO",
-     "yes_ask": 0.09
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXPRESMATCHUP-28NOV07",
    "title": "2028 Presidential matchup",
    "outcomes": 30,
@@ -615,6 +501,141 @@
     {
      "ticker": "KXPRESMATCHUP-28NOV07-MKELRDES",
      "yes_ask": 0.01
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXDTICKET-28NOV07",
+   "title": "2028 Democratic Presidential ticket",
+   "outcomes": 27,
+   "total_cost": 0.7364,
+   "edge": 0.2636,
+   "titles": [
+    "Gavin Newsom and Gretchen Whitmer",
+    "Gavin Newsom and Alexandria Ocasio-Cortez",
+    "Gavin Newsom and Andy Beshear",
+    "Gavin Newsom and Jon Ossoff",
+    "Gavin Newsom and Ruben Gallego",
+    "Gavin Newsom and Pete Buttigieg",
+    "Gavin Newsom and Mark Kelly",
+    "Gavin Newsom and Wes Moore",
+    "Gavin Newsom and Josh Shapiro",
+    "Gavin Newsom and James Talarico",
+    "Alexandria Ocasio-Cortez and Gretchen Whitmer",
+    "Gavin Newsom and Elissa Slotkin",
+    "Jon Ossoff and Gretchen Whitmer",
+    "Alexandria Ocasio-Cortez and Andy Beshear",
+    "Alexandria Ocasio-Cortez and Jon Ossoff"
+   ],
+   "legs": [
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWGWHI",
+     "yes_ask": 0.028
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWAOC",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWABES",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWJOSS",
+     "yes_ask": 0.037
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWRGAL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWPBUT",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWMKEL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWWMOO",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWJSHA",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWJTAL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCGWHI",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWESLO",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSGWHI",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCABES",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCJOSS",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCRGAL",
+     "yes_ask": 0.007
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-KHARGWHI",
+     "yes_ask": 0.015
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCPBUT",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSAOC",
+     "yes_ask": 0.014
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-PBUTGWHI",
+     "yes_ask": 0.037
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JSHAGWHI",
+     "yes_ask": 0.038
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCMKEL",
+     "yes_ask": 0.008
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCWMOO",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-KHARAOC",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSABES",
+     "yes_ask": 0.038
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSPBUT",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSWMOO",
+     "yes_ask": 0.09
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -2927,112 +2948,112 @@
  ],
  "crypto": [
   {
-   "coin": "DOGE",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.0503608,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.050369,
+   "coin": "ETH",
+   "buy_venue": "Coinbase",
+   "buy_ask": 1567.36,
+   "sell_venue": "Gemini",
+   "sell_bid": 1567.61,
    "gross_pct": 0.016,
    "net_pct": -1.984,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "ETH",
-   "buy_venue": "Coinbase",
-   "buy_ask": 1565.32,
-   "sell_venue": "Kraken",
-   "sell_bid": 1565.55,
-   "gross_pct": 0.015,
-   "net_pct": -1.985,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
    "coin": "XRP",
-   "buy_venue": "Gemini",
-   "buy_ask": 0.7888,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.78887,
-   "gross_pct": 0.009,
-   "net_pct": -1.991,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ADA",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.13079,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.1308,
-   "gross_pct": 0.008,
-   "net_pct": -1.992,
-   "venues": 3,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LINK",
-   "buy_venue": "Kraken",
-   "buy_ask": 7.85135,
-   "sell_venue": "Coinbase",
-   "sell_bid": 7.852,
-   "gross_pct": 0.008,
-   "net_pct": -1.992,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "BTC",
    "buy_venue": "Bitstamp",
-   "buy_ask": 47995.0,
-   "sell_venue": "Kraken",
-   "sell_bid": 47998.5,
-   "gross_pct": 0.007,
-   "net_pct": -1.993,
+   "buy_ask": 0.78799,
+   "sell_venue": "Coinbase",
+   "sell_bid": 0.7881,
+   "gross_pct": 0.014,
+   "net_pct": -1.986,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "SOL",
    "buy_venue": "Bitstamp",
-   "buy_ask": 60.126,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 60.125,
-   "gross_pct": -0.002,
-   "net_pct": -2.002,
+   "buy_ask": 60.296,
+   "sell_venue": "Kraken",
+   "sell_bid": 60.3,
+   "gross_pct": 0.007,
+   "net_pct": -1.993,
    "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LINK",
+   "buy_venue": "Coinbase",
+   "buy_ask": 7.876,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 7.8765,
+   "gross_pct": 0.006,
+   "net_pct": -1.994,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "BTC",
+   "buy_venue": "Coinbase",
+   "buy_ask": 48163.62,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 48165.83,
+   "gross_pct": 0.005,
+   "net_pct": -1.995,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.05038,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.05038,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ADA",
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.13058,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.13058,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
+   "venues": 3,
    "verdict": "not proven"
   },
   {
    "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.9368,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 5.9363,
-   "gross_pct": -0.008,
-   "net_pct": -2.008,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 42.487,
+   "buy_venue": "Coinbase",
+   "buy_ask": 5.938,
    "sell_venue": "Kraken",
-   "sell_bid": 42.48,
-   "gross_pct": -0.016,
-   "net_pct": -2.016,
+   "sell_bid": 5.937,
+   "gross_pct": -0.017,
+   "net_pct": -2.017,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOT",
    "buy_venue": "Kraken",
-   "buy_ask": 0.5671,
-   "sell_venue": "Gemini",
-   "sell_bid": 0.567,
-   "gross_pct": -0.018,
-   "net_pct": -2.018,
+   "buy_ask": 0.567,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.56684,
+   "gross_pct": -0.028,
+   "net_pct": -2.028,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LTC",
+   "buy_venue": "Coinbase",
+   "buy_ask": 42.575,
+   "sell_venue": "Kraken",
+   "sell_bid": 42.56,
+   "gross_pct": -0.035,
+   "net_pct": -2.035,
    "venues": 4,
    "verdict": "not proven"
   }
@@ -3195,14 +3216,6 @@
    "yes_ask": 0.99,
    "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXNHLTOTAL-26DEC26DETNSH-2",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Full Game: Over 1.5 goals scored",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
    "ticker": "KXNHLTOTAL-26DEC26NYIBOS-2",
    "close": "2026-12-29T00:00:00Z"
   },
@@ -3211,39 +3224,7 @@
    "yes_ask": 0.99,
    "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXNHLTOTAL-26DEC26CBJWSH-2",
-   "close": "2026-12-29T01:00:00Z"
-  },
-  {
-   "title": "Full Game: Over 1.5 goals scored",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXNHLTOTAL-26DEC26WPGMIN-2",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Full Game: Over 1.5 goals scored",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
    "ticker": "KXNHLTOTAL-26DEC26PITCAR-2",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Full Game: Over 1.5 goals scored",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXNHLTOTAL-26DEC26TORMTL-2",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Full Game: Over 1.5 goals scored",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXNHLTOTAL-26DEC26NJBUF-2",
    "close": "2026-12-29T00:00:00Z"
   },
   {
@@ -3277,6 +3258,46 @@
    "total": 1.0121,
    "ticker": "KXHIGHTHOU-26DEC24-B55.5",
    "close": "2026-12-25T05:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <55\u00b0 on Dec 24, 2026? \u2014 54\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTSATX-26DEC24-T55",
+   "close": "2026-12-25T05:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 49-50\u00b0 on Dec 24, 2026? \u2014 49\u00b0 to 50\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTDAL-26DEC24-B49.5",
+   "close": "2026-12-25T05:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <66\u00b0 on Dec 24, 2026? \u2014 65\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTDC-26DEC24-T66",
+   "close": "2026-12-25T04:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <56\u00b0 on Dec 24, 2026? \u2014 55\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTSFO-26DEC24-T56",
+   "close": "2026-12-25T07:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <65\u00b0 on Dec 24, 2026? \u2014 64\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHPHIL-26DEC24-T65",
+   "close": "2026-12-25T04:59:00Z"
   }
  ],
  "paper": {
