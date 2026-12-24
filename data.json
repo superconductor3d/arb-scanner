@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T02:32:15.485435+00:00",
- "kalshi_markets": 21697,
- "poly_markets": 1948,
+ "generated_at": "2026-12-24T02:37:25.513323+00:00",
+ "kalshi_markets": 21755,
+ "poly_markets": 1942,
  "matched": 2,
  "arbs_found": 1,
  "rows": [
@@ -9,13 +9,13 @@
    "kalshi_title": "Dejounte Murray: 15+ points",
    "poly_title": "Dejounte Murray: Points O/U 15.5",
    "match_score": 1.0,
-   "kalshi_yes": 0.31,
-   "kalshi_no": 0.7,
-   "poly_yes": 0.97,
-   "poly_no": 0.515,
+   "kalshi_yes": 0.27,
+   "kalshi_no": 0.79,
+   "poly_yes": 0.96,
+   "poly_no": 0.52,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 0.84,
-   "edge": 0.16,
+   "total_cost": 0.8038,
+   "edge": 0.1962,
    "verdict": "CHECK RULES",
    "date_gap_hours": 48.0,
    "kalshi_close": "2026-12-26T02:00:00Z",
@@ -65,6 +65,40 @@
     "Colombia",
     "Cuba"
    ],
+   "legs": [
+    {
+     "ticker": "KXSTATE51-29-DC",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXSTATE51-29-PR",
+     "yes_ask": 0.025
+    },
+    {
+     "ticker": "KXSTATE51-29-CA",
+     "yes_ask": 0.015
+    },
+    {
+     "ticker": "KXSTATE51-29-GL",
+     "yes_ask": 0.018
+    },
+    {
+     "ticker": "KXSTATE51-29-VE",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXSTATE51-29-GU",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXSTATE51-29-CO",
+     "yes_ask": 0.009
+    },
+    {
+     "ticker": "KXSTATE51-29-CU",
+     "yes_ask": 0.07
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -81,6 +115,36 @@
     "Matteo Zuppi",
     "Peter Erdo",
     "Anders Arborelius"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNEWPOPE-70-PPIZ",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXNEWPOPE-70-PPAR",
+     "yes_ask": 0.055
+    },
+    {
+     "ticker": "KXNEWPOPE-70-FAMB",
+     "yes_ask": 0.033
+    },
+    {
+     "ticker": "KXNEWPOPE-70-LANT",
+     "yes_ask": 0.066
+    },
+    {
+     "ticker": "KXNEWPOPE-70-MZUP",
+     "yes_ask": 0.039
+    },
+    {
+     "ticker": "KXNEWPOPE-70-PERD",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXNEWPOPE-70-AARB",
+     "yes_ask": 0.036
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -99,6 +163,36 @@
     "Eli Cohen",
     "Tally Gotliv"
    ],
+   "legs": [
+    {
+     "ticker": "KXNEXTLIKUDLEADER-28JAN01-NBAR",
+     "yes_ask": 0.071
+    },
+    {
+     "ticker": "KXNEXTLIKUDLEADER-28JAN01-AOHA",
+     "yes_ask": 0.097
+    },
+    {
+     "ticker": "KXNEXTLIKUDLEADER-28JAN01-YLEV",
+     "yes_ask": 0.068
+    },
+    {
+     "ticker": "KXNEXTLIKUDLEADER-28JAN01-IKAT",
+     "yes_ask": 0.069
+    },
+    {
+     "ticker": "KXNEXTLIKUDLEADER-28JAN01-GSAA",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXNEXTLIKUDLEADER-28JAN01-ECOH",
+     "yes_ask": 0.085
+    },
+    {
+     "ticker": "KXNEXTLIKUDLEADER-28JAN01-TGOT",
+     "yes_ask": 0.066
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -113,6 +207,28 @@
     "Marc Sumerlin",
     "Paula Tkac",
     "David Altig"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-RPAT",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-MFAU",
+     "yes_ask": 0.21
+    },
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-MSUM",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-PTKA",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-DALT",
+     "yes_ask": 0.09
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -131,6 +247,40 @@
     "Stefan Simi\u0107",
     "Milo\u0161 Pavlovi\u0107",
     "Nikola Nikodijevi\u0107"
+   ],
+   "legs": [
+    {
+     "ticker": "KXBELGRADEMAYOR-28JUN30-SMAN",
+     "yes_ask": 0.09
+    },
+    {
+     "ticker": "KXBELGRADEMAYOR-28JUN30-DVES",
+     "yes_ask": 0.08
+    },
+    {
+     "ticker": "KXBELGRADEMAYOR-28JUN30-AMIR",
+     "yes_ask": 0.058
+    },
+    {
+     "ticker": "KXBELGRADEMAYOR-28JUN30-VVID",
+     "yes_ask": 0.065
+    },
+    {
+     "ticker": "KXBELGRADEMAYOR-28JUN30-ASAP",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXBELGRADEMAYOR-28JUN30-SSIM",
+     "yes_ask": 0.069
+    },
+    {
+     "ticker": "KXBELGRADEMAYOR-28JUN30-MPAV",
+     "yes_ask": 0.069
+    },
+    {
+     "ticker": "KXBELGRADEMAYOR-28JUN30-NNIK",
+     "yes_ask": 0.065
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -157,6 +307,116 @@
     "Alexandria Ocasio-Cortez and Andy Beshear",
     "Alexandria Ocasio-Cortez and Jon Ossoff"
    ],
+   "legs": [
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWGWHI",
+     "yes_ask": 0.028
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWAOC",
+     "yes_ask": 0.017
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWABES",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWJOSS",
+     "yes_ask": 0.021
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWRGAL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWPBUT",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWMKEL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWWMOO",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWJSHA",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWJTAL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCGWHI",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-GNEWESLO",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSGWHI",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCABES",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCJOSS",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCRGAL",
+     "yes_ask": 0.007
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-KHARGWHI",
+     "yes_ask": 0.015
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCPBUT",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSAOC",
+     "yes_ask": 0.014
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-PBUTGWHI",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JSHAGWHI",
+     "yes_ask": 0.035
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCMKEL",
+     "yes_ask": 0.008
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-AOCWMOO",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-KHARAOC",
+     "yes_ask": 0.017
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSABES",
+     "yes_ask": 0.038
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSPBUT",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXDTICKET-28NOV07-JOSSWMOO",
+     "yes_ask": 0.049
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -171,6 +431,28 @@
     "Ashok Varadhan",
     "Kim Posnett",
     "Matt McClure"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNEWROLEGS-30DEC-DDE",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXNEWROLEGS-30DEC-MNA",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXNEWROLEGS-30DEC-AVA",
+     "yes_ask": 0.14
+    },
+    {
+     "ticker": "KXNEWROLEGS-30DEC-KPO",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXNEWROLEGS-30DEC-MMC",
+     "yes_ask": 0.14
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -197,6 +479,112 @@
     "JD Vance and Donald Trump Jr.",
     "Marco Rubio and Elise Stefanik"
    ],
+   "legs": [
+    {
+     "ticker": "KXRTICKET-28NOV07-JVANMRUB",
+     "yes_ask": 0.18
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-JVANEKIR",
+     "yes_ask": 0.018
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBJVAN",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-JVANSSAN",
+     "yes_ask": 0.033
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-JVANGYOU",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBEKIR",
+     "yes_ask": 0.017
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBSSAN",
+     "yes_ask": 0.027
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBGYOU",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-JVANDJT",
+     "yes_ask": 0.012
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-JVANESTE",
+     "yes_ask": 0.016
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-JVANBDON",
+     "yes_ask": 0.026
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-TCARMRUB",
+     "yes_ask": 0.016
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBDJT",
+     "yes_ask": 0.012
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-JVANDTJR",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBESTE",
+     "yes_ask": 0.012
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-RDESMRUB",
+     "yes_ask": 0.044
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBBDON",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBDTJR",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-DTJRMRUB",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-DJTMRUB",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-TCARJVAN",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-TMASMRUB",
+     "yes_ask": 0.014
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-GYOUMRUB",
+     "yes_ask": 0.009
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-RDESJVAN",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-TCAREKIR",
+     "yes_ask": 0.003
+    },
+    {
+     "ticker": "KXRTICKET-28NOV07-MRUBRDES",
+     "yes_ask": 0.025
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -221,6 +609,128 @@
     "Andy Beshear v. JD Vance",
     "Andy Beshear v. Marco Rubio",
     "James Talarico v. JD Vance"
+   ],
+   "legs": [
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-GNEWJVAN",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-GNEWMRUB",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-AOCJVAN",
+     "yes_ask": 0.005
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-AOCMRUB",
+     "yes_ask": 0.007
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JOSSJVAN",
+     "yes_ask": 0.086
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JOSSMRUB",
+     "yes_ask": 0.08
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JSHAJVAN",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JSHAMRUB",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-KHARJVAN",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-KHARMRUB",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-PBUTJVAN",
+     "yes_ask": 0.027
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-PBUTMRUB",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-ABESJVAN",
+     "yes_ask": 0.015
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-ABESMRUB",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JTALJVAN",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JTALMRUB",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JOSSRDES",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-GNEWRDES",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-AOCRDES",
+     "yes_ask": 0.001
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JSHARDES",
+     "yes_ask": 0.009
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-KHARRDES",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-PBUTRDES",
+     "yes_ask": 0.016
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-ABESRDES",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-JTALRDES",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-RWARJVAN",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-RWARMRUB",
+     "yes_ask": 0.015
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-RWARRDES",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-MKELJVAN",
+     "yes_ask": 0.017
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-MKELMRUB",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXPRESMATCHUP-28NOV07-MKELRDES",
+     "yes_ask": 0.01
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -247,6 +757,72 @@
     "Yin Yong",
     "Liu Guozhong"
    ],
+   "legs": [
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-DXUE",
+     "yes_ask": 0.14
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-CJIN",
+     "yes_ask": 0.048
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-LQIA",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-CQI",
+     "yes_ask": 0.066
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-LXI",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-YLI",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-LGAN",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-ZLEJ",
+     "yes_ask": 0.013
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-WHUN",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-HLIF",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-MXIN",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-CMIN",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-ZGUO",
+     "yes_ask": 0.075
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-YYON",
+     "yes_ask": 0.018
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-LGUO",
+     "yes_ask": 0.039
+    },
+    {
+     "ticker": "KXXISUCCESSOR-45JAN01-LSHU",
+     "yes_ask": 0.039
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -261,6 +837,28 @@
     "Taulant Balla",
     "Elisa Spiropali",
     "Edi Rama"
+   ],
+   "legs": [
+    {
+     "ticker": "KXALBANIAPRES-27JUL24-BBEG",
+     "yes_ask": 0.36
+    },
+    {
+     "ticker": "KXALBANIAPRES-27JUL24-NPEL",
+     "yes_ask": 0.12
+    },
+    {
+     "ticker": "KXALBANIAPRES-27JUL24-TBAL",
+     "yes_ask": 0.09
+    },
+    {
+     "ticker": "KXALBANIAPRES-27JUL24-ESPI",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXALBANIAPRES-27JUL24-ERAM",
+     "yes_ask": 0.09
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -283,6 +881,52 @@
     "Finland",
     "Austria"
    ],
+   "legs": [
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-HUNG",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-SWZ",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-TUR",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-CHI",
+     "yes_ask": 0.09
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-GER",
+     "yes_ask": 0.08
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-UNI",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-UKR",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-RUS",
+     "yes_ask": 0.07
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-UAE",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-FIN",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXPUTINZELENSKYYLOCATION-28-AUT",
+     "yes_ask": 0.04
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -299,6 +943,36 @@
     "Thomas Massie",
     "Tim Scott",
     "John McEntee"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28SC-JVAN",
+     "yes_ask": 0.28
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SC-MRUB",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SC-RDES",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SC-TCAR",
+     "yes_ask": 0.053
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SC-TMAS",
+     "yes_ask": 0.034
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SC-TSCO",
+     "yes_ask": 0.032
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SC-JMCE",
+     "yes_ask": 0.11
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -317,6 +991,40 @@
     "Joe Benning",
     "Randy Brock",
     "Pattie McCoy"
+   ],
+   "legs": [
+    {
+     "ticker": "KXSENATENOM-VTR-28-PSCO",
+     "yes_ask": 0.084
+    },
+    {
+     "ticker": "KXSENATENOM-VTR-28-JROD",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXSENATENOM-VTR-28-CNOL",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXSENATENOM-VTR-28-GMAL",
+     "yes_ask": 0.23
+    },
+    {
+     "ticker": "KXSENATENOM-VTR-28-SBEC",
+     "yes_ask": 0.076
+    },
+    {
+     "ticker": "KXSENATENOM-VTR-28-JBEN",
+     "yes_ask": 0.076
+    },
+    {
+     "ticker": "KXSENATENOM-VTR-28-RBRO",
+     "yes_ask": 0.071
+    },
+    {
+     "ticker": "KXSENATENOM-VTR-28-PMCC",
+     "yes_ask": 0.066
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -338,6 +1046,48 @@
     "Jon Ossoff",
     "J.B. Pritzker"
    ],
+   "legs": [
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-GNEW",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-AOCA",
+     "yes_ask": 0.005
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-PBUT",
+     "yes_ask": 0.031
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-WMOO",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-JSHA",
+     "yes_ask": 0.024
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-KHAR",
+     "yes_ask": 0.044
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-GWHI",
+     "yes_ask": 0.009
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-ABES",
+     "yes_ask": 0.36
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-JOSS",
+     "yes_ask": 0.037
+    },
+    {
+     "ticker": "KXDECLAREPRESFIRSTD-28NOV07-JPRI",
+     "yes_ask": 0.11
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -355,6 +1105,36 @@
     "Singapore",
     "Vietnam"
    ],
+   "legs": [
+    {
+     "ticker": "KXTRUMPKIMLOCATION-29-DMZ",
+     "yes_ask": 0.24
+    },
+    {
+     "ticker": "KXTRUMPKIMLOCATION-29-PRC",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXTRUMPKIMLOCATION-29-USA",
+     "yes_ask": 0.066
+    },
+    {
+     "ticker": "KXTRUMPKIMLOCATION-29-PRK",
+     "yes_ask": 0.12
+    },
+    {
+     "ticker": "KXTRUMPKIMLOCATION-29-KOR",
+     "yes_ask": 0.073
+    },
+    {
+     "ticker": "KXTRUMPKIMLOCATION-29-SGP",
+     "yes_ask": 0.092
+    },
+    {
+     "ticker": "KXTRUMPKIMLOCATION-29-VNM",
+     "yes_ask": 0.14
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -371,6 +1151,32 @@
     "Thomas Massie",
     "John McEntee"
    ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28ND-JVAN",
+     "yes_ask": 0.3
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ND-MRUB",
+     "yes_ask": 0.18
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ND-RDES",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ND-TCAR",
+     "yes_ask": 0.071
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ND-TMAS",
+     "yes_ask": 0.049
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ND-JMCE",
+     "yes_ask": 0.075
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -385,6 +1191,28 @@
     "Heather Edelson",
     "John Hoffman",
     "Tyler Bass"
+   ],
+   "legs": [
+    {
+     "ticker": "KXMN03SWINNER-27-MLF",
+     "yes_ask": 0.28
+    },
+    {
+     "ticker": "KXMN03SWINNER-27-AFAL",
+     "yes_ask": 0.25
+    },
+    {
+     "ticker": "KXMN03SWINNER-27-HEDE",
+     "yes_ask": 0.25
+    },
+    {
+     "ticker": "KXMN03SWINNER-27-JHOF",
+     "yes_ask": 0.034
+    },
+    {
+     "ticker": "KXMN03SWINNER-27-TBAS",
+     "yes_ask": 0.04
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -406,6 +1234,48 @@
     "Adriel Lam",
     "Samantha DeCorte"
    ],
+   "legs": [
+    {
+     "ticker": "KXSENATENOM-HIR-28-BAWA",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-BMCD",
+     "yes_ask": 0.12
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-DAIO",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-GCOR",
+     "yes_ask": 0.16
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-TGAB",
+     "yes_ask": 0.062
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-LMAT",
+     "yes_ask": 0.068
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-DGAR",
+     "yes_ask": 0.062
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-ATUP",
+     "yes_ask": 0.073
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-ALAM",
+     "yes_ask": 0.052
+    },
+    {
+     "ticker": "KXSENATENOM-HIR-28-SDEC",
+     "yes_ask": 0.09
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -425,14 +1295,52 @@
     "Stephanie Herseth Sandlin",
     "Liz Larson"
    ],
+   "legs": [
+    {
+     "ticker": "KXSENATENOM-SDD-28-DAHL",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXSENATENOM-SDD-28-JSMI",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXSENATENOM-SDD-28-BSUT",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXSENATENOM-SDD-28-RNES",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXSENATENOM-SDD-28-NGRO",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXSENATENOM-SDD-28-JBEA",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXSENATENOM-SDD-28-BBEN",
+     "yes_ask": 0.089
+    },
+    {
+     "ticker": "KXSENATENOM-SDD-28-SHER",
+     "yes_ask": 0.069
+    },
+    {
+     "ticker": "KXSENATENOM-SDD-28-LLAR",
+     "yes_ask": 0.07
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
    "event": "KXVPRESNOMR-28",
    "title": "2028 Republican VP nominee",
    "outcomes": 34,
-   "total_cost": 0.9095,
-   "edge": 0.0905,
+   "total_cost": 0.9116,
+   "edge": 0.0884,
    "titles": [
     "J.D. Vance",
     "Donald J. Trump",
@@ -450,6 +1358,144 @@
     "Sarah Huckabee Sanders",
     "Matt Gaetz"
    ],
+   "legs": [
+    {
+     "ticker": "KXVPRESNOMR-28-JDV",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-DJT",
+     "yes_ask": 0.011
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-DJTJR",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-RDS",
+     "yes_ask": 0.023
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-RFK",
+     "yes_ask": 0.017
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-MR",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-GY",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-NH",
+     "yes_ask": 0.016
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-GA",
+     "yes_ask": 0.009
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-EM",
+     "yes_ask": 0.008
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-BK",
+     "yes_ask": 0.016
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-JH",
+     "yes_ask": 0.016
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-TC",
+     "yes_ask": 0.012
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-SHS",
+     "yes_ask": 0.078
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-MG",
+     "yes_ask": 0.003
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-BD",
+     "yes_ask": 0.026
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-ES",
+     "yes_ask": 0.011
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-KB",
+     "yes_ask": 0.087
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-JT",
+     "yes_ask": 0.007
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-TGAB",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-EKIR",
+     "yes_ask": 0.017
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-TSCO",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-ESCH",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-KREY",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-JCOR",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-JMCE",
+     "yes_ask": 0.027
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-TCAR",
+     "yes_ask": 0.028
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-VRAM",
+     "yes_ask": 0.007
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-JKEN",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-TMAS",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-MTG",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-RPAU",
+     "yes_ask": 0.018
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-SMIL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXVPRESNOMR-28-JKENN",
+     "yes_ask": 0.019
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -462,6 +1508,20 @@
     "NPC",
     "Nacionalista",
     "PDP"
+   ],
+   "legs": [
+    {
+     "ticker": "KXPHILIPPINESSENATE-28-NPC",
+     "yes_ask": 0.34
+    },
+    {
+     "ticker": "KXPHILIPPINESSENATE-28-NACION",
+     "yes_ask": 0.26
+    },
+    {
+     "ticker": "KXPHILIPPINESSENATE-28-PDP",
+     "yes_ask": 0.27
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -479,6 +1539,32 @@
     "Thomas Massie",
     "John McEntee"
    ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28AK-JVAN",
+     "yes_ask": 0.32
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AK-MRUB",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AK-RDES",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AK-TCAR",
+     "yes_ask": 0.047
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AK-TMAS",
+     "yes_ask": 0.036
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AK-JMCE",
+     "yes_ask": 0.089
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -495,6 +1581,32 @@
     "Thomas Massie",
     "John McEntee"
    ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28AS-JVAN",
+     "yes_ask": 0.31
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AS-MRUB",
+     "yes_ask": 0.22
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AS-RDES",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AS-TCAR",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AS-TMAS",
+     "yes_ask": 0.056
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28AS-JMCE",
+     "yes_ask": 0.1
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -510,6 +1622,32 @@
     "Tucker Carlson",
     "Thomas Massie",
     "John McEntee"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28GU-JVAN",
+     "yes_ask": 0.29
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28GU-MRUB",
+     "yes_ask": 0.22
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28GU-RDES",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28GU-TCAR",
+     "yes_ask": 0.067
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28GU-TMAS",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28GU-JMCE",
+     "yes_ask": 0.11
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -532,6 +1670,52 @@
     "Michael Dell",
     "Changpeng Zhao"
    ],
+   "legs": [
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-LE",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-MZ",
+     "yes_ask": 0.21
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-JB",
+     "yes_ask": 0.22
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-BA",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-LP",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-SRB",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-SB",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-JH",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-SA",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-MD",
+     "yes_ask": 0.07
+    },
+    {
+     "ticker": "KXNEXTTRILLIONAIRE-33-CZ",
+     "yes_ask": 0.02
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -544,6 +1728,20 @@
     "Recep Tayyip Erdo\u011fan",
     "Ekrem \u0130mamo\u011flu",
     "Mansur Yava\u015f"
+   ],
+   "legs": [
+    {
+     "ticker": "KXPRESTURKEYR1-28-RTAY",
+     "yes_ask": 0.72
+    },
+    {
+     "ticker": "KXPRESTURKEYR1-28-EIMA",
+     "yes_ask": 0.14
+    },
+    {
+     "ticker": "KXPRESTURKEYR1-28-MYAV",
+     "yes_ask": 0.059
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -565,6 +1763,52 @@
     "Travis Owens",
     "Randy Toler",
     "Edward Searls"
+   ],
+   "legs": [
+    {
+     "ticker": "KXPRESNOMG-28-JSTE",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXPRESNOMG-28-BWAR",
+     "yes_ask": 0.34
+    },
+    {
+     "ticker": "KXPRESNOMG-28-JSHE",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXPRESNOMG-28-DDAV",
+     "yes_ask": 0.062
+    },
+    {
+     "ticker": "KXPRESNOMG-28-ABAR",
+     "yes_ask": 0.062
+    },
+    {
+     "ticker": "KXPRESNOMG-28-JZAV",
+     "yes_ask": 0.062
+    },
+    {
+     "ticker": "KXPRESNOMG-28-CWES",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXPRESNOMG-28-HHAW",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXPRESNOMG-28-TOWE",
+     "yes_ask": 0.056
+    },
+    {
+     "ticker": "KXPRESNOMG-28-RTOL",
+     "yes_ask": 0.035
+    },
+    {
+     "ticker": "KXPRESNOMG-28-ESEA",
+     "yes_ask": 0.035
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -591,6 +1835,100 @@
     "Lisa Nandy",
     "Angela Eagle"
    ],
+   "legs": [
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-LHAI",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-JHEA",
+     "yes_ask": 0.09
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-EMIL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-SMAH",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-WSTR",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-YCOO",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-ANOR",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-LPOW",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-PMCF",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-JREY",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-ARAY",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-HALE",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-MFAH",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-LNAN",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-AEAG",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-CBRY",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-DALE",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-SKIN",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-AMID",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-BAR",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-ACAM",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-BPHI",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUKCABOUT-BURNN28JAN01-IND",
+     "yes_ask": 0.03
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -606,6 +1944,32 @@
     "Tucker Carlson",
     "Thomas Massie",
     "John McEntee"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28VI-JVAN",
+     "yes_ask": 0.28
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VI-MRUB",
+     "yes_ask": 0.24
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VI-RDES",
+     "yes_ask": 0.15
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VI-TCAR",
+     "yes_ask": 0.079
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VI-TMAS",
+     "yes_ask": 0.084
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VI-JMCE",
+     "yes_ask": 0.09
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -624,6 +1988,36 @@
     "Sanseit\u014d",
     "Team Mirai"
    ],
+   "legs": [
+    {
+     "ticker": "KXJAPANHOUSE-30FEB07-LDP",
+     "yes_ask": 0.7
+    },
+    {
+     "ticker": "KXJAPANHOUSE-30FEB07-CDP",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXJAPANHOUSE-30FEB07-DRP",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXJAPANHOUSE-30FEB07-JIP",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXJAPANHOUSE-30FEB07-DPP",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXJAPANHOUSE-30FEB07-SANS",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXJAPANHOUSE-30FEB07-TMIR",
+     "yes_ask": 0.03
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -640,6 +2034,32 @@
     "Thomas Massie",
     "John McEntee"
    ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28DE-JVAN",
+     "yes_ask": 0.3
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28DE-MRUB",
+     "yes_ask": 0.26
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28DE-RDES",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28DE-TCAR",
+     "yes_ask": 0.053
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28DE-TMAS",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28DE-JMCE",
+     "yes_ask": 0.11
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -655,6 +2075,32 @@
     "Tucker Carlson",
     "Thomas Massie",
     "John McEntee"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28SD-JVAN",
+     "yes_ask": 0.3
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SD-MRUB",
+     "yes_ask": 0.25
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SD-RDES",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SD-TCAR",
+     "yes_ask": 0.074
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SD-TMAS",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28SD-JMCE",
+     "yes_ask": 0.08
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -681,6 +2127,68 @@
     "Ro Khanna",
     "Rahm Emanuel"
    ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-JOSS",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-AOC",
+     "yes_ask": 0.021
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-GNEW",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-PBUT",
+     "yes_ask": 0.081
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-ABES",
+     "yes_ask": 0.063
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-JSHA",
+     "yes_ask": 0.07
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-KHAR",
+     "yes_ask": 0.08
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-JTAL",
+     "yes_ask": 0.025
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-MKEL",
+     "yes_ask": 0.049
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-AELS",
+     "yes_ask": 0.039
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-RWAR",
+     "yes_ask": 0.049
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-WMOO",
+     "yes_ask": 0.041
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-JPRI",
+     "yes_ask": 0.041
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-RKHA",
+     "yes_ask": 0.034
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WI-REMA",
+     "yes_ask": 0.024
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -696,6 +2204,32 @@
     "Tucker Carlson",
     "Thomas Massie",
     "John McEntee"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28CT-JVAN",
+     "yes_ask": 0.32
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28CT-MRUB",
+     "yes_ask": 0.21
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28CT-RDES",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28CT-TCAR",
+     "yes_ask": 0.077
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28CT-TMAS",
+     "yes_ask": 0.048
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28CT-JMCE",
+     "yes_ask": 0.085
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -717,6 +2251,48 @@
     "Khamzat Chimaev",
     "Azamat Murzakanov"
    ],
+   "legs": [
+    {
+     "ticker": "KXUFCTITLE-LHW27-MANK",
+     "yes_ask": 0.35
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-APER",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-JPRO",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-CULB",
+     "yes_ask": 0.22
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-KROU",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-JBTA",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-JHIL",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-ARAK",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-KCHI",
+     "yes_ask": 0.14
+    },
+    {
+     "ticker": "KXUFCTITLE-LHW27-AMUR",
+     "yes_ask": 0.04
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -732,6 +2308,32 @@
     "Tucker Carlson",
     "Thomas Massie",
     "John McEntee"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28NM-JVAN",
+     "yes_ask": 0.33
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28NM-MRUB",
+     "yes_ask": 0.26
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28NM-RDES",
+     "yes_ask": 0.21
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28NM-TCAR",
+     "yes_ask": 0.018
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28NM-TMAS",
+     "yes_ask": 0.031
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28NM-JMCE",
+     "yes_ask": 0.095
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -758,14 +2360,76 @@
     "Ro Khanna",
     "Rahm Emanuel"
    ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-JOSS",
+     "yes_ask": 0.22
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-AOC",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-GNEW",
+     "yes_ask": 0.098
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-PBUT",
+     "yes_ask": 0.086
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-ABES",
+     "yes_ask": 0.064
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-JSHA",
+     "yes_ask": 0.066
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-KHAR",
+     "yes_ask": 0.059
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-JTAL",
+     "yes_ask": 0.024
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-MKEL",
+     "yes_ask": 0.047
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-AELS",
+     "yes_ask": 0.033
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-RWAR",
+     "yes_ask": 0.037
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-WMOO",
+     "yes_ask": 0.049
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-JPRI",
+     "yes_ask": 0.052
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-RKHA",
+     "yes_ask": 0.038
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NE-REMA",
+     "yes_ask": 0.045
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
    "event": "KXPRESSTATEPERSON-AZ-28",
    "title": "Arizona presidential election winner? (Person)",
    "outcomes": 14,
-   "total_cost": 1.0021,
-   "edge": -0.0021,
+   "total_cost": 0.999,
+   "edge": 0.001,
    "titles": [
     "Jon Ossoff",
     "Marco Rubio",
@@ -781,6 +2445,64 @@
     "J.B. Pritzker",
     "Raphael Warnock",
     "Andy Beshear"
+   ],
+   "legs": [
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-JOSS",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-MRUB",
+     "yes_ask": 0.088
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-GNEW",
+     "yes_ask": 0.081
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-JVAN",
+     "yes_ask": 0.089
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-PBUT",
+     "yes_ask": 0.057
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-RDES",
+     "yes_ask": 0.054
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-KHAR",
+     "yes_ask": 0.053
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-AELS",
+     "yes_ask": 0.051
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-JMCE",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-TMAS",
+     "yes_ask": 0.033
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-JSHA",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-JPRI",
+     "yes_ask": 0.065
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-RWAR",
+     "yes_ask": 0.058
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-AZ-28-ABES",
+     "yes_ask": 0.044
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -807,6 +2529,68 @@
     "Ro Khanna",
     "Rahm Emanuel"
    ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-JOSS",
+     "yes_ask": 0.21
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-AOC",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-GNEW",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-PBUT",
+     "yes_ask": 0.079
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-ABES",
+     "yes_ask": 0.055
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-JSHA",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-KHAR",
+     "yes_ask": 0.075
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-JTAL",
+     "yes_ask": 0.021
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-MKEL",
+     "yes_ask": 0.055
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-AELS",
+     "yes_ask": 0.043
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-RWAR",
+     "yes_ask": 0.049
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-WMOO",
+     "yes_ask": 0.043
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-JPRI",
+     "yes_ask": 0.074
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-RKHA",
+     "yes_ask": 0.039
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-REMA",
+     "yes_ask": 0.02
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -831,6 +2615,68 @@
     "J.B. Pritzker",
     "Ro Khanna",
     "Rahm Emanuel"
+   ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-JOSS",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-AOC",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-GNEW",
+     "yes_ask": 0.069
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-PBUT",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-ABES",
+     "yes_ask": 0.037
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-JSHA",
+     "yes_ask": 0.042
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-KHAR",
+     "yes_ask": 0.033
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-JTAL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-MKEL",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-AELS",
+     "yes_ask": 0.058
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-RWAR",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-WMOO",
+     "yes_ask": 0.031
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-JPRI",
+     "yes_ask": 0.085
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-RKHA",
+     "yes_ask": 0.024
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-REMA",
+     "yes_ask": 0.036
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -857,6 +2703,72 @@
     "Ro Khanna",
     "Rahm Emanuel"
    ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-JOSS",
+     "yes_ask": 0.22
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-AOC",
+     "yes_ask": 0.014
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-GNEW",
+     "yes_ask": 0.096
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-PBUT",
+     "yes_ask": 0.046
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-ABES",
+     "yes_ask": 0.042
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-JSHA",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-KHAR",
+     "yes_ask": 0.12
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-JTAL",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-MKEL",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-AELS",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-RWAR",
+     "yes_ask": 0.055
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-WMOO",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-JPRI",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-RKHA",
+     "yes_ask": 0.028
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-REMA",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28LA-MLAN",
+     "yes_ask": 0.039
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -874,6 +2786,40 @@
     "Ravi Kahlon",
     "Brad West",
     "Ravi Parmar"
+   ],
+   "legs": [
+    {
+     "ticker": "KXBCNDPLEAD-28JAN01-NSHA",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXBCNDPLEAD-28JAN01-JOSB",
+     "yes_ask": 0.16
+    },
+    {
+     "ticker": "KXBCNDPLEAD-28JAN01-BMA",
+     "yes_ask": 0.07
+    },
+    {
+     "ticker": "KXBCNDPLEAD-28JAN01-MFAR",
+     "yes_ask": 0.08
+    },
+    {
+     "ticker": "KXBCNDPLEAD-28JAN01-ADIX",
+     "yes_ask": 0.09
+    },
+    {
+     "ticker": "KXBCNDPLEAD-28JAN01-RKAH",
+     "yes_ask": 0.14
+    },
+    {
+     "ticker": "KXBCNDPLEAD-28JAN01-BWES",
+     "yes_ask": 0.12
+    },
+    {
+     "ticker": "KXBCNDPLEAD-28JAN01-RPAR",
+     "yes_ask": 0.1
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -896,6 +2842,52 @@
     "Pamela Stevenson",
     "Matt Jones"
    ],
+   "legs": [
+    {
+     "ticker": "KXSENATENOM-KYD-28-CBOO",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-ABES",
+     "yes_ask": 0.096
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-MMCG",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-AMCG",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-JCOL",
+     "yes_ask": 0.073
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-CGRE",
+     "yes_ask": 0.07
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-RADK",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-ZDEM",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-AGRI",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-PSTE",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXSENATENOM-KYD-28-MJON",
+     "yes_ask": 0.08
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -911,6 +2903,32 @@
     "Tucker Carlson",
     "Thomas Massie",
     "John McEntee"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28VT-JVAN",
+     "yes_ask": 0.33
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VT-MRUB",
+     "yes_ask": 0.27
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VT-RDES",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VT-TCAR",
+     "yes_ask": 0.079
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VT-TMAS",
+     "yes_ask": 0.035
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28VT-JMCE",
+     "yes_ask": 0.055
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -937,6 +2955,68 @@
     "Ro Khanna",
     "Rahm Emanuel"
    ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-JOSS",
+     "yes_ask": 0.18
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-AOC",
+     "yes_ask": 0.017
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-GNEW",
+     "yes_ask": 0.18
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-PBUT",
+     "yes_ask": 0.087
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-ABES",
+     "yes_ask": 0.044
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-JSHA",
+     "yes_ask": 0.059
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-KHAR",
+     "yes_ask": 0.049
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-JTAL",
+     "yes_ask": 0.022
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-MKEL",
+     "yes_ask": 0.07
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-AELS",
+     "yes_ask": 0.063
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-RWAR",
+     "yes_ask": 0.047
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-WMOO",
+     "yes_ask": 0.035
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-JPRI",
+     "yes_ask": 0.037
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-RKHA",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NV-REMA",
+     "yes_ask": 0.02
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -953,6 +3033,119 @@
     "Thomas Massie",
     "John McEntee"
    ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28MP-JVAN",
+     "yes_ask": 0.34
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MP-MRUB",
+     "yes_ask": 0.24
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MP-RDES",
+     "yes_ask": 0.14
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MP-TCAR",
+     "yes_ask": 0.068
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MP-TMAS",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MP-JMCE",
+     "yes_ask": 0.11
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXDPRESPRIMARY-28TN",
+   "title": "Tennessee Democratic presidential primary winner?",
+   "outcomes": 15,
+   "total_cost": 1.0122,
+   "edge": -0.0122,
+   "titles": [
+    "Jon Ossoff",
+    "Alexandria Ocasio-Cortez",
+    "Gavin Newsom",
+    "Pete Buttigieg",
+    "Andy Beshear",
+    "Josh Shapiro",
+    "Kamala Harris",
+    "James Talarico",
+    "Mark Kelly",
+    "Abdul El-Sayed",
+    "Raphael Warnock",
+    "Wes Moore",
+    "J.B. Pritzker",
+    "Ro Khanna",
+    "Rahm Emanuel"
+   ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-JOSS",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-AOC",
+     "yes_ask": 0.019
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-GNEW",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-PBUT",
+     "yes_ask": 0.081
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-ABES",
+     "yes_ask": 0.066
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-JSHA",
+     "yes_ask": 0.075
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-KHAR",
+     "yes_ask": 0.088
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-JTAL",
+     "yes_ask": 0.023
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-MKEL",
+     "yes_ask": 0.046
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-AELS",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-RWAR",
+     "yes_ask": 0.051
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-WMOO",
+     "yes_ask": 0.041
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-JPRI",
+     "yes_ask": 0.037
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-RKHA",
+     "yes_ask": 0.033
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-REMA",
+     "yes_ask": 0.036
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -965,6 +3158,20 @@
     "Significant decrease",
     "No significant difference",
     "Significant increase"
+   ],
+   "legs": [
+    {
+     "ticker": "KXUSTESTSMATH-26-SD",
+     "yes_ask": 0.16
+    },
+    {
+     "ticker": "KXUSTESTSMATH-26-NSD",
+     "yes_ask": 0.49
+    },
+    {
+     "ticker": "KXUSTESTSMATH-26-SI",
+     "yes_ask": 0.32
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -982,6 +3189,32 @@
     "Thomas Massie",
     "John McEntee"
    ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28ID-JVAN",
+     "yes_ask": 0.28
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ID-MRUB",
+     "yes_ask": 0.24
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ID-RDES",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ID-TCAR",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ID-TMAS",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28ID-JMCE",
+     "yes_ask": 0.094
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -998,6 +3231,36 @@
     "PSB",
     "NOVO",
     "Miss\u00e3o"
+   ],
+   "legs": [
+    {
+     "ticker": "KXBRAZILPRESPARTY-30OCT27-PT",
+     "yes_ask": 0.3
+    },
+    {
+     "ticker": "KXBRAZILPRESPARTY-30OCT27-REPU",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXBRAZILPRESPARTY-30OCT27-PL",
+     "yes_ask": 0.22
+    },
+    {
+     "ticker": "KXBRAZILPRESPARTY-30OCT27-PSD",
+     "yes_ask": 0.09
+    },
+    {
+     "ticker": "KXBRAZILPRESPARTY-30OCT27-PSB",
+     "yes_ask": 0.09
+    },
+    {
+     "ticker": "KXBRAZILPRESPARTY-30OCT27-NOVO",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXBRAZILPRESPARTY-30OCT27-MISS",
+     "yes_ask": 0.02
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -1020,30 +3283,51 @@
     "Dominique de Villepin",
     "\u00c9ric Zemmour"
    ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXDPRESPRIMARY-28TN",
-   "title": "Tennessee Democratic presidential primary winner?",
-   "outcomes": 15,
-   "total_cost": 1.0143,
-   "edge": -0.0143,
-   "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
+   "legs": [
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-MLEP",
+     "yes_ask": 0.41
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-JMEL",
+     "yes_ask": 0.33
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-DLIS",
+     "yes_ask": 0.073
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-JBAR",
+     "yes_ask": 0.018
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-RGLU",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-EPHI",
+     "yes_ask": 0.023
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-GATT",
+     "yes_ask": 0.018
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-BRET",
+     "yes_ask": 0.009
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-FHOL",
+     "yes_ask": 0.024
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-DVIL",
+     "yes_ask": 0.014
+    },
+    {
+     "ticker": "KXFRPRES1RDEPT1ST-27HAUTEGARONNE-1-EZEM",
+     "yes_ask": 0.018
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -1062,6 +3346,40 @@
     "Petr Pavel",
     "Alexander Stubb",
     "Keir Starmer"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-KIOH",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-KKAL",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-BWAL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-MFRE",
+     "yes_ask": 0.31
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-ULEY",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-PPAV",
+     "yes_ask": 0.08
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-ASTU",
+     "yes_ask": 0.12
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-KSTA",
+     "yes_ask": 0.19
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -1088,6 +3406,68 @@
     "Ro Khanna",
     "Rahm Emanuel"
    ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-JOSS",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-AOC",
+     "yes_ask": 0.013
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-GNEW",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-PBUT",
+     "yes_ask": 0.091
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-ABES",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-JSHA",
+     "yes_ask": 0.075
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-KHAR",
+     "yes_ask": 0.055
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-JTAL",
+     "yes_ask": 0.032
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-MKEL",
+     "yes_ask": 0.069
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-AELS",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-RWAR",
+     "yes_ask": 0.056
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-WMOO",
+     "yes_ask": 0.036
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-JPRI",
+     "yes_ask": 0.056
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-RKHA",
+     "yes_ask": 0.044
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-REMA",
+     "yes_ask": 0.027
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -1104,6 +3484,32 @@
     "Thomas Massie",
     "John McEntee"
    ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28MS-JVAN",
+     "yes_ask": 0.34
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MS-MRUB",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MS-RDES",
+     "yes_ask": 0.21
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MS-TCAR",
+     "yes_ask": 0.076
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MS-TMAS",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28MS-JMCE",
+     "yes_ask": 0.088
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -1119,6 +3525,32 @@
     "Ro Khanna",
     "Shawn Fain",
     "No one"
+   ],
+   "legs": [
+    {
+     "ticker": "KXDSAENDORSE28-28MAR01-AOCA",
+     "yes_ask": 0.06
+    },
+    {
+     "ticker": "KXDSAENDORSE28-28MAR01-BSAN",
+     "yes_ask": 0.08
+    },
+    {
+     "ticker": "KXDSAENDORSE28-28MAR01-RTLA",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXDSAENDORSE28-28MAR01-RKHA",
+     "yes_ask": 0.12
+    },
+    {
+     "ticker": "KXDSAENDORSE28-28MAR01-SFAI",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXDSAENDORSE28-28MAR01-NOONE",
+     "yes_ask": 0.5
+    }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
@@ -1144,6 +3576,64 @@
     "Raphael Warnock",
     "Andy Beshear"
    ],
+   "legs": [
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-JOSS",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-MRUB",
+     "yes_ask": 0.083
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-GNEW",
+     "yes_ask": 0.083
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-JVAN",
+     "yes_ask": 0.08
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-PBUT",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-RDES",
+     "yes_ask": 0.052
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-KHAR",
+     "yes_ask": 0.056
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-AELS",
+     "yes_ask": 0.051
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-JMCE",
+     "yes_ask": 0.047
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-TMAS",
+     "yes_ask": 0.031
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-JSHA",
+     "yes_ask": 0.063
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-JPRI",
+     "yes_ask": 0.051
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-RWAR",
+     "yes_ask": 0.055
+    },
+    {
+     "ticker": "KXPRESSTATEPERSON-PA-28-ABES",
+     "yes_ask": 0.053
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
@@ -1158,60 +3648,89 @@
     "PRI",
     "MC"
    ],
+   "legs": [
+    {
+     "ticker": "KXMEXICOPRESPARTY-30JUN02-MORENA",
+     "yes_ask": 0.6
+    },
+    {
+     "ticker": "KXMEXICOPRESPARTY-30JUN02-PAN",
+     "yes_ask": 0.21
+    },
+    {
+     "ticker": "KXMEXICOPRESPARTY-30JUN02-PRI",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXMEXICOPRESPARTY-30JUN02-MC",
+     "yes_ask": 0.14
+    }
+   ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   }
  ],
  "crypto": [
   {
-   "coin": "ETH",
-   "buy_venue": "Coinbase",
-   "buy_ask": 1531.53,
-   "sell_venue": "Kraken",
-   "sell_bid": 1531.79,
-   "gross_pct": 0.017,
-   "net_pct": -1.983,
+   "coin": "DOT",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.5559,
+   "sell_venue": "Gemini",
+   "sell_bid": 0.556,
+   "gross_pct": 0.018,
+   "net_pct": -1.982,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "BTC",
    "buy_venue": "Kraken",
-   "buy_ask": 47149.8,
+   "buy_ask": 47163.5,
    "sell_venue": "Gemini",
-   "sell_bid": 47153.01,
+   "sell_bid": 47169.22,
+   "gross_pct": 0.012,
+   "net_pct": -1.988,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ETH",
+   "buy_venue": "Coinbase",
+   "buy_ask": 1531.29,
+   "sell_venue": "Kraken",
+   "sell_bid": 1531.39,
    "gross_pct": 0.007,
    "net_pct": -1.993,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "ADA",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.1275,
-   "sell_venue": "Kraken",
-   "sell_bid": 0.127505,
-   "gross_pct": 0.004,
-   "net_pct": -1.996,
-   "venues": 3,
-   "verdict": "not proven"
-  },
-  {
    "coin": "XRP",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.774,
-   "sell_venue": "Kraken",
-   "sell_bid": 0.77402,
-   "gross_pct": 0.003,
-   "net_pct": -1.997,
+   "buy_venue": "Kraken",
+   "buy_ask": 0.77456,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.77461,
+   "gross_pct": 0.006,
+   "net_pct": -1.994,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOGE",
    "buy_venue": "Bitstamp",
-   "buy_ask": 0.04973,
+   "buy_ask": 0.049782,
    "sell_venue": "Kraken",
-   "sell_bid": 0.0497311,
+   "sell_bid": 0.0497849,
+   "gross_pct": 0.006,
+   "net_pct": -1.994,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LTC",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 42.236,
+   "sell_venue": "Coinbase",
+   "sell_bid": 42.237,
    "gross_pct": 0.002,
    "net_pct": -1.998,
    "venues": 4,
@@ -1219,69 +3738,50 @@
   },
   {
    "coin": "SOL",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 59.095,
+   "buy_venue": "Kraken",
+   "buy_ask": 59.12,
    "sell_venue": "Bitstamp",
-   "sell_bid": 59.094,
+   "sell_bid": 59.119,
    "gross_pct": -0.002,
    "net_pct": -2.002,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "LTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 42.223,
+   "coin": "LINK",
+   "buy_venue": "Kraken",
+   "buy_ask": 7.78466,
    "sell_venue": "Coinbase",
-   "sell_bid": 42.22,
-   "gross_pct": -0.007,
-   "net_pct": -2.007,
+   "sell_bid": 7.784,
+   "gross_pct": -0.008,
+   "net_pct": -2.008,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.8625,
-   "sell_venue": "Kraken",
-   "sell_bid": 5.862,
+   "buy_venue": "Coinbase",
+   "buy_ask": 5.871,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 5.8705,
    "gross_pct": -0.009,
    "net_pct": -2.009,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "DOT",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.5561,
-   "sell_venue": "Gemini",
-   "sell_bid": 0.556,
-   "gross_pct": -0.018,
-   "net_pct": -2.018,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LINK",
-   "buy_venue": "Kraken",
-   "buy_ask": 7.78174,
-   "sell_venue": "Coinbase",
-   "sell_bid": 7.78,
-   "gross_pct": -0.022,
-   "net_pct": -2.022,
-   "venues": 4,
+   "coin": "ADA",
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.12752,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.1275,
+   "gross_pct": -0.016,
+   "net_pct": -2.016,
+   "venues": 3,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
-  {
-   "title": "Derrick White player points escalator",
-   "yes_ask": 0.0101,
-   "no_ask": 0.99,
-   "total": 1.0015,
-   "ticker": "KXNBAESCALATORPTS-26DEC23PORBOS-BOSDWHITE9",
-   "close": "2026-12-26T00:30:00Z"
-  },
   {
    "title": "Will it be reported by any of the Source Agencies that the Export Controls Modernization Act of 2026 is pocket-vetoed before Feb 1, 2027? \u2014 Pocket veto",
    "yes_ask": 0.019,
@@ -1292,19 +3792,35 @@
   },
   {
    "title": "Nikola Joki\u0107 player threes escalator",
-   "yes_ask": 0.0171,
+   "yes_ask": 0.0169,
    "no_ask": 0.9899,
-   "total": 1.0089,
+   "total": 1.0087,
    "ticker": "KXNBAESCALATOR3PT-26DEC23DENLAL-DENNJOKIC15",
    "close": "2026-12-26T03:00:00Z"
   },
   {
-   "title": "Bam Adebayo player points escalator",
-   "yes_ask": 0.0099,
-   "no_ask": 0.9995,
-   "total": 1.0102,
-   "ticker": "KXNBAESCALATORPTS-26DEC23CHIMIA-MIABADEBAYO13",
+   "title": "Derrick White player points escalator",
+   "yes_ask": 0.01,
+   "no_ask": 0.9983,
+   "total": 1.0092,
+   "ticker": "KXNBAESCALATORPTS-26DEC23PORBOS-BOSDWHITE9",
    "close": "2026-12-26T00:30:00Z"
+  },
+  {
+   "title": "Full Game: Over 178.5 points scored",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXNBATOTAL-26DEC23PORBOS-179",
+   "close": "2026-12-26T00:30:00Z"
+  },
+  {
+   "title": "Jared Goff: 1st Touchdown",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNFLFIRSTTD-26DEC28NYGDET-DETJGOFF16",
+   "close": "2026-12-31T01:15:00Z"
   },
   {
    "title": "Full Game: Over 1.5 goals scored",
@@ -1347,12 +3863,20 @@
    "close": "2026-12-29T00:00:00Z"
   },
   {
-   "title": "Will the temp in Chicago Metro Area be above 30.99\u00b0 on Dec 23, 2026 at 10pm EST? \u2014 31\u00b0 or above",
+   "title": "Will the temp in New York City be above 60.99\u00b0 on Dec 23, 2026 at 10pm EST? \u2014 61\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXTEMPCHIHS-26DEC2322-T30.99",
+   "ticker": "KXTEMPNYCHS-26DEC2322-T60.99",
    "close": "2026-12-24T03:00:00Z"
+  },
+  {
+   "title": "Neemias Queta: 25+ points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBAPTS-26DEC23PORBOS-BOSNQUETA88-25",
+   "close": "2026-12-26T00:30:00Z"
   },
   {
    "title": "Tari Eason: 1+ steals",
@@ -1363,12 +3887,36 @@
    "close": "2026-12-26T00:30:00Z"
   },
   {
+   "title": "Kenrich Williams: 15+ points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBAPTS-26DEC23OKCNOP-OKCKWILLIAMSSF-15",
+   "close": "2026-12-26T01:00:00Z"
+  },
+  {
    "title": "Full Game: Over 1.5 goals scored",
    "yes_ask": 0.99,
    "no_ask": 0.02,
    "total": 1.0121,
    "ticker": "KXNHLTOTAL-26DEC26TBFLA-2",
    "close": "2026-12-28T23:00:00Z"
+  },
+  {
+   "title": "Day'Ron Sharpe: 2+ threes",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBA3PT-26DEC23SASBKN-BKNDSHARPE20-2",
+   "close": "2026-12-26T00:30:00Z"
+  },
+  {
+   "title": "Jordan Poole: 15+ points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBAPTS-26DEC23SASBKN-BKNJPOOLE3-15",
+   "close": "2026-12-26T00:30:00Z"
   },
   {
    "title": "Day'Ron Sharpe: 10+ points",
@@ -1385,14 +3933,6 @@
    "total": 1.0121,
    "ticker": "KXJOBLESSCLAIMS-26DEC31-210000",
    "close": "2026-12-31T13:29:00Z"
-  },
-  {
-   "title": "Carter Bryant: 6+ rebounds",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBAREB-26DEC23SASBKN-SASCBRYANT11-6",
-   "close": "2026-12-26T00:30:00Z"
   },
   {
    "title": "Will Diesel Price on December 24, 2026 be above $4.980?",
@@ -1475,44 +4015,12 @@
    "close": "2026-12-25T07:59:00Z"
   },
   {
-   "title": "Will the minimum temperature be >52\u00b0 on Dec 24, 2026? \u2014 53\u00b0 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXLOWTPHIL-26DEC24-T52",
-   "close": "2026-12-25T04:59:00Z"
-  },
-  {
    "title": "Will the maximum temperature be 50-51\u00b0 on Dec 24, 2026? \u2014 50\u00b0 to 51\u00b0",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXHIGHTLV-26DEC24-B50.5",
    "close": "2026-12-25T07:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <65\u00b0 on Dec 24, 2026? \u2014 64\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHPHIL-26DEC24-T65",
-   "close": "2026-12-25T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <40\u00b0 on Dec 24, 2026? \u2014 39\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHDEN-26DEC24-T40",
-   "close": "2026-12-25T06:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be >88\u00b0 on Dec 24, 2026? \u2014 89\u00b0 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHMIA-26DEC24-T88",
-   "close": "2026-12-25T04:59:00Z"
   }
  ],
  "paper": {
