@@ -136,6 +136,7 @@ def main():
                 event_arbs.append({"event":e.get("event_ticker"),"title":e.get("title"),
                   "outcomes":len(asks),"total_cost":round(total,4),"edge":round(1-total,4),
                   "titles":[(m.get("yes_sub_title") or m.get("title") or "") for m in ms][:15],
+                  "legs":[{"ticker":m.get("ticker"),"yes_ask":float(m["yes_ask_dollars"])} for m in ms],
                   "verdict":("CHECK RULES" if total<=0.98 and any(
                     (lambda t: ("someone else" in t or "field" in t or t.strip() in ("other","none of the above","any other person","other person"))
                      and "no other" not in t and "no person" not in t)((m.get("yes_sub_title") or "").lower())
