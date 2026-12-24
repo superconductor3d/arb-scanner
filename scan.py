@@ -24,7 +24,7 @@ def kalshi_fee(p):  # per contract, general taker rate
 def fetch_kalshi():
     out, cursor = [], ""
     for _ in range(30):
-        url = "https://api.elections.kalshi.com/trade-api/v2/markets?limit=1000&status=open&mve_filter=exclude"
+        url = "https://external-api-read.kalshi.com/trade-api/v2/markets?limit=1000&status=open&mve_filter=exclude"
         if cursor: url += "&cursor=" + cursor
         d = get(url); time.sleep(0.35)
         for m in d.get("markets", []):
@@ -118,7 +118,7 @@ def main():
     # YES pays $1, so buying YES on every outcome under $1 after fees is locked.
     event_arbs=[]; cursor=""
     for _ in range(40):
-        url="https://api.elections.kalshi.com/trade-api/v2/events?limit=200&status=open&with_nested_markets=true"
+        url="https://external-api-read.kalshi.com/trade-api/v2/events?limit=200&status=open&with_nested_markets=true"
         if cursor: url+="&cursor="+cursor
         try: d=get(url)
         except Exception: break
