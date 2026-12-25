@@ -1,26 +1,68 @@
 {
- "generated_at": "2026-12-25T17:49:55.771208+00:00",
- "kalshi_markets": 19467,
- "poly_markets": 2072,
+ "generated_at": "2026-12-25T18:40:59.970795+00:00",
+ "kalshi_markets": 19200,
+ "poly_markets": 2075,
  "matched": 7,
- "arbs_found": 0,
+ "arbs_found": 2,
  "rows": [
+  {
+   "kalshi_title": "Stephon Castle: 15+ points",
+   "poly_title": "Stephon Castle: Points O/U 15.5",
+   "match_score": 1.0,
+   "kalshi_yes": 0.12,
+   "kalshi_no": 0.92,
+   "poly_yes": 0.94,
+   "poly_no": 0.53,
+   "combo": "Kalshi YES + Polymarket NO",
+   "total_cost": 0.6574,
+   "edge": 0.3426,
+   "verdict": "CHECK RULES",
+   "date_gap_hours": 48.0,
+   "kalshi_close": "2026-12-27T17:00:00Z",
+   "poly_close": "2026-12-25T17:00:00Z",
+   "kalshi_volume": 1368.76,
+   "poly_volume24h": 4113.872819,
+   "close": "2026-12-27T17:00:00Z",
+   "ticker": "KXNBAPTSPROT-26DEC25SASNYK-SASSCASTLE5-15",
+   "slug": "nba-sas-nyk-2026-12-25-points-stephon-castle-15pt5"
+  },
+  {
+   "kalshi_title": "Victor Wembanyama: 12+ rebounds",
+   "poly_title": "Victor Wembanyama: Rebounds O/U 12.5",
+   "match_score": 1.0,
+   "kalshi_yes": 0.37,
+   "kalshi_no": 0.64,
+   "poly_yes": 0.95,
+   "poly_no": 0.525,
+   "combo": "Kalshi YES + Polymarket NO",
+   "total_cost": 0.9114,
+   "edge": 0.0886,
+   "verdict": "CHECK RULES",
+   "date_gap_hours": 48.0,
+   "kalshi_close": "2026-12-27T17:00:00Z",
+   "poly_close": "2026-12-25T17:00:00Z",
+   "kalshi_volume": 52454.21,
+   "poly_volume24h": 1135.807549,
+   "close": "2026-12-27T17:00:00Z",
+   "ticker": "KXNBAREB-26DEC25SASNYK-SASVWEMBANYAMA1-12",
+   "slug": "nba-sas-nyk-2026-12-25-rebounds-victor-wembanyama-12pt5"
+  },
   {
    "kalshi_title": "Will Emily in Paris: Season 6 be Top US Netflix Show on Dec 28, 2026?",
    "poly_title": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "match_score": 0.64,
    "kalshi_yes": 0.03,
    "kalshi_no": 0.98,
-   "poly_yes": 0.023,
+   "poly_yes": 0.025,
    "poly_no": 0.995,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0044,
-   "edge": -0.0044,
+   "total_cost": 1.0064,
+   "edge": -0.0064,
    "verdict": "not proven",
    "date_gap_hours": 24.0,
    "kalshi_close": "2026-12-29T04:59:00Z",
    "poly_close": "2026-12-30T04:59:00Z",
-   "kalshi_volume": 12289.76,
+   "kalshi_volume": 12621.88,
    "poly_volume24h": 12470.753961,
    "close": "2026-12-29T04:59:00Z",
    "ticker": "KXNETFLIXRANKSHOW-26DEC28-EMI",
@@ -41,8 +83,8 @@
    "date_gap_hours": 24.0,
    "kalshi_close": "2026-12-29T04:59:00Z",
    "poly_close": "2026-12-30T04:59:00Z",
-   "kalshi_volume": 2134.2,
-   "poly_volume24h": 2122.568058,
+   "kalshi_volume": 2149.36,
+   "poly_volume24h": 2117.557425,
    "close": "2026-12-29T04:59:00Z",
    "ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-EMI",
    "slug": "will-emily-in-paris-season-6-be-the-top-global-netflix-show-this-week-20261229"
@@ -72,81 +114,39 @@
    "kalshi_title": "Will Emily in Paris: Season 6 be #2 US Netflix Show on Dec 28, 2026?",
    "poly_title": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
    "match_score": 0.6,
-   "kalshi_yes": 0.86,
-   "kalshi_no": 0.15,
-   "poly_yes": 0.869,
-   "poly_no": 0.169,
+   "kalshi_yes": 0.83,
+   "kalshi_no": 0.19,
+   "poly_yes": 0.845,
+   "poly_no": 0.215,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.028,
-   "edge": -0.028,
+   "total_cost": 1.0458,
+   "edge": -0.0458,
    "verdict": "not proven",
    "date_gap_hours": 24.0,
    "kalshi_close": "2026-12-29T04:59:00Z",
    "poly_close": "2026-12-30T04:59:00Z",
-   "kalshi_volume": 8212.25,
-   "poly_volume24h": 4641.868332,
+   "kalshi_volume": 8422.98,
+   "poly_volume24h": 5086.423966,
    "close": "2026-12-29T04:59:00Z",
    "ticker": "KXNETFLIXRANKSHOWRUNNERUP-26DEC28-EMI",
    "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229"
   },
   {
-   "kalshi_title": "Stephon Castle: 15+ points",
-   "poly_title": "Stephon Castle: Points O/U 15.5",
-   "match_score": 1.0,
-   "kalshi_yes": 0.25,
-   "kalshi_no": 0.76,
-   "poly_yes": 0.35,
-   "poly_no": 0.825,
-   "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.0882,
-   "edge": -0.0882,
-   "verdict": "not proven",
-   "date_gap_hours": 48.0,
-   "kalshi_close": "2026-12-27T17:00:00Z",
-   "poly_close": "2026-12-25T17:00:00Z",
-   "kalshi_volume": 18267.2,
-   "poly_volume24h": 4113.872819,
-   "close": "2026-12-27T17:00:00Z",
-   "ticker": "KXNBAPTS-26DEC25SASNYK-SASSCASTLE5-15",
-   "slug": "nba-sas-nyk-2026-12-25-points-stephon-castle-15pt5"
-  },
-  {
-   "kalshi_title": "Victor Wembanyama: 12+ rebounds",
-   "poly_title": "Victor Wembanyama: Rebounds O/U 12.5",
-   "match_score": 1.0,
-   "kalshi_yes": 0.43,
-   "kalshi_no": 0.6,
-   "poly_yes": 0.61,
-   "poly_no": 0.695,
-   "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.1422,
-   "edge": -0.1422,
-   "verdict": "not proven",
-   "date_gap_hours": 48.0,
-   "kalshi_close": "2026-12-27T17:00:00Z",
-   "poly_close": "2026-12-25T17:00:00Z",
-   "kalshi_volume": 50737.17,
-   "poly_volume24h": 1135.807549,
-   "close": "2026-12-27T17:00:00Z",
-   "ticker": "KXNBAREB-26DEC25SASNYK-SASVWEMBANYAMA1-12",
-   "slug": "nba-sas-nyk-2026-12-25-rebounds-victor-wembanyama-12pt5"
-  },
-  {
    "kalshi_title": "Victor Wembanyama: 30+ points",
    "poly_title": "Victor Wembanyama: Points O/U 30.5",
    "match_score": 1.0,
-   "kalshi_yes": 0.64,
-   "kalshi_no": 0.37,
-   "poly_yes": 0.91,
+   "kalshi_yes": 0.63,
+   "kalshi_no": 0.38,
+   "poly_yes": 0.92,
    "poly_no": 0.98,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.2964,
-   "edge": -0.2964,
+   "total_cost": 1.3165,
+   "edge": -0.3165,
    "verdict": "not proven",
    "date_gap_hours": 48.0,
    "kalshi_close": "2026-12-27T17:00:00Z",
    "poly_close": "2026-12-25T17:00:00Z",
-   "kalshi_volume": 101412.19,
+   "kalshi_volume": 116226.25,
    "poly_volume24h": 1180.397195,
    "close": "2026-12-27T17:00:00Z",
    "ticker": "KXNBAPTS-26DEC25SASNYK-SASVWEMBANYAMA1-30",
@@ -341,8 +341,8 @@
    "event": "KXDTICKET-28NOV07",
    "title": "2028 Democratic Presidential ticket",
    "outcomes": 27,
-   "total_cost": 0.6472,
-   "edge": 0.3528,
+   "total_cost": 0.6452,
+   "edge": 0.3548,
    "titles": [
     "Gavin Newsom and Gretchen Whitmer",
     "Gavin Newsom and Alexandria Ocasio-Cortez",
@@ -367,7 +367,7 @@
     },
     {
      "ticker": "KXDTICKET-28NOV07-GNEWAOC",
-     "yes_ask": 0.02
+     "yes_ask": 0.019
     },
     {
      "ticker": "KXDTICKET-28NOV07-GNEWABES",
@@ -455,7 +455,7 @@
     },
     {
      "ticker": "KXDTICKET-28NOV07-KHARAOC",
-     "yes_ask": 0.02
+     "yes_ask": 0.019
     },
     {
      "ticker": "KXDTICKET-28NOV07-JOSSABES",
@@ -528,8 +528,8 @@
    "event": "KXRTICKET-28NOV07",
    "title": "2028 Republican Presidential ticket",
    "outcomes": 26,
-   "total_cost": 0.6941,
-   "edge": 0.3059,
+   "total_cost": 0.6952,
+   "edge": 0.3048,
    "titles": [
     "JD Vance and Marco Rubio",
     "JD Vance and Erika Kirk",
@@ -578,7 +578,7 @@
     },
     {
      "ticker": "KXRTICKET-28NOV07-MRUBGYOU",
-     "yes_ask": 0.021
+     "yes_ask": 0.022
     },
     {
      "ticker": "KXRTICKET-28NOV07-JVANDJT",
@@ -843,8 +843,8 @@
    "event": "KXXISUCCESSOR-45JAN01",
    "title": "Who will be named as Xi Jinping's successor?",
    "outcomes": 16,
-   "total_cost": 0.8209,
-   "edge": 0.1791,
+   "total_cost": 0.8188,
+   "edge": 0.1812,
    "titles": [
     "Ding Xuexiang",
     "Chen Jining",
@@ -869,7 +869,7 @@
     },
     {
      "ticker": "KXXISUCCESSOR-45JAN01-CJIN",
-     "yes_ask": 0.048
+     "yes_ask": 0.046
     },
     {
      "ticker": "KXXISUCCESSOR-45JAN01-LQIA",
@@ -1110,8 +1110,8 @@
    "event": "KXVPRESNOMR-28",
    "title": "2028 Republican VP nominee",
    "outcomes": 34,
-   "total_cost": 0.861,
-   "edge": 0.139,
+   "total_cost": 0.86,
+   "edge": 0.14,
    "titles": [
     "J.D. Vance",
     "Donald J. Trump",
@@ -1156,7 +1156,7 @@
     },
     {
      "ticker": "KXVPRESNOMR-28-GY",
-     "yes_ask": 0.02
+     "yes_ask": 0.019
     },
     {
      "ticker": "KXVPRESNOMR-28-NH",
@@ -2674,6 +2674,93 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXDPRESPRIMARY-28WY",
+   "title": "Wyoming Democratic presidential caucus winner?",
+   "outcomes": 15,
+   "total_cost": 1.0003,
+   "edge": -0.0003,
+   "titles": [
+    "Jon Ossoff",
+    "Alexandria Ocasio-Cortez",
+    "Gavin Newsom",
+    "Pete Buttigieg",
+    "Andy Beshear",
+    "Josh Shapiro",
+    "Kamala Harris",
+    "James Talarico",
+    "Mark Kelly",
+    "Abdul El-Sayed",
+    "Raphael Warnock",
+    "Wes Moore",
+    "J.B. Pritzker",
+    "Ro Khanna",
+    "Rahm Emanuel"
+   ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-JOSS",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-AOC",
+     "yes_ask": 0.017
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-GNEW",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-PBUT",
+     "yes_ask": 0.075
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-ABES",
+     "yes_ask": 0.064
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-JSHA",
+     "yes_ask": 0.076
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-KHAR",
+     "yes_ask": 0.079
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-JTAL",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-MKEL",
+     "yes_ask": 0.048
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-AELS",
+     "yes_ask": 0.049
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-RWAR",
+     "yes_ask": 0.048
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-WMOO",
+     "yes_ask": 0.022
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-JPRI",
+     "yes_ask": 0.053
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-RKHA",
+     "yes_ask": 0.035
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28WY-REMA",
+     "yes_ask": 0.035
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXPRESSTATEPERSON-WI-28",
    "title": "Wisconsin presidential election winner? (Person)",
    "outcomes": 14,
@@ -2756,88 +2843,43 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXDPRESPRIMARY-28WY",
-   "title": "Wyoming Democratic presidential caucus winner?",
-   "outcomes": 15,
-   "total_cost": 1.0025,
-   "edge": -0.0025,
+   "event": "KXLOCALELECTION-27FLMIRAMARMAYOR",
+   "title": "Miramar Mayor winner?",
+   "outcomes": 6,
+   "total_cost": 1.0034,
+   "edge": -0.0034,
    "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
+    "Wayne Messam",
+    "Carson Edwards",
+    "Yvette Colbourne",
+    "Maxwell Chambers",
+    "Avril Cherasard",
+    "Barbara Sharief"
    ],
    "legs": [
     {
-     "ticker": "KXDPRESPRIMARY-28WY-JOSS",
-     "yes_ask": 0.2
+     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-WMES",
+     "yes_ask": 0.76
     },
     {
-     "ticker": "KXDPRESPRIMARY-28WY-AOC",
-     "yes_ask": 0.017
+     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-CEDW",
+     "yes_ask": 0.035
     },
     {
-     "ticker": "KXDPRESPRIMARY-28WY-GNEW",
-     "yes_ask": 0.11
+     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-YCOL",
+     "yes_ask": 0.05
     },
     {
-     "ticker": "KXDPRESPRIMARY-28WY-PBUT",
-     "yes_ask": 0.075
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-ABES",
-     "yes_ask": 0.065
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-JSHA",
-     "yes_ask": 0.076
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-KHAR",
-     "yes_ask": 0.079
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-JTAL",
-     "yes_ask": 0.029
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-MKEL",
-     "yes_ask": 0.049
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-AELS",
-     "yes_ask": 0.049
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-RWAR",
+     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-MCHA",
      "yes_ask": 0.048
     },
     {
-     "ticker": "KXDPRESPRIMARY-28WY-WMOO",
-     "yes_ask": 0.022
+     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-ACHE",
+     "yes_ask": 0.034
     },
     {
-     "ticker": "KXDPRESPRIMARY-28WY-JPRI",
-     "yes_ask": 0.053
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-RKHA",
-     "yes_ask": 0.035
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28WY-REMA",
-     "yes_ask": 0.035
+     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-BSHA",
+     "yes_ask": 0.049
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -2880,48 +2922,6 @@
     {
      "ticker": "KXRPRESPRIMARY-28AZ-JMCE",
      "yes_ask": 0.087
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXLOCALELECTION-27FLMIRAMARMAYOR",
-   "title": "Miramar Mayor winner?",
-   "outcomes": 6,
-   "total_cost": 1.0045,
-   "edge": -0.0045,
-   "titles": [
-    "Wayne Messam",
-    "Carson Edwards",
-    "Yvette Colbourne",
-    "Maxwell Chambers",
-    "Avril Cherasard",
-    "Barbara Sharief"
-   ],
-   "legs": [
-    {
-     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-WMES",
-     "yes_ask": 0.76
-    },
-    {
-     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-CEDW",
-     "yes_ask": 0.035
-    },
-    {
-     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-YCOL",
-     "yes_ask": 0.05
-    },
-    {
-     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-MCHA",
-     "yes_ask": 0.048
-    },
-    {
-     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-ACHE",
-     "yes_ask": 0.034
-    },
-    {
-     "ticker": "KXLOCALELECTION-27FLMIRAMARMAYOR-BSHA",
-     "yes_ask": 0.05
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -3059,8 +3059,8 @@
    "event": "KXDPRESPRIMARY-28AL",
    "title": "Alabama Democratic presidential primary winner?",
    "outcomes": 15,
-   "total_cost": 1.0108,
-   "edge": -0.0108,
+   "total_cost": 1.0097,
+   "edge": -0.0097,
    "titles": [
     "Jon Ossoff",
     "Alexandria Ocasio-Cortez",
@@ -3125,7 +3125,7 @@
     },
     {
      "ticker": "KXDPRESPRIMARY-28AL-WMOO",
-     "yes_ask": 0.066
+     "yes_ask": 0.065
     },
     {
      "ticker": "KXDPRESPRIMARY-28AL-JPRI",
@@ -3771,138 +3771,154 @@
   {
    "coin": "LTC",
    "buy_venue": "Kraken",
-   "buy_ask": 42.21,
+   "buy_ask": 41.99,
    "sell_venue": "Gemini",
    "sell_bid": 42.65,
-   "gross_pct": 1.042,
-   "net_pct": -0.958,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOGE",
-   "buy_venue": "Gemini",
-   "buy_ask": 0.04973,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.04975,
-   "gross_pct": 0.04,
-   "net_pct": -1.96,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ETH",
-   "buy_venue": "Coinbase",
-   "buy_ask": 1569.46,
-   "sell_venue": "Kraken",
-   "sell_bid": 1569.72,
-   "gross_pct": 0.017,
-   "net_pct": -1.983,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "BTC",
-   "buy_venue": "Kraken",
-   "buy_ask": 49390.1,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 49396.92,
-   "gross_pct": 0.014,
-   "net_pct": -1.986,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "SOL",
-   "buy_venue": "Gemini",
-   "buy_ask": 60.794,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 60.796,
-   "gross_pct": 0.003,
-   "net_pct": -1.997,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "XRP",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.80893,
-   "sell_venue": "Kraken",
-   "sell_bid": 0.80892,
-   "gross_pct": -0.001,
-   "net_pct": -2.001,
+   "gross_pct": 1.572,
+   "net_pct": -0.428,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "AVAX",
    "buy_venue": "Bitstamp",
-   "buy_ask": 5.8934,
+   "buy_ask": 5.8945,
    "sell_venue": "Kraken",
-   "sell_bid": 5.893,
-   "gross_pct": -0.007,
-   "net_pct": -2.007,
+   "sell_bid": 5.896,
+   "gross_pct": 0.025,
+   "net_pct": -1.975,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "LINK",
    "buy_venue": "Coinbase",
-   "buy_ask": 7.804,
+   "buy_ask": 7.82,
    "sell_venue": "Kraken",
-   "sell_bid": 7.80329,
-   "gross_pct": -0.009,
-   "net_pct": -2.009,
+   "sell_bid": 7.82096,
+   "gross_pct": 0.012,
+   "net_pct": -1.988,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "SOL",
+   "buy_venue": "Coinbase",
+   "buy_ask": 61.04,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 61.044,
+   "gross_pct": 0.007,
+   "net_pct": -1.993,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "BTC",
+   "buy_venue": "Kraken",
+   "buy_ask": 49412.5,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 49414.94,
+   "gross_pct": 0.005,
+   "net_pct": -1.995,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "XRP",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.81268,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.81271,
+   "gross_pct": 0.004,
+   "net_pct": -1.996,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ETH",
+   "buy_venue": "Coinbase",
+   "buy_ask": 1574.47,
+   "sell_venue": "Kraken",
+   "sell_bid": 1574.52,
+   "gross_pct": 0.003,
+   "net_pct": -1.997,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.0498883,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.049889,
+   "gross_pct": 0.001,
+   "net_pct": -1.999,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ADA",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.129139,
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.12918,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.12912,
-   "gross_pct": -0.015,
-   "net_pct": -2.015,
+   "sell_bid": 0.12918,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
    "venues": 3,
    "verdict": "not proven"
   },
   {
    "coin": "DOT",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.5583,
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.5563,
    "sell_venue": "Kraken",
-   "sell_bid": 0.5582,
-   "gross_pct": -0.018,
-   "net_pct": -2.018,
+   "sell_bid": 0.5563,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
    "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
   {
-   "title": "Karl-Anthony Towns player threes escalator",
-   "yes_ask": 0.0099,
-   "no_ask": 0.9997,
-   "total": 1.0104,
-   "ticker": "KXNBAESCALATOR3PT-26DEC25SASNYK-NYKKTOWNS32",
-   "close": "2026-12-27T17:00:00Z"
+   "title": "Colston Loveland Receiving Yards Escalator",
+   "yes_ask": 0.0237,
+   "no_ask": 0.9768,
+   "total": 1.0038,
+   "ticker": "KXNFLESCALATORRECYDS-26DEC25GBCHI-CHICLOVELAND84",
+   "close": "2026-12-27T18:00:00Z"
   },
   {
-   "title": "Will the maximum temperature be 49-50\u00b0 on Dec 26, 2026? \u2014 49\u00b0 to 50\u00b0",
+   "title": "NEAR price up in next 15 mins? \u2014 Target Price: $2.2306",
+   "yes_ask": 0.041,
+   "no_ask": 0.96,
+   "total": 1.0065,
+   "ticker": "KXNEAR15M-26DEC251345-45",
+   "close": "2026-12-25T18:45:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <69\u00b0 on Dec 26, 2026? \u2014 68\u00b0 or below",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXHIGHTATL-26DEC26-B49.5",
+   "ticker": "KXHIGHTSATX-26DEC26-T69",
+   "close": "2026-12-27T05:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 63-64\u00b0 on Dec 26, 2026? \u2014 63\u00b0 to 64\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTDAL-26DEC26-B63.5",
+   "close": "2026-12-27T05:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 46-47\u00b0 on Dec 26, 2026? \u2014 46\u00b0 to 47\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTDC-26DEC26-B46.5",
    "close": "2026-12-27T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <67\u00b0 on Dec 26, 2026? \u2014 66\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHLAX-26DEC26-T67",
-   "close": "2026-12-27T07:59:00Z"
   },
   {
    "title": "Will the maximum temperature be <71\u00b0 on Dec 26, 2026? \u2014 70\u00b0 or below",
@@ -3929,6 +3945,22 @@
    "close": "2026-12-27T08:00:00Z"
   },
   {
+   "title": "Will it rain in Cleveland on Dec 26, 2026?",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXRAIN-26DEC26-CLE",
+   "close": "2026-12-27T05:00:00Z"
+  },
+  {
+   "title": "Louisiana-Monroe wins",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNCAAMBGAME-26DEC28ULMOKLA-ULM",
+   "close": "2026-12-31T01:00:00Z"
+  },
+  {
    "title": "VJ Edgecombe: Triple Double",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -3945,12 +3977,52 @@
    "close": "2026-12-25T23:59:59Z"
   },
   {
-   "title": "Both Teams To Score",
+   "title": "Josh Jacobs: 130+ rushing yards",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXBOTOLABTTS-26DEC25KACA1D4FUS-BTTS",
-   "close": "2026-12-27T20:00:00Z"
+   "ticker": "KXNFLRSHYDS-26DEC25GBCHI-GBJJACOBS8-130",
+   "close": "2026-12-27T18:00:00Z"
+  },
+  {
+   "title": "Josh Jacobs: 120+ rushing yards",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNFLRSHYDS-26DEC25GBCHI-GBJJACOBS8-120",
+   "close": "2026-12-27T18:00:00Z"
+  },
+  {
+   "title": "Josh Jacobs: 110+ rushing yards",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNFLRSHYDS-26DEC25GBCHI-GBJJACOBS8-110",
+   "close": "2026-12-27T18:00:00Z"
+  },
+  {
+   "title": "Josh Jacobs: 3+ touchdowns",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNFLTD-26DEC25GBCHI-GBJJACOBS8-3",
+   "close": "2026-12-27T18:00:00Z"
+  },
+  {
+   "title": "Final score Newcastle United wins 4-1?",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXEPLSCORE-26DEC26NEWMCI-NEW4MCI1",
+   "close": "2026-12-29T02:00:00Z"
+  },
+  {
+   "title": "Georgia wins",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXNCAAWBGAME-26DEC28GASOUGA-UGA",
+   "close": "2026-12-30T20:00:00Z"
   },
   {
    "title": "Georgia Southern wins",
@@ -3985,12 +4057,12 @@
    "close": "2026-12-29T18:00:00Z"
   },
   {
-   "title": "Dylan Harper: 5+ threes",
+   "title": "Final score Liverpool FC wins 4-2?",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBA3PT-26DEC25SASNYK-SASDHARPER2-5",
-   "close": "2026-12-27T17:00:00Z"
+   "ticker": "KXEPLSCORE-26DEC26HULLFC-HUL2LFC4",
+   "close": "2026-12-28T23:30:00Z"
   },
   {
    "title": "Final score Ipswich Town wins 3-1?",
@@ -4025,6 +4097,14 @@
    "close": "2026-12-28T18:30:00Z"
   },
   {
+   "title": "Final score Draw 3-3?",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXEPLSCORE-26DEC26AVLLEE-AVL3LEE3",
+   "close": "2026-12-28T18:30:00Z"
+  },
+  {
    "title": "Will the maximum temperature be 38-39\u00b0 on Dec 25, 2026? \u2014 38\u00b0 to 39\u00b0",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -4039,92 +4119,12 @@
    "total": 1.0121,
    "ticker": "KXHIGHTOKC-26DEC25-B59.5",
    "close": "2026-12-26T05:59:00Z"
-  },
-  {
-   "title": "Will the minimum temperature be 28-29\u00b0 on Dec 25, 2026? \u2014 28\u00b0 to 29\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXLOWTDC-26DEC25-B28.5",
-   "close": "2026-12-26T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <59\u00b0 on Dec 25, 2026? \u2014 58\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTDAL-26DEC25-T59",
-   "close": "2026-12-26T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 66-67\u00b0 on Dec 25, 2026? \u2014 66\u00b0 to 67\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTPHX-26DEC25-B66.5",
-   "close": "2026-12-26T06:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <57\u00b0 on Dec 25, 2026? \u2014 56\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTSFO-26DEC25-T57",
-   "close": "2026-12-26T07:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 63-64\u00b0 on Dec 25, 2026? \u2014 63\u00b0 to 64\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTSFO-26DEC25-B63.5",
-   "close": "2026-12-26T07:59:00Z"
-  },
-  {
-   "title": "Will the minimum temperature be <31\u00b0 on Dec 25, 2026? \u2014 30\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXLOWTNYC-26DEC25-T31",
-   "close": "2026-12-26T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <50\u00b0 on Dec 25, 2026? \u2014 49\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHDEN-26DEC25-T50",
-   "close": "2026-12-26T06:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 56-57\u00b0 on Dec 25, 2026? \u2014 56\u00b0 to 57\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHDEN-26DEC25-B56.5",
-   "close": "2026-12-26T06:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <61\u00b0 on Dec 25, 2026? \u2014 60\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHAUS-26DEC25-T61",
-   "close": "2026-12-26T05:59:00Z"
-  },
-  {
-   "title": "Victor Wembanyama: 20+ points",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXNBAPTSPROT-26DEC25SASNYK-SASVWEMBANYAMA1-20",
-   "close": "2026-12-27T17:00:00Z"
   }
  ],
  "paper": {
-  "bankroll": 387.42,
-  "open_positions": 9,
-  "expected_profit_open": 56.18,
+  "bankroll": 348.68,
+  "open_positions": 10,
+  "expected_profit_open": 76.37,
   "positions": [
    {
     "id": "e-KXNEXTCOMMERCE-29",
@@ -4196,6 +4196,14 @@
     "stake": 43.05,
     "expected_profit": 1.46,
     "entered_at": "2026-12-25T16:25:51.937351+00:00",
+    "status": "open-paper"
+   },
+   {
+    "id": "x-KXNBAPTSPROT-26DEC25SASNYK-SASSCASTLE5-15nba-sas-nyk-2026-12-25-points-stephon-castle-15pt5",
+    "label": "Kalshi YES + Polymarket NO | Stephon Castle: 15+ points",
+    "stake": 38.74,
+    "expected_profit": 20.19,
+    "entered_at": "2026-12-25T18:40:59.977637+00:00",
     "status": "open-paper"
    }
   ]
