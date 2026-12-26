@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T11:05:37.616115+00:00",
- "kalshi_markets": 23713,
- "poly_markets": 2025,
+ "generated_at": "2026-12-26T11:46:02.660062+00:00",
+ "kalshi_markets": 24626,
+ "poly_markets": 2066,
  "matched": 0,
  "arbs_found": 0,
  "rows": [],
@@ -377,43 +377,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXNEWROLEGS-30DEC",
-   "title": "Who will be the next COO of Goldman Sachs?",
-   "outcomes": 5,
-   "total_cost": 0.6794,
-   "edge": 0.3206,
-   "titles": [
-    "Dan Dees",
-    "Marc Nachmann",
-    "Ashok Varadhan",
-    "Kim Posnett",
-    "Matt McClure"
-   ],
-   "legs": [
-    {
-     "ticker": "KXNEWROLEGS-30DEC-DDE",
-     "yes_ask": 0.13
-    },
-    {
-     "ticker": "KXNEWROLEGS-30DEC-MNA",
-     "yes_ask": 0.13
-    },
-    {
-     "ticker": "KXNEWROLEGS-30DEC-AVA",
-     "yes_ask": 0.14
-    },
-    {
-     "ticker": "KXNEWROLEGS-30DEC-KPO",
-     "yes_ask": 0.1
-    },
-    {
-     "ticker": "KXNEWROLEGS-30DEC-MMC",
-     "yes_ask": 0.14
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXPRESMATCHUP-28NOV07",
    "title": "2028 Presidential matchup",
    "outcomes": 30,
@@ -564,8 +527,8 @@
    "event": "KXRTICKET-28NOV07",
    "title": "2028 Republican Presidential ticket",
    "outcomes": 26,
-   "total_cost": 0.7013,
-   "edge": 0.2987,
+   "total_cost": 0.7024,
+   "edge": 0.2976,
    "titles": [
     "JD Vance and Marco Rubio",
     "JD Vance and Erika Kirk",
@@ -614,7 +577,7 @@
     },
     {
      "ticker": "KXRTICKET-28NOV07-MRUBGYOU",
-     "yes_ask": 0.02
+     "yes_ask": 0.021
     },
     {
      "ticker": "KXRTICKET-28NOV07-JVANDJT",
@@ -687,6 +650,43 @@
     {
      "ticker": "KXRTICKET-28NOV07-MRUBRDES",
      "yes_ask": 0.025
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXNEWROLEGS-30DEC",
+   "title": "Who will be the next COO of Goldman Sachs?",
+   "outcomes": 5,
+   "total_cost": 0.7319,
+   "edge": 0.2681,
+   "titles": [
+    "Dan Dees",
+    "Marc Nachmann",
+    "Ashok Varadhan",
+    "Kim Posnett",
+    "Matt McClure"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNEWROLEGS-30DEC-DDE",
+     "yes_ask": 0.14
+    },
+    {
+     "ticker": "KXNEWROLEGS-30DEC-MNA",
+     "yes_ask": 0.14
+    },
+    {
+     "ticker": "KXNEWROLEGS-30DEC-AVA",
+     "yes_ask": 0.15
+    },
+    {
+     "ticker": "KXNEWROLEGS-30DEC-KPO",
+     "yes_ask": 0.11
+    },
+    {
+     "ticker": "KXNEWROLEGS-30DEC-MMC",
+     "yes_ask": 0.15
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -3087,8 +3087,8 @@
    "event": "KXDPRESPRIMARY-28NH",
    "title": "New Hampshire Democratic presidential primary winner?",
    "outcomes": 15,
-   "total_cost": 1.0099,
-   "edge": -0.0099,
+   "total_cost": 1.0109,
+   "edge": -0.0109,
    "titles": [
     "Jon Ossoff",
     "Alexandria Ocasio-Cortez",
@@ -3125,7 +3125,7 @@
     },
     {
      "ticker": "KXDPRESPRIMARY-28NH-ABES",
-     "yes_ask": 0.05
+     "yes_ask": 0.051
     },
     {
      "ticker": "KXDPRESPRIMARY-28NH-JSHA",
@@ -3727,117 +3727,149 @@
  ],
  "crypto": [
   {
-   "coin": "BTC",
+   "coin": "AVAX",
+   "buy_venue": "Kraken",
+   "buy_ask": 5.723,
+   "sell_venue": "Gemini",
+   "sell_bid": 5.725,
+   "gross_pct": 0.035,
+   "net_pct": -1.965,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ETH",
    "buy_venue": "Gemini",
-   "buy_ask": 49332.0,
+   "buy_ask": 1571.46,
    "sell_venue": "Bitstamp",
-   "sell_bid": 49356.59,
-   "gross_pct": 0.05,
-   "net_pct": -1.95,
+   "sell_bid": 1571.61,
+   "gross_pct": 0.01,
+   "net_pct": -1.99,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "BTC",
+   "buy_venue": "Kraken",
+   "buy_ask": 49215.2,
+   "sell_venue": "Coinbase",
+   "sell_bid": 49216.95,
+   "gross_pct": 0.004,
+   "net_pct": -1.996,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "XRP",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.80527,
-   "sell_venue": "Gemini",
-   "sell_bid": 0.80548,
-   "gross_pct": 0.026,
-   "net_pct": -1.974,
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.8029,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.80291,
+   "gross_pct": 0.001,
+   "net_pct": -1.999,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "SOL",
-   "buy_venue": "Kraken",
-   "buy_ask": 60.18,
+   "buy_venue": "Bitstamp",
+   "buy_ask": 59.917,
    "sell_venue": "Bitstamp",
-   "sell_bid": 60.194,
-   "gross_pct": 0.023,
-   "net_pct": -1.977,
+   "sell_bid": 59.916,
+   "gross_pct": -0.002,
+   "net_pct": -2.002,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOGE",
    "buy_venue": "Kraken",
-   "buy_ask": 0.0493836,
+   "buy_ask": 0.0491944,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.049392,
-   "gross_pct": 0.017,
-   "net_pct": -1.983,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.739,
-   "sell_venue": "Gemini",
-   "sell_bid": 5.74,
-   "gross_pct": 0.017,
-   "net_pct": -1.983,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ETH",
-   "buy_venue": "Kraken",
-   "buy_ask": 1575.23,
-   "sell_venue": "Coinbase",
-   "sell_bid": 1575.36,
-   "gross_pct": 0.008,
-   "net_pct": -1.992,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOT",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.5398,
-   "sell_venue": "Kraken",
-   "sell_bid": 0.5397,
-   "gross_pct": -0.019,
-   "net_pct": -2.019,
+   "sell_bid": 0.049193,
+   "gross_pct": -0.003,
+   "net_pct": -2.003,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "LINK",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 7.8456,
+   "buy_venue": "Kraken",
+   "buy_ask": 7.80425,
    "sell_venue": "Coinbase",
-   "sell_bid": 7.844,
-   "gross_pct": -0.02,
-   "net_pct": -2.02,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 42.152,
-   "sell_venue": "Coinbase",
-   "sell_bid": 42.142,
-   "gross_pct": -0.024,
-   "net_pct": -2.024,
+   "sell_bid": 7.804,
+   "gross_pct": -0.003,
+   "net_pct": -2.003,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ADA",
    "buy_venue": "Coinbase",
-   "buy_ask": 0.12746,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.12742,
-   "gross_pct": -0.031,
-   "net_pct": -2.031,
+   "buy_ask": 0.12693,
+   "sell_venue": "Coinbase",
+   "sell_bid": 0.12692,
+   "gross_pct": -0.008,
+   "net_pct": -2.008,
    "venues": 3,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LTC",
+   "buy_venue": "Kraken",
+   "buy_ask": 41.99,
+   "sell_venue": "Kraken",
+   "sell_bid": 41.98,
+   "gross_pct": -0.024,
+   "net_pct": -2.024,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOT",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.54,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.5398,
+   "gross_pct": -0.037,
+   "net_pct": -2.037,
+   "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
+  {
+   "title": "Will the temp in Coastal Los Angeles be above 50.99\u00b0 on Dec 26, 2026 at 7am EST? \u2014 51\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXTEMPLAXHS-26DEC2607-T50.99",
+   "close": "2026-12-26T12:00:00Z"
+  },
+  {
+   "title": "Will the temp in Coastal Los Angeles be above 48.99\u00b0 on Dec 26, 2026 at 7am EST? \u2014 49\u00b0 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXTEMPLAXHS-26DEC2607-T48.99",
+   "close": "2026-12-26T12:00:00Z"
+  },
+  {
+   "title": "Will the temp in Chicago Metro Area be above 37.99\u00b0 on Dec 26, 2026 at 7am EST? \u2014 38\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXTEMPCHIHS-26DEC2607-T37.99",
+   "close": "2026-12-26T12:00:00Z"
+  },
+  {
+   "title": "Will the temp in Miami be above 52.99\u00b0 on Dec 26, 2026 at 7am EST? \u2014 53\u00b0 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXTEMPMIAH-26DEC2607-T52.99",
+   "close": "2026-12-26T12:00:00Z"
+  },
   {
    "title": "Will it rain in Springfield on Dec 27, 2026?",
    "yes_ask": 0.02,
@@ -3919,11 +3951,11 @@
    "close": "2027-01-01T16:00:00Z"
   },
   {
-   "title": "Bangkok Utd wins by more than 2.5 goals?",
+   "title": "Will over 5.5 goals be scored? \u2014 Over 5.5 goals scored",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXTHAIL1SPREAD-26DEC26BURBGK-BGK3",
+   "ticker": "KXTHAIL1TOTAL-26DEC26BURBGK-6",
    "close": "2026-12-28T11:00:00Z"
   },
   {
@@ -3983,14 +4015,6 @@
    "close": "2026-12-27T07:59:00Z"
   },
   {
-   "title": "Will the minimum temperature be <37\u00b0 on Dec 26, 2026? \u2014 36\u00b0 or below",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXLOWTAUS-26DEC26-T37",
-   "close": "2026-12-27T05:59:00Z"
-  },
-  {
    "title": "Will the maximum temperature be 50-51\u00b0 on Dec 26, 2026? \u2014 50\u00b0 to 51\u00b0",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -3999,52 +4023,12 @@
    "close": "2026-12-27T04:59:00Z"
   },
   {
-   "title": "Ethereum price at Dec 26, 2026 at 5pm EST? \u2014 $1,470 to 1,509.99",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXETH-26DEC2617-B1490",
-   "close": "2026-12-26T22:00:00Z"
-  },
-  {
-   "title": "Bitcoin price range on Dec 26, 2026? \u2014 $50,750 to 50,999.99",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXBTC-26DEC2617-B50875",
-   "close": "2026-12-26T22:00:00Z"
-  },
-  {
-   "title": "Bitcoin price range on Dec 26, 2026? \u2014 $47,500 to 47,749.99",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXBTC-26DEC2617-B47625",
-   "close": "2026-12-26T22:00:00Z"
-  },
-  {
-   "title": "Bitcoin price on Dec 26, 2026? \u2014 $51,500 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXBTCD-26DEC2617-T51499.99",
-   "close": "2026-12-26T22:00:00Z"
-  },
-  {
-   "title": "Bitcoin price on Dec 26, 2026? \u2014 $51,250 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXBTCD-26DEC2617-T51249.99",
-   "close": "2026-12-26T22:00:00Z"
-  },
-  {
-   "title": "Bitcoin price on Dec 26, 2026? \u2014 $47,250 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXBTCD-26DEC2617-T47249.99",
-   "close": "2026-12-26T22:00:00Z"
+   "title": "Will the temp in Miami be above 54.99\u00b0 on Dec 26, 2026 at 7am EST? \u2014 55\u00b0 or above",
+   "yes_ask": 0.03,
+   "no_ask": 0.98,
+   "total": 1.0135,
+   "ticker": "KXTEMPMIAH-26DEC2607-T54.99",
+   "close": "2026-12-26T12:00:00Z"
   },
   {
    "title": "Ryan Kalkbrenner: 6+ assists",
@@ -4077,6 +4061,22 @@
    "total": 1.0135,
    "ticker": "KXNCAAMBGAME-26DEC29UNFUGA-UNF",
    "close": "2027-01-01T00:00:00Z"
+  },
+  {
+   "title": "Houston Christian wins",
+   "yes_ask": 0.03,
+   "no_ask": 0.98,
+   "total": 1.0135,
+   "ticker": "KXNCAAMBGAME-26DEC29HCUOKST-HCU",
+   "close": "2026-12-31T19:00:00Z"
+  },
+  {
+   "title": "Ammar Elamin wins",
+   "yes_ask": 0.03,
+   "no_ask": 0.98,
+   "total": 1.0135,
+   "ticker": "KXITFMATCH-26DEC26ELANES-ELA",
+   "close": "2027-01-02T09:00:00Z"
   }
  ],
  "paper": {
