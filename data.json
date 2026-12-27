@@ -1,10 +1,53 @@
 {
- "generated_at": "2026-12-27T02:18:35.714361+00:00",
- "kalshi_markets": 24234,
- "poly_markets": 2051,
- "matched": 0,
+ "generated_at": "2026-12-27T03:19:48.780722+00:00",
+ "kalshi_markets": 24010,
+ "poly_markets": 2042,
+ "matched": 2,
  "arbs_found": 0,
- "rows": [],
+ "rows": [
+  {
+   "kalshi_title": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o become the next Prime Minister of Spain before Jan 10, 2027?",
+   "poly_title": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+   "match_score": 0.64,
+   "kalshi_yes": 0.05,
+   "kalshi_no": 0.99,
+   "poly_yes": 0.984,
+   "poly_no": 0.018,
+   "combo": "Kalshi YES + Polymarket NO",
+   "total_cost": 0.0714,
+   "edge": 0.9286,
+   "verdict": "not proven",
+   "date_gap_hours": 1162.0,
+   "kalshi_close": "2027-01-17T15:00:00Z",
+   "poly_close": "2026-11-30T04:59:00Z",
+   "kalshi_volume": 0.0,
+   "poly_volume24h": 1353.008889,
+   "close": "2027-01-17T15:00:00Z",
+   "ticker": "KXFEIJOOPM-27APR01-JAN10",
+   "slug": "will-alberto-nunez-feijoo-be-the-next-prime-minister-of-spain-20260625005710103"
+  },
+  {
+   "kalshi_title": "Minas Tenis Clube MG wins",
+   "poly_title": "Minas Tenis Clube MG vs. Flamengo RJ",
+   "match_score": 0.57,
+   "kalshi_yes": 0.75,
+   "kalshi_no": 0.26,
+   "poly_yes": 0.74,
+   "poly_no": 0.28,
+   "combo": "Polymarket YES + Kalshi NO",
+   "total_cost": 1.0135,
+   "edge": -0.0135,
+   "verdict": "not proven",
+   "date_gap_hours": 120.0,
+   "kalshi_close": "2026-12-29T20:00:00Z",
+   "poly_close": "2027-01-03T20:00:00Z",
+   "kalshi_volume": 1013.54,
+   "poly_volume24h": 1981.941311,
+   "close": "2026-12-29T20:00:00Z",
+   "ticker": "KXNBBGAME-26DEC271500FLAMIT-MIT",
+   "slug": "bknbb-min-fla-2026-12-27"
+  }
+ ],
  "event_arbs": [
   {
    "event": "KXSTATE51-29",
@@ -3905,148 +3948,164 @@
  ],
  "crypto": [
   {
+   "coin": "XRP",
+   "buy_venue": "Gemini",
+   "buy_ask": 0.8,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.80025,
+   "gross_pct": 0.031,
+   "net_pct": -1.969,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
    "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.7159,
-   "sell_venue": "Gemini",
-   "sell_bid": 5.724,
-   "gross_pct": 0.142,
-   "net_pct": -1.858,
+   "buy_venue": "Coinbase",
+   "buy_ask": 5.706,
+   "sell_venue": "Kraken",
+   "sell_bid": 5.707,
+   "gross_pct": 0.018,
+   "net_pct": -1.982,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "BTC",
-   "buy_venue": "Gemini",
-   "buy_ask": 49150.58,
-   "sell_venue": "Kraken",
-   "sell_bid": 49173.8,
-   "gross_pct": 0.047,
-   "net_pct": -1.953,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "SOL",
-   "buy_venue": "Gemini",
-   "buy_ask": 59.524,
-   "sell_venue": "Kraken",
-   "sell_bid": 59.54,
-   "gross_pct": 0.027,
-   "net_pct": -1.973,
+   "buy_venue": "Kraken",
+   "buy_ask": 49221.5,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 49229.23,
+   "gross_pct": 0.016,
+   "net_pct": -1.984,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ETH",
    "buy_venue": "Gemini",
-   "buy_ask": 1575.7,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 1576.0,
-   "gross_pct": 0.019,
-   "net_pct": -1.981,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 41.783,
+   "buy_ask": 1576.71,
    "sell_venue": "Kraken",
-   "sell_bid": 41.79,
-   "gross_pct": 0.017,
-   "net_pct": -1.983,
+   "sell_bid": 1576.96,
+   "gross_pct": 0.016,
+   "net_pct": -1.984,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "XRP",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.79907,
+   "coin": "SOL",
+   "buy_venue": "Gemini",
+   "buy_ask": 59.683,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.79909,
+   "sell_bid": 59.686,
+   "gross_pct": 0.005,
+   "net_pct": -1.995,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.0484066,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.048408,
    "gross_pct": 0.003,
    "net_pct": -1.997,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "DOGE",
+   "coin": "LTC",
    "buy_venue": "Bitstamp",
-   "buy_ask": 0.048274,
+   "buy_ask": 41.779,
    "sell_venue": "Kraken",
-   "sell_bid": 0.0482738,
-   "gross_pct": -0.0,
-   "net_pct": -2.0,
+   "sell_bid": 41.78,
+   "gross_pct": 0.002,
+   "net_pct": -1.998,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "DOT",
+   "coin": "LINK",
    "buy_venue": "Coinbase",
-   "buy_ask": 0.5339,
+   "buy_ask": 7.781,
    "sell_venue": "Kraken",
-   "sell_bid": 0.5339,
-   "gross_pct": 0.0,
-   "net_pct": -2.0,
+   "sell_bid": 7.78038,
+   "gross_pct": -0.008,
+   "net_pct": -2.008,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ADA",
    "buy_venue": "Coinbase",
-   "buy_ask": 0.12577,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.12576,
-   "gross_pct": -0.008,
-   "net_pct": -2.008,
+   "buy_ask": 0.12601,
+   "sell_venue": "Coinbase",
+   "sell_bid": 0.12599,
+   "gross_pct": -0.016,
+   "net_pct": -2.016,
    "venues": 3,
    "verdict": "not proven"
   },
   {
-   "coin": "LINK",
-   "buy_venue": "Coinbase",
-   "buy_ask": 7.765,
+   "coin": "DOT",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.5353,
    "sell_venue": "Coinbase",
-   "sell_bid": 7.764,
-   "gross_pct": -0.013,
-   "net_pct": -2.013,
+   "sell_bid": 0.535,
+   "gross_pct": -0.056,
+   "net_pct": -2.056,
    "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
   {
-   "title": "Caleb Wilson player points escalator",
-   "yes_ask": 0.0184,
-   "no_ask": 0.9899,
-   "total": 1.0103,
-   "ticker": "KXNBAESCALATORPTS-26DEC26DETCHI-CHICWILSON8",
+   "title": "Cameron Boozer player threes escalator",
+   "yes_ask": 0.0148,
+   "no_ask": 0.99,
+   "total": 1.0066,
+   "ticker": "KXNBAESCALATOR3PT-26DEC26MEMLAC-MEMCBOOZER27",
+   "close": "2026-12-29T03:30:00Z"
+  },
+  {
+   "title": "Cooper Flagg player threes escalator",
+   "yes_ask": 0.011,
+   "no_ask": 0.9997,
+   "total": 1.0116,
+   "ticker": "KXNBAESCALATOR3PT-26DEC26PHXDAL-DALCFLAGG32",
    "close": "2026-12-29T01:00:00Z"
   },
   {
-   "title": "Will the temp in Chicago Metro Area be above 36.99\u00b0 on Dec 26, 2026 at 10pm EST? \u2014 37\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXTEMPCHIHS-26DEC2622-T36.99",
-   "close": "2026-12-27T03:00:00Z"
-  },
-  {
-   "title": "Will the temp in Miami be above 70.99\u00b0 on Dec 26, 2026 at 10pm EST? \u2014 71\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXTEMPMIAH-26DEC2622-T70.99",
-   "close": "2026-12-27T03:00:00Z"
-  },
-  {
-   "title": "Minnesota wins by over 3.5 goals",
+   "title": "Will the temp in Coastal Los Angeles be above 60.99\u00b0 on Dec 26, 2026 at 11pm EST? \u2014 61\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNHLSPREAD-26DEC26WPGMIN-MIN4",
-   "close": "2026-12-29T00:00:00Z"
+   "ticker": "KXTEMPLAXHS-26DEC2623-T60.99",
+   "close": "2026-12-27T04:00:00Z"
+  },
+  {
+   "title": "Will the temp in Chicago Metro Area be above 37.99\u00b0 on Dec 26, 2026 at 11pm EST? \u2014 38\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXTEMPCHIHS-26DEC2623-T37.99",
+   "close": "2026-12-27T04:00:00Z"
+  },
+  {
+   "title": "Will the temp in Chicago Metro Area be above 35.99\u00b0 on Dec 26, 2026 at 11pm EST? \u2014 36\u00b0 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXTEMPCHIHS-26DEC2623-T35.99",
+   "close": "2026-12-27T04:00:00Z"
+  },
+  {
+   "title": "Will the temp in Miami be above 72.99\u00b0 on Dec 26, 2026 at 11pm EST? \u2014 73\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXTEMPMIAH-26DEC2623-T72.99",
+   "close": "2026-12-27T04:00:00Z"
   },
   {
    "title": "Oklahoma City wins by 11 to 20 points \u2014 Oklahoma City wins by 11-20 points",
@@ -4057,54 +4116,6 @@
    "close": "2026-12-29T20:30:00Z"
   },
   {
-   "title": "Caleb Wilson: 5+ threes",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBA3PT-26DEC26DETCHI-CHICWILSON8-5",
-   "close": "2026-12-29T01:00:00Z"
-  },
-  {
-   "title": "Caleb Wilson: 20+ points",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBAPTS-26DEC26DETCHI-CHICWILSON8-20",
-   "close": "2026-12-29T01:00:00Z"
-  },
-  {
-   "title": "Isaiah Joe: 8+ assists",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBAAST-26DEC26DETCHI-DETIJOESF-8",
-   "close": "2026-12-29T01:00:00Z"
-  },
-  {
-   "title": "Mitch Marner: 3+ goals",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLGOAL-26DEC26VGKSJ-VGKMMARNER93-3",
-   "close": "2026-12-29T03:00:00Z"
-  },
-  {
-   "title": "Brayden McNabb: First Goalscorer",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLFIRSTGOAL-26DEC26VGKSJ-VGKBMCNABB3",
-   "close": "2026-12-29T03:00:00Z"
-  },
-  {
-   "title": "Barclay Goodrow: First Goalscorer",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLFIRSTGOAL-26DEC26VGKSJ-SJBGOODROW23",
-   "close": "2026-12-29T03:00:00Z"
-  },
-  {
    "title": "Jack Eichel: 3+ goals",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -4113,27 +4124,19 @@
    "close": "2026-12-29T03:00:00Z"
   },
   {
-   "title": "Collin Murray-Boyles: 10+ rebounds",
+   "title": "Collin Graf: 2+ goals",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBAREB-26DEC26TORORL-TORCMURRAYBOYLES30-10",
-   "close": "2026-12-29T00:00:00Z"
+   "ticker": "KXNHLGOAL-26DEC26VGKSJ-SJCGRAF51-2",
+   "close": "2026-12-29T03:00:00Z"
   },
   {
-   "title": "Collin Murray-Boyles: 20+ points",
+   "title": "Joel Farabee: 3+ goals",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBAPTS-26DEC26TORORL-TORCMURRAYBOYLES30-20",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Erik Gustafsson: First Goalscorer",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLFIRSTGOAL-26DEC26UTALA-LAEGUSTAFSSON64",
+   "ticker": "KXNHLGOAL-26DEC26VANCGY-CGYJFARABEE86-3",
    "close": "2026-12-29T03:00:00Z"
   },
   {
@@ -4153,59 +4156,27 @@
    "close": "2026-12-27T17:59:00Z"
   },
   {
-   "title": "Tristan da Silva: 2+ steals",
+   "title": "Paul Reed: 15+ points",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBASTL-26DEC26TORORL-ORLTDASILVA23-2",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Luca Del Bel Belluz: 1+ assists",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXNHLAST-26DEC26CBJWSH-CBJLDELBELBELLUZ93-1",
+   "ticker": "KXNBAPTS-26DEC26DETCHI-DETPREED7-15",
    "close": "2026-12-29T01:00:00Z"
   },
   {
-   "title": "Kirill Kaprizov: 1+ points",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXNHLPTS-26DEC26WPGMIN-MINKKAPRIZOV97-1",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Kyle Connor: 3+ goals",
+   "title": "Pierre-Luc Dubois: 2+ goals",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNHLGOAL-26DEC26WPGMIN-WPGKCONNOR81-3",
-   "close": "2026-12-29T00:00:00Z"
+   "ticker": "KXNHLGOAL-26DEC26CBJWSH-WSHPDUBOIS80-2",
+   "close": "2026-12-29T01:00:00Z"
   },
   {
-   "title": "William Nylander: 2+ goals",
+   "title": "Jordan Goodwin: 5+ threes",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNHLGOAL-26DEC26TORMTL-TORWNYLANDER88-2",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Kirill Marchenko: 2+ goals",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLGOAL-26DEC26TORMTL-TORKMARCHENKO86-2",
-   "close": "2026-12-29T00:00:00Z"
-  },
-  {
-   "title": "Kevin Huerter: Double Double",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBA2D-26DEC26DETCHI-DETKHUERTERSF",
+   "ticker": "KXNBA3PT-26DEC26PHXDAL-PHXJGOODWIN23-5",
    "close": "2026-12-29T01:00:00Z"
   },
   {
@@ -4225,19 +4196,11 @@
    "close": "2026-12-29T11:00:00Z"
   },
   {
-   "title": "Ausar Thompson: Triple Double",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
+   "title": "Will Diesel Price on December 27, 2026 be above $4.910?",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXNBA3D-26DEC26DETCHI-DETATHOMPSON9",
-   "close": "2026-12-29T01:00:00Z"
-  },
-  {
-   "title": "Will Diesel Price on December 27, 2026 be above $4.925?",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXDIESELD-26DEC27-T4.925",
+   "ticker": "KXDIESELD-26DEC27-T4.910",
    "close": "2026-12-27T04:59:00Z"
   },
   {
@@ -4249,12 +4212,92 @@
    "close": "2026-12-27T04:59:00Z"
   },
   {
+   "title": "Will average **gas prices** be above $3.3400? \u2014 Above 3.3400",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXAAAGASD-26DEC27-3.3400",
+   "close": "2026-12-27T04:59:00Z"
+  },
+  {
    "title": "Will the maximum temperature be 58-59\u00b0 on Dec 27, 2026? \u2014 58\u00b0 to 59\u00b0",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXHIGHTOKC-26DEC27-B58.5",
    "close": "2026-12-28T05:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <61\u00b0 on Dec 27, 2026? \u2014 60\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTHOU-26DEC27-T61",
+   "close": "2026-12-28T05:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 55-56\u00b0 on Dec 27, 2026? \u2014 55\u00b0 to 56\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTDAL-26DEC27-B55.5",
+   "close": "2026-12-28T05:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 73-74\u00b0 on Dec 27, 2026? \u2014 73\u00b0 to 74\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTPHX-26DEC27-B73.5",
+   "close": "2026-12-28T06:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 45-46\u00b0 on Dec 27, 2026? \u2014 45\u00b0 to 46\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTBOS-26DEC27-B45.5",
+   "close": "2026-12-28T04:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <44\u00b0 on Dec 27, 2026? \u2014 43\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTDC-26DEC27-T44",
+   "close": "2026-12-28T04:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <57\u00b0 on Dec 27, 2026? \u2014 56\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTLV-26DEC27-T57",
+   "close": "2026-12-28T07:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 61-62\u00b0 on Dec 27, 2026? \u2014 61\u00b0 to 62\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHTLV-26DEC27-B61.5",
+   "close": "2026-12-28T07:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 47-48\u00b0 on Dec 27, 2026? \u2014 47\u00b0 to 48\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHDEN-26DEC27-B47.5",
+   "close": "2026-12-28T06:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be >83\u00b0 on Dec 27, 2026? \u2014 84\u00b0 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHMIA-26DEC27-T83",
+   "close": "2026-12-28T04:59:00Z"
   }
  ],
  "paper": {
