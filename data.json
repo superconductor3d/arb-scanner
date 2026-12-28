@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T22:55:06.015530+00:00",
- "kalshi_markets": 20605,
+ "generated_at": "2026-12-28T23:36:43.613324+00:00",
+ "kalshi_markets": 20549,
  "poly_markets": 2056,
- "matched": 3,
+ "matched": 4,
  "arbs_found": 0,
  "rows": [
   {
@@ -21,7 +21,7 @@
    "kalshi_close": "2027-01-17T15:00:00Z",
    "poly_close": "2026-11-30T04:59:00Z",
    "kalshi_volume": 0.0,
-   "poly_volume24h": 6658.526071,
+   "poly_volume24h": 6663.297604,
    "close": "2027-01-17T15:00:00Z",
    "ticker": "KXFEIJOOPM-27APR01-JAN10",
    "slug": "will-alberto-nunez-feijoo-be-the-next-prime-minister-of-spain-20260625005710103"
@@ -32,38 +32,59 @@
    "match_score": 0.71,
    "kalshi_yes": 0.02,
    "kalshi_no": 0.99,
-   "poly_yes": 0.04,
-   "poly_no": 0.981,
+   "poly_yes": 0.029,
+   "poly_no": 0.977,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.0024,
-   "edge": -0.0024,
+   "total_cost": 0.9984,
+   "edge": 0.0016,
    "verdict": "not proven",
    "date_gap_hours": 442.0,
    "kalshi_close": "2027-01-22T15:00:00Z",
    "poly_close": "2027-01-04T04:59:00Z",
    "kalshi_volume": 0.0,
-   "poly_volume24h": 2826.291093,
+   "poly_volume24h": 7370.15428,
    "close": "2027-01-22T15:00:00Z",
    "ticker": "KXPDCDARTS-27-MSCH",
    "slug": "will-martin-schindler-win-the-2027-pdc-world-darts-championship"
   },
   {
+   "kalshi_title": "Will Beau Greaves win the PDC World Championship?",
+   "poly_title": "Will Beau Greaves win the 2027 PDC World Darts Championship?",
+   "match_score": 0.71,
+   "kalshi_yes": 0.02,
+   "kalshi_no": 0.99,
+   "poly_yes": 0.018,
+   "poly_no": 0.992,
+   "combo": "Polymarket YES + Kalshi NO",
+   "total_cost": 1.0087,
+   "edge": -0.0087,
+   "verdict": "not proven",
+   "date_gap_hours": 442.0,
+   "kalshi_close": "2027-01-22T15:00:00Z",
+   "poly_close": "2027-01-04T04:59:00Z",
+   "kalshi_volume": 94.98,
+   "poly_volume24h": 1236.996,
+   "close": "2027-01-22T15:00:00Z",
+   "ticker": "KXPDCDARTS-27-BGRE",
+   "slug": "will-beau-greaves-win-the-2027-pdc-world-darts-championship"
+  },
+  {
    "kalshi_title": "Will Ross Smith win the PDC World Championship?",
    "poly_title": "Will Ross Smith win the 2027 PDC World Darts Championship?",
    "match_score": 0.71,
-   "kalshi_yes": 0.19,
+   "kalshi_yes": 0.08,
    "kalshi_no": 0.95,
-   "poly_yes": 0.08,
-   "poly_no": 0.955,
+   "poly_yes": 0.082,
+   "poly_no": 0.959,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0334,
-   "edge": -0.0334,
+   "total_cost": 1.0354,
+   "edge": -0.0354,
    "verdict": "not proven",
    "date_gap_hours": 442.0,
    "kalshi_close": "2027-01-22T15:00:00Z",
    "poly_close": "2027-01-04T04:59:00Z",
    "kalshi_volume": 23.0,
-   "poly_volume24h": 2683.38772,
+   "poly_volume24h": 3538.180828,
    "close": "2027-01-22T15:00:00Z",
    "ticker": "KXPDCDARTS-27-RSMI",
    "slug": "will-ross-smith-win-the-2027-pdc-world-darts-championship"
@@ -444,8 +465,8 @@
    "event": "KXPRESMATCHUP-28NOV07",
    "title": "2028 Presidential matchup",
    "outcomes": 30,
-   "total_cost": 0.6727,
-   "edge": 0.3273,
+   "total_cost": 0.6717,
+   "edge": 0.3283,
    "titles": [
     "Gavin Newsom v. JD Vance",
     "Gavin Newsom v. Marco Rubio",
@@ -478,7 +499,7 @@
     },
     {
      "ticker": "KXPRESMATCHUP-28NOV07-AOCMRUB",
-     "yes_ask": 0.007
+     "yes_ask": 0.006
     },
     {
      "ticker": "KXPRESMATCHUP-28NOV07-JOSSJVAN",
@@ -719,8 +740,8 @@
    "event": "KXRTICKET-28NOV07",
    "title": "2028 Republican Presidential ticket",
    "outcomes": 26,
-   "total_cost": 0.7327,
-   "edge": 0.2673,
+   "total_cost": 0.7429,
+   "edge": 0.2571,
    "titles": [
     "JD Vance and Marco Rubio",
     "JD Vance and Erika Kirk",
@@ -741,7 +762,7 @@
    "legs": [
     {
      "ticker": "KXRTICKET-28NOV07-JVANMRUB",
-     "yes_ask": 0.15
+     "yes_ask": 0.17
     },
     {
      "ticker": "KXRTICKET-28NOV07-JVANEKIR",
@@ -841,7 +862,7 @@
     },
     {
      "ticker": "KXRTICKET-28NOV07-MRUBRDES",
-     "yes_ask": 0.05
+     "yes_ask": 0.04
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -964,8 +985,8 @@
    "event": "KXRPRESPRIMARY-28SC",
    "title": "South Carolina Republican presidential primary winner?",
    "outcomes": 7,
-   "total_cost": 0.8591,
-   "edge": 0.1409,
+   "total_cost": 0.8474,
+   "edge": 0.1526,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -990,7 +1011,7 @@
     },
     {
      "ticker": "KXRPRESPRIMARY-28SC-TCAR",
-     "yes_ask": 0.051
+     "yes_ask": 0.043
     },
     {
      "ticker": "KXRPRESPRIMARY-28SC-TMAS",
@@ -998,7 +1019,7 @@
     },
     {
      "ticker": "KXRPRESPRIMARY-28SC-TSCO",
-     "yes_ask": 0.037
+     "yes_ask": 0.034
     },
     {
      "ticker": "KXRPRESPRIMARY-28SC-JMCE",
@@ -1189,8 +1210,8 @@
    "event": "KXVPRESNOMR-28",
    "title": "2028 Republican VP nominee",
    "outcomes": 34,
-   "total_cost": 0.8979,
-   "edge": 0.1021,
+   "total_cost": 0.8989,
+   "edge": 0.1011,
    "titles": [
     "J.D. Vance",
     "Donald J. Trump",
@@ -1287,7 +1308,7 @@
     },
     {
      "ticker": "KXVPRESNOMR-28-TGAB",
-     "yes_ask": 0.019
+     "yes_ask": 0.02
     },
     {
      "ticker": "KXVPRESNOMR-28-EKIR",
@@ -2657,8 +2678,8 @@
    "event": "KXRPRESPRIMARY-28VA",
    "title": "Virginia Republican presidential primary winner?",
    "outcomes": 7,
-   "total_cost": 1.0063,
-   "edge": -0.0063,
+   "total_cost": 1.0042,
+   "edge": -0.0042,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -2691,7 +2712,7 @@
     },
     {
      "ticker": "KXRPRESPRIMARY-28VA-GYOU",
-     "yes_ask": 0.046
+     "yes_ask": 0.044
     },
     {
      "ticker": "KXRPRESPRIMARY-28VA-JMCE",
@@ -3005,6 +3026,33 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXSPANISHPM-27AUG22",
+   "title": "Prime Minister of Spain after the next election?",
+   "outcomes": 3,
+   "total_cost": 1.0135,
+   "edge": -0.0135,
+   "titles": [
+    "Alberto N\u00fa\u00f1ez Feij\u00f3o",
+    "Pedro S\u00e1nchez",
+    "Santiago Abascal"
+   ],
+   "legs": [
+    {
+     "ticker": "KXSPANISHPM-27AUG22-AFEI",
+     "yes_ask": 0.98
+    },
+    {
+     "ticker": "KXSPANISHPM-27AUG22-PSAN",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXSPANISHPM-27AUG22-SABA",
+     "yes_ask": 0.01
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXDPRESPRIMARY-28WI",
    "title": "Wisconsin Democratic presidential primary winner?",
    "outcomes": 15,
@@ -3234,8 +3282,8 @@
    "event": "KXDPRESPRIMARY-28VA",
    "title": "Virginia Democratic presidential primary winner?",
    "outcomes": 15,
-   "total_cost": 1.019,
-   "edge": -0.019,
+   "total_cost": 1.0169,
+   "edge": -0.0169,
    "titles": [
     "Jon Ossoff",
     "Alexandria Ocasio-Cortez",
@@ -3308,7 +3356,7 @@
     },
     {
      "ticker": "KXDPRESPRIMARY-28VA-RKHA",
-     "yes_ask": 0.044
+     "yes_ask": 0.042
     },
     {
      "ticker": "KXDPRESPRIMARY-28VA-REMA",
@@ -3322,108 +3370,108 @@
   {
    "coin": "BTC",
    "buy_venue": "Gemini",
-   "buy_ask": 48599.9,
-   "sell_venue": "Kraken",
-   "sell_bid": 48639.9,
-   "gross_pct": 0.082,
-   "net_pct": -1.918,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOT",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.5162,
-   "sell_venue": "Gemini",
-   "sell_bid": 0.5165,
-   "gross_pct": 0.058,
-   "net_pct": -1.942,
+   "buy_ask": 48850.02,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 48905.87,
+   "gross_pct": 0.114,
+   "net_pct": -1.886,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.5799,
+   "buy_venue": "Coinbase",
+   "buy_ask": 5.608,
    "sell_venue": "Gemini",
-   "sell_bid": 5.581,
-   "gross_pct": 0.02,
-   "net_pct": -1.98,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LINK",
-   "buy_venue": "Coinbase",
-   "buy_ask": 7.468,
-   "sell_venue": "Kraken",
-   "sell_bid": 7.46854,
-   "gross_pct": 0.007,
-   "net_pct": -1.993,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ETH",
-   "buy_venue": "Coinbase",
-   "buy_ask": 1558.14,
-   "sell_venue": "Kraken",
-   "sell_bid": 1558.22,
-   "gross_pct": 0.005,
-   "net_pct": -1.995,
+   "sell_bid": 5.611,
+   "gross_pct": 0.053,
+   "net_pct": -1.947,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "XRP",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.7681,
+   "buy_venue": "Kraken",
+   "buy_ask": 0.77107,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.76813,
+   "sell_bid": 0.77112,
+   "gross_pct": 0.006,
+   "net_pct": -1.994,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ETH",
+   "buy_venue": "Kraken",
+   "buy_ask": 1568.99,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 1569.06,
    "gross_pct": 0.004,
    "net_pct": -1.996,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "ADA",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.122685,
+   "coin": "SOL",
+   "buy_venue": "Coinbase",
+   "buy_ask": 59.88,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.12269,
-   "gross_pct": 0.004,
-   "net_pct": -1.996,
-   "venues": 3,
+   "sell_bid": 59.881,
+   "gross_pct": 0.002,
+   "net_pct": -1.998,
+   "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "SOL",
-   "buy_venue": "Coinbase",
-   "buy_ask": 59.48,
-   "sell_venue": "Kraken",
-   "sell_bid": 59.48,
+   "coin": "DOGE",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.0473994,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.0474,
+   "gross_pct": 0.001,
+   "net_pct": -1.999,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOT",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.5191,
+   "sell_venue": "Coinbase",
+   "sell_bid": 0.5191,
    "gross_pct": 0.0,
    "net_pct": -2.0,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "DOGE",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 0.047087,
+   "coin": "LINK",
+   "buy_venue": "Gemini",
+   "buy_ask": 7.54463,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.047086,
+   "sell_bid": 7.5445,
    "gross_pct": -0.002,
    "net_pct": -2.002,
    "venues": 4,
    "verdict": "not proven"
   },
   {
+   "coin": "ADA",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.123138,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.12312,
+   "gross_pct": -0.015,
+   "net_pct": -2.015,
+   "venues": 3,
+   "verdict": "not proven"
+  },
+  {
    "coin": "LTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 39.58,
-   "sell_venue": "Coinbase",
-   "sell_bid": 39.574,
+   "buy_venue": "Kraken",
+   "buy_ask": 39.82,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 39.814,
    "gross_pct": -0.015,
    "net_pct": -2.015,
    "venues": 4,
@@ -3440,20 +3488,44 @@
    "close": "2027-01-01T14:59:00Z"
   },
   {
-   "title": "DOGE price up in next 15 mins? \u2014 Target Price: $0.0469400",
-   "yes_ask": 0.975,
-   "no_ask": 0.03,
-   "total": 1.0089,
-   "ticker": "KXDOGE15M-26DEC281800-00",
-   "close": "2026-12-28T23:00:00Z"
+   "title": "HYPE price up in next 15 mins? \u2014 Target Price: $68.5910",
+   "yes_ask": 0.954,
+   "no_ask": 0.047,
+   "total": 1.0073,
+   "ticker": "KXHYPE15M-26DEC281845-45",
+   "close": "2026-12-28T23:45:00Z"
   },
   {
-   "title": "Will the temp in New York City be above 44.99\u00b0 on Dec 28, 2026 at 6pm EST? \u2014 45\u00b0 or above",
+   "title": "ETH price up in next 15 mins? \u2014 Target Price: $1,563.86",
+   "yes_ask": 0.923,
+   "no_ask": 0.078,
+   "total": 1.0111,
+   "ticker": "KXETH15M-26DEC281845-45",
+   "close": "2026-12-28T23:45:00Z"
+  },
+  {
+   "title": "Will the temp in Chicago Metro Area be above 33.99\u00b0 on Dec 28, 2026 at 7pm EST? \u2014 34\u00b0 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXTEMPCHIHS-26DEC2819-T33.99",
+   "close": "2026-12-29T00:00:00Z"
+  },
+  {
+   "title": "Will the temp in New York City be above 44.99\u00b0 on Dec 28, 2026 at 7pm EST? \u2014 45\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXTEMPNYCHS-26DEC2818-T44.99",
-   "close": "2026-12-28T23:00:00Z"
+   "ticker": "KXTEMPNYCHS-26DEC2819-T44.99",
+   "close": "2026-12-29T00:00:00Z"
+  },
+  {
+   "title": "Will the temp in Miami be above 59.99\u00b0 on Dec 28, 2026 at 7pm EST? \u2014 60\u00b0 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXTEMPMIAH-26DEC2819-T59.99",
+   "close": "2026-12-29T00:00:00Z"
   },
   {
    "title": "Will average **gas prices** be above $3.4000? \u2014 Above 3.4000",
@@ -3470,6 +3542,14 @@
    "total": 1.0121,
    "ticker": "KXNHLGOAL-26DEC28LAVAN-LAAPANARIN10-3",
    "close": "2026-12-31T02:30:00Z"
+  },
+  {
+   "title": "Victor Hedman: First Goalscorer",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLFIRSTGOAL-26DEC28TBCAR-TBVHEDMAN77",
+   "close": "2026-12-31T00:00:00Z"
   },
   {
    "title": "Jeffrey Viel: First Goalscorer",
@@ -3493,6 +3573,38 @@
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXNHLFIRSTGOAL-26DEC28TBCAR-CARSWALKER26",
+   "close": "2026-12-31T00:00:00Z"
+  },
+  {
+   "title": "K'Andre Miller: First Goalscorer",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLFIRSTGOAL-26DEC28TBCAR-CARKMILLER19",
+   "close": "2026-12-31T00:00:00Z"
+  },
+  {
+   "title": "Jaccob Slavin: First Goalscorer",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLFIRSTGOAL-26DEC28TBCAR-CARJSLAVIN74",
+   "close": "2026-12-31T00:00:00Z"
+  },
+  {
+   "title": "Jalen Chatfield: First Goalscorer",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLFIRSTGOAL-26DEC28TBCAR-CARJCHATFIELD5",
+   "close": "2026-12-31T00:00:00Z"
+  },
+  {
+   "title": "Nikita Kucherov: 3+ goals",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLGOAL-26DEC28TBCAR-TBNKUCHEROV86-3",
    "close": "2026-12-31T00:00:00Z"
   },
   {
@@ -3544,12 +3656,44 @@
    "close": "2026-12-31T00:00:00Z"
   },
   {
+   "title": "Marco Kasper: 2+ goals",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLGOAL-26DEC28DETBUF-DETMKASPER92-2",
+   "close": "2026-12-31T00:00:00Z"
+  },
+  {
+   "title": "Donovan Mitchell: Triple Double",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBA3DPROT-26DEC28CLEBOS-CLEDMITCHELL45",
+   "close": "2026-12-31T01:00:00Z"
+  },
+  {
    "title": "Will average **gas prices** be above $3.3300? \u2014 Above 3.3300",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXAAAGASD-26DEC29-3.3300",
    "close": "2026-12-29T04:59:00Z"
+  },
+  {
+   "title": "Will average **gas prices** be above $3.3200? \u2014 Above 3.3200",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXAAAGASD-26DEC29-3.3200",
+   "close": "2026-12-29T04:59:00Z"
+  },
+  {
+   "title": "Will gas prices show a large decrease?",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXAAAGASCDAR-26DEC29-LD",
+   "close": "2027-01-05T15:00:00Z"
   },
   {
    "title": "Will Diesel Price on January 4, 2027 be above $4.96?",
@@ -3560,116 +3704,20 @@
    "close": "2027-01-04T04:59:00Z"
   },
   {
-   "title": "Will the maximum temperature be <46\u00b0 on Dec 29, 2026? \u2014 45\u00b0 or below",
+   "title": "Will Diesel Price on December 29, 2026 be above $4.920?",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXHIGHTEWR-26DEC29-T46",
-   "close": "2026-12-30T04:59:00Z"
+   "ticker": "KXDIESELD-26DEC29-T4.920",
+   "close": "2026-12-29T04:59:00Z"
   },
   {
-   "title": "Will the maximum temperature be <53\u00b0 on Dec 29, 2026? \u2014 52\u00b0 or below",
+   "title": "Will the minimum temperature be 48-49\u00b0 on Dec 29, 2026? \u2014 48\u00b0 to 49\u00b0",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXHIGHTOKC-26DEC29-T53",
-   "close": "2026-12-30T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 59-60\u00b0 on Dec 29, 2026? \u2014 59\u00b0 to 60\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTOKC-26DEC29-B59.5",
-   "close": "2026-12-30T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <59\u00b0 on Dec 29, 2026? \u2014 58\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTHOU-26DEC29-T59",
-   "close": "2026-12-30T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <55\u00b0 on Dec 29, 2026? \u2014 54\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTDAL-26DEC29-T55",
-   "close": "2026-12-30T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be >54\u00b0 on Dec 29, 2026? \u2014 55\u00b0 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTSEA-26DEC29-T54",
+   "ticker": "KXLOWTLAX-26DEC29-B48.5",
    "close": "2026-12-30T07:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 53-54\u00b0 on Dec 29, 2026? \u2014 53\u00b0 to 54\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTDC-26DEC29-B53.5",
-   "close": "2026-12-30T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <56\u00b0 on Dec 29, 2026? \u2014 55\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTSFO-26DEC29-T56",
-   "close": "2026-12-30T07:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 56-57\u00b0 on Dec 29, 2026? \u2014 56\u00b0 to 57\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTNOLA-26DEC29-B56.5",
-   "close": "2026-12-30T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be >62\u00b0 on Dec 29, 2026? \u2014 63\u00b0 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTLV-26DEC29-T62",
-   "close": "2026-12-30T07:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 55-56\u00b0 on Dec 29, 2026? \u2014 55\u00b0 to 56\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHTLV-26DEC29-B55.5",
-   "close": "2026-12-30T07:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <58\u00b0 on Dec 29, 2026? \u2014 57\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHAUS-26DEC29-T58",
-   "close": "2026-12-30T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 46-47\u00b0 on Dec 29, 2026? \u2014 46\u00b0 to 47\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHCHI-26DEC29-B46.5",
-   "close": "2026-12-30T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 50-51\u00b0 on Dec 29, 2026? \u2014 50\u00b0 to 51\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHNY-26DEC29-B50.5",
-   "close": "2026-12-30T04:59:00Z"
   }
  ],
  "paper": {
