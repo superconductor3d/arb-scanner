@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T12:30:18.331736+00:00",
- "kalshi_markets": 20730,
- "poly_markets": 2069,
+ "generated_at": "2026-12-29T13:40:07.819063+00:00",
+ "kalshi_markets": 20954,
+ "poly_markets": 2063,
  "matched": 1,
  "arbs_found": 0,
  "rows": [
@@ -10,18 +10,18 @@
    "poly_title": "Will Ross Smith win the 2027 PDC World Darts Championship?",
    "match_score": 0.71,
    "kalshi_yes": 0.07,
-   "kalshi_no": 0.96,
-   "poly_yes": 0.09,
-   "poly_no": 0.956,
+   "kalshi_no": 0.95,
+   "poly_yes": 0.091,
+   "poly_no": 0.954,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 1.0306,
-   "edge": -0.0306,
+   "total_cost": 1.0286,
+   "edge": -0.0286,
    "verdict": "not proven",
    "date_gap_hours": 442.0,
    "kalshi_close": "2027-01-22T15:00:00Z",
    "poly_close": "2027-01-04T04:59:00Z",
    "kalshi_volume": 49.31,
-   "poly_volume24h": 4127.100828,
+   "poly_volume24h": 3117.050828,
    "close": "2027-01-22T15:00:00Z",
    "ticker": "KXPDCDARTS-27-RSMI",
    "slug": "will-ross-smith-win-the-2027-pdc-world-darts-championship"
@@ -32,8 +32,8 @@
    "event": "KXSTATE51-29",
    "title": "What will be the 51st state in Trump's term?",
    "outcomes": 8,
-   "total_cost": 0.2321,
-   "edge": 0.7679,
+   "total_cost": 0.231,
+   "edge": 0.769,
    "titles": [
     "District of Columbia",
     "Puerto Rico",
@@ -47,7 +47,7 @@
    "legs": [
     {
      "ticker": "KXSTATE51-29-DC",
-     "yes_ask": 0.039
+     "yes_ask": 0.038
     },
     {
      "ticker": "KXSTATE51-29-PR",
@@ -799,8 +799,8 @@
    "event": "KXXISUCCESSOR-45JAN01",
    "title": "Who will be named as Xi Jinping's successor?",
    "outcomes": 16,
-   "total_cost": 0.7193,
-   "edge": 0.2807,
+   "total_cost": 0.7162,
+   "edge": 0.2838,
    "titles": [
     "Ding Xuexiang",
     "Chen Jining",
@@ -821,11 +821,11 @@
    "legs": [
     {
      "ticker": "KXXISUCCESSOR-45JAN01-DXUE",
-     "yes_ask": 0.087
+     "yes_ask": 0.086
     },
     {
      "ticker": "KXXISUCCESSOR-45JAN01-CJIN",
-     "yes_ask": 0.023
+     "yes_ask": 0.022
     },
     {
      "ticker": "KXXISUCCESSOR-45JAN01-LQIA",
@@ -869,7 +869,7 @@
     },
     {
      "ticker": "KXXISUCCESSOR-45JAN01-ZGUO",
-     "yes_ask": 0.085
+     "yes_ask": 0.084
     },
     {
      "ticker": "KXXISUCCESSOR-45JAN01-YYON",
@@ -1545,6 +1545,43 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXNFLENDSTREAK-40NYJ",
+   "title": "New York J: To Break Playoff Drought",
+   "outcomes": 5,
+   "total_cost": 0.9383,
+   "edge": 0.0617,
+   "titles": [
+    "2026-27 season",
+    "2027-28 season",
+    "2028-29 season",
+    "2029-30 season",
+    "2030-31 season"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-2627",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-2728",
+     "yes_ask": 0.33
+    },
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-2829",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-2930",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-3031",
+     "yes_ask": 0.14
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXRPRESPRIMARY-28DE",
    "title": "Delaware Republican presidential primary winner?",
    "outcomes": 6,
@@ -1760,43 +1797,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXNFLENDSTREAK-40NYJ",
-   "title": "New York J: To Break Playoff Drought",
-   "outcomes": 5,
-   "total_cost": 0.9486,
-   "edge": 0.0514,
-   "titles": [
-    "2026-27 season",
-    "2027-28 season",
-    "2028-29 season",
-    "2029-30 season",
-    "2030-31 season"
-   ],
-   "legs": [
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-2627",
-     "yes_ask": 0.04
-    },
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-2728",
-     "yes_ask": 0.34
-    },
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-2829",
-     "yes_ask": 0.19
-    },
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-2930",
-     "yes_ask": 0.19
-    },
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-3031",
-     "yes_ask": 0.14
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXPRESNOMG-28",
    "title": "2028 Green Presidential nominee",
    "outcomes": 11,
@@ -1867,8 +1867,8 @@
    "event": "KXRPRESPRIMARY-28AK",
    "title": "Alaska Republican presidential caucus winner?",
    "outcomes": 6,
-   "total_cost": 0.9575,
-   "edge": 0.0425,
+   "total_cost": 0.9565,
+   "edge": 0.0435,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -1896,7 +1896,7 @@
     },
     {
      "ticker": "KXRPRESPRIMARY-28AK-TMAS",
-     "yes_ask": 0.074
+     "yes_ask": 0.073
     },
     {
      "ticker": "KXRPRESPRIMARY-28AK-JMCE",
@@ -1943,6 +1943,48 @@
     {
      "ticker": "KXRPRESPRIMARY-28AS-JMCE",
      "yes_ask": 0.1
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXRATEHIKE-2027",
+   "title": "Number of rate hikes in 2027?",
+   "outcomes": 6,
+   "total_cost": 0.9597,
+   "edge": 0.0403,
+   "titles": [
+    "Exactly 0",
+    "Exactly 1",
+    "Exactly 2",
+    "Exactly 3",
+    "Exactly 4",
+    "At least 5"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRATEHIKE-2027-0",
+     "yes_ask": 0.09
+    },
+    {
+     "ticker": "KXRATEHIKE-2027-1",
+     "yes_ask": 0.24
+    },
+    {
+     "ticker": "KXRATEHIKE-2027-2",
+     "yes_ask": 0.31
+    },
+    {
+     "ticker": "KXRATEHIKE-2027-3",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXRATEHIKE-2027-4",
+     "yes_ask": 0.03
+    },
+    {
+     "ticker": "KXRATEHIKE-2027-5PLUS",
+     "yes_ask": 0.04
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -2069,43 +2111,88 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXRPRESPRIMARY-28NM",
-   "title": "New Mexico Republican presidential primary winner?",
-   "outcomes": 6,
-   "total_cost": 0.9807,
-   "edge": 0.0193,
+   "event": "KXDPRESPRIMARY-28CO",
+   "title": "Colorado Democratic presidential primary winner?",
+   "outcomes": 15,
+   "total_cost": 0.9871,
+   "edge": 0.0129,
    "titles": [
-    "J.D. Vance",
-    "Marco Rubio",
-    "Ron DeSantis",
-    "Tucker Carlson",
-    "Thomas Massie",
-    "John McEntee"
+    "Jon Ossoff",
+    "Alexandria Ocasio-Cortez",
+    "Gavin Newsom",
+    "Pete Buttigieg",
+    "Andy Beshear",
+    "Josh Shapiro",
+    "Kamala Harris",
+    "James Talarico",
+    "Mark Kelly",
+    "Abdul El-Sayed",
+    "Raphael Warnock",
+    "Wes Moore",
+    "J.B. Pritzker",
+    "Ro Khanna",
+    "Rahm Emanuel"
    ],
    "legs": [
     {
-     "ticker": "KXRPRESPRIMARY-28NM-JVAN",
-     "yes_ask": 0.34
+     "ticker": "KXDPRESPRIMARY-28CO-JOSS",
+     "yes_ask": 0.19
     },
     {
-     "ticker": "KXRPRESPRIMARY-28NM-MRUB",
-     "yes_ask": 0.24
+     "ticker": "KXDPRESPRIMARY-28CO-AOC",
+     "yes_ask": 0.013
     },
     {
-     "ticker": "KXRPRESPRIMARY-28NM-RDES",
-     "yes_ask": 0.21
+     "ticker": "KXDPRESPRIMARY-28CO-GNEW",
+     "yes_ask": 0.082
     },
     {
-     "ticker": "KXRPRESPRIMARY-28NM-TCAR",
-     "yes_ask": 0.019
+     "ticker": "KXDPRESPRIMARY-28CO-PBUT",
+     "yes_ask": 0.17
     },
     {
-     "ticker": "KXRPRESPRIMARY-28NM-TMAS",
+     "ticker": "KXDPRESPRIMARY-28CO-ABES",
+     "yes_ask": 0.061
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-JSHA",
+     "yes_ask": 0.062
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-KHAR",
      "yes_ask": 0.04
     },
     {
-     "ticker": "KXRPRESPRIMARY-28NM-JMCE",
-     "yes_ask": 0.082
+     "ticker": "KXDPRESPRIMARY-28CO-JTAL",
+     "yes_ask": 0.028
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-MKEL",
+     "yes_ask": 0.045
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-AELS",
+     "yes_ask": 0.034
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-RWAR",
+     "yes_ask": 0.056
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-WMOO",
+     "yes_ask": 0.036
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-JPRI",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-RKHA",
+     "yes_ask": 0.038
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28CO-REMA",
+     "yes_ask": 0.023
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -2180,130 +2267,43 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXRATEHIKE-2027",
-   "title": "Number of rate hikes in 2027?",
+   "event": "KXRPRESPRIMARY-28NM",
+   "title": "New Mexico Republican presidential primary winner?",
    "outcomes": 6,
-   "total_cost": 0.991,
-   "edge": 0.009,
+   "total_cost": 0.9914,
+   "edge": 0.0086,
    "titles": [
-    "Exactly 0",
-    "Exactly 1",
-    "Exactly 2",
-    "Exactly 3",
-    "Exactly 4",
-    "At least 5"
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
    ],
    "legs": [
     {
-     "ticker": "KXRATEHIKE-2027-0",
-     "yes_ask": 0.1
+     "ticker": "KXRPRESPRIMARY-28NM-JVAN",
+     "yes_ask": 0.34
     },
     {
-     "ticker": "KXRATEHIKE-2027-1",
-     "yes_ask": 0.26
+     "ticker": "KXRPRESPRIMARY-28NM-MRUB",
+     "yes_ask": 0.24
     },
     {
-     "ticker": "KXRATEHIKE-2027-2",
-     "yes_ask": 0.31
+     "ticker": "KXRPRESPRIMARY-28NM-RDES",
+     "yes_ask": 0.21
     },
     {
-     "ticker": "KXRATEHIKE-2027-3",
-     "yes_ask": 0.2
+     "ticker": "KXRPRESPRIMARY-28NM-TCAR",
+     "yes_ask": 0.019
     },
     {
-     "ticker": "KXRATEHIKE-2027-4",
-     "yes_ask": 0.03
-    },
-    {
-     "ticker": "KXRATEHIKE-2027-5PLUS",
-     "yes_ask": 0.04
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXDPRESPRIMARY-28NH",
-   "title": "New Hampshire Democratic presidential primary winner?",
-   "outcomes": 15,
-   "total_cost": 0.9911,
-   "edge": 0.0089,
-   "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
-   ],
-   "legs": [
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-JOSS",
-     "yes_ask": 0.19
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-AOC",
-     "yes_ask": 0.028
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-GNEW",
-     "yes_ask": 0.069
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-PBUT",
-     "yes_ask": 0.18
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-ABES",
-     "yes_ask": 0.051
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-JSHA",
-     "yes_ask": 0.041
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-KHAR",
-     "yes_ask": 0.033
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-JTAL",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-MKEL",
-     "yes_ask": 0.029
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-AELS",
+     "ticker": "KXRPRESPRIMARY-28NM-TMAS",
      "yes_ask": 0.05
     },
     {
-     "ticker": "KXDPRESPRIMARY-28NH-RWAR",
-     "yes_ask": 0.059
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-WMOO",
-     "yes_ask": 0.031
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-JPRI",
-     "yes_ask": 0.091
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-RKHA",
-     "yes_ask": 0.024
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28NH-REMA",
-     "yes_ask": 0.036
+     "ticker": "KXRPRESPRIMARY-28NM-JMCE",
+     "yes_ask": 0.082
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -2438,6 +2438,93 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXDPRESPRIMARY-28VA",
+   "title": "Virginia Democratic presidential primary winner?",
+   "outcomes": 15,
+   "total_cost": 0.9945,
+   "edge": 0.0055,
+   "titles": [
+    "Jon Ossoff",
+    "Alexandria Ocasio-Cortez",
+    "Gavin Newsom",
+    "Pete Buttigieg",
+    "Andy Beshear",
+    "Josh Shapiro",
+    "Kamala Harris",
+    "James Talarico",
+    "Mark Kelly",
+    "Abdul El-Sayed",
+    "Raphael Warnock",
+    "Wes Moore",
+    "J.B. Pritzker",
+    "Ro Khanna",
+    "Rahm Emanuel"
+   ],
+   "legs": [
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-JOSS",
+     "yes_ask": 0.23
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-AOC",
+     "yes_ask": 0.018
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-GNEW",
+     "yes_ask": 0.095
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-PBUT",
+     "yes_ask": 0.082
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-ABES",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-JSHA",
+     "yes_ask": 0.056
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-KHAR",
+     "yes_ask": 0.074
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-JTAL",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-MKEL",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-AELS",
+     "yes_ask": 0.037
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-RWAR",
+     "yes_ask": 0.049
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-WMOO",
+     "yes_ask": 0.043
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-JPRI",
+     "yes_ask": 0.058
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-RKHA",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28VA-REMA",
+     "yes_ask": 0.024
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXRPRESPRIMARY-28AL",
    "title": "Alabama Republican presidential primary winner?",
    "outcomes": 6,
@@ -2567,11 +2654,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXDPRESPRIMARY-28VA",
-   "title": "Virginia Democratic presidential primary winner?",
+   "event": "KXDPRESPRIMARY-28TN",
+   "title": "Tennessee Democratic presidential primary winner?",
    "outcomes": 15,
-   "total_cost": 0.9956,
-   "edge": 0.0044,
+   "total_cost": 1.0,
+   "edge": 0.0,
    "titles": [
     "Jon Ossoff",
     "Alexandria Ocasio-Cortez",
@@ -2591,74 +2678,74 @@
    ],
    "legs": [
     {
-     "ticker": "KXDPRESPRIMARY-28VA-JOSS",
-     "yes_ask": 0.23
+     "ticker": "KXDPRESPRIMARY-28TN-JOSS",
+     "yes_ask": 0.21
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-AOC",
-     "yes_ask": 0.018
+     "ticker": "KXDPRESPRIMARY-28TN-AOC",
+     "yes_ask": 0.019
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-GNEW",
-     "yes_ask": 0.095
+     "ticker": "KXDPRESPRIMARY-28TN-GNEW",
+     "yes_ask": 0.11
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-PBUT",
-     "yes_ask": 0.082
+     "ticker": "KXDPRESPRIMARY-28TN-PBUT",
+     "yes_ask": 0.067
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-ABES",
-     "yes_ask": 0.05
+     "ticker": "KXDPRESPRIMARY-28TN-ABES",
+     "yes_ask": 0.057
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-JSHA",
-     "yes_ask": 0.056
+     "ticker": "KXDPRESPRIMARY-28TN-JSHA",
+     "yes_ask": 0.061
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-KHAR",
-     "yes_ask": 0.074
+     "ticker": "KXDPRESPRIMARY-28TN-KHAR",
+     "yes_ask": 0.11
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-JTAL",
-     "yes_ask": 0.03
+     "ticker": "KXDPRESPRIMARY-28TN-JTAL",
+     "yes_ask": 0.019
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-MKEL",
-     "yes_ask": 0.05
+     "ticker": "KXDPRESPRIMARY-28TN-MKEL",
+     "yes_ask": 0.044
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-AELS",
+     "ticker": "KXDPRESPRIMARY-28TN-AELS",
+     "yes_ask": 0.046
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-RWAR",
+     "yes_ask": 0.051
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-WMOO",
+     "yes_ask": 0.023
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28TN-JPRI",
      "yes_ask": 0.037
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-RWAR",
-     "yes_ask": 0.049
+     "ticker": "KXDPRESPRIMARY-28TN-RKHA",
+     "yes_ask": 0.029
     },
     {
-     "ticker": "KXDPRESPRIMARY-28VA-WMOO",
-     "yes_ask": 0.043
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28VA-JPRI",
-     "yes_ask": 0.058
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28VA-RKHA",
-     "yes_ask": 0.04
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28VA-REMA",
-     "yes_ask": 0.024
+     "ticker": "KXDPRESPRIMARY-28TN-REMA",
+     "yes_ask": 0.057
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXDPRESPRIMARY-28CO",
-   "title": "Colorado Democratic presidential primary winner?",
+   "event": "KXDPRESPRIMARY-28NH",
+   "title": "New Hampshire Democratic presidential primary winner?",
    "outcomes": 15,
-   "total_cost": 0.9976,
-   "edge": 0.0024,
+   "total_cost": 1.0016,
+   "edge": -0.0016,
    "titles": [
     "Jon Ossoff",
     "Alexandria Ocasio-Cortez",
@@ -2678,64 +2765,64 @@
    ],
    "legs": [
     {
-     "ticker": "KXDPRESPRIMARY-28CO-JOSS",
-     "yes_ask": 0.19
+     "ticker": "KXDPRESPRIMARY-28NH-JOSS",
+     "yes_ask": 0.2
     },
     {
-     "ticker": "KXDPRESPRIMARY-28CO-AOC",
-     "yes_ask": 0.013
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28CO-GNEW",
-     "yes_ask": 0.082
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28CO-PBUT",
-     "yes_ask": 0.18
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28CO-ABES",
-     "yes_ask": 0.061
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28CO-JSHA",
-     "yes_ask": 0.062
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28CO-KHAR",
-     "yes_ask": 0.04
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28CO-JTAL",
+     "ticker": "KXDPRESPRIMARY-28NH-AOC",
      "yes_ask": 0.028
     },
     {
-     "ticker": "KXDPRESPRIMARY-28CO-MKEL",
-     "yes_ask": 0.045
+     "ticker": "KXDPRESPRIMARY-28NH-GNEW",
+     "yes_ask": 0.069
     },
     {
-     "ticker": "KXDPRESPRIMARY-28CO-AELS",
-     "yes_ask": 0.034
+     "ticker": "KXDPRESPRIMARY-28NH-PBUT",
+     "yes_ask": 0.18
     },
     {
-     "ticker": "KXDPRESPRIMARY-28CO-RWAR",
-     "yes_ask": 0.056
+     "ticker": "KXDPRESPRIMARY-28NH-ABES",
+     "yes_ask": 0.051
     },
     {
-     "ticker": "KXDPRESPRIMARY-28CO-WMOO",
-     "yes_ask": 0.036
+     "ticker": "KXDPRESPRIMARY-28NH-JSHA",
+     "yes_ask": 0.041
     },
     {
-     "ticker": "KXDPRESPRIMARY-28CO-JPRI",
+     "ticker": "KXDPRESPRIMARY-28NH-KHAR",
+     "yes_ask": 0.033
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-JTAL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-MKEL",
+     "yes_ask": 0.029
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-AELS",
      "yes_ask": 0.05
     },
     {
-     "ticker": "KXDPRESPRIMARY-28CO-RKHA",
-     "yes_ask": 0.038
+     "ticker": "KXDPRESPRIMARY-28NH-RWAR",
+     "yes_ask": 0.059
     },
     {
-     "ticker": "KXDPRESPRIMARY-28CO-REMA",
-     "yes_ask": 0.023
+     "ticker": "KXDPRESPRIMARY-28NH-WMOO",
+     "yes_ask": 0.031
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-JPRI",
+     "yes_ask": 0.091
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-RKHA",
+     "yes_ask": 0.024
+    },
+    {
+     "ticker": "KXDPRESPRIMARY-28NH-REMA",
+     "yes_ask": 0.036
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -3011,93 +3098,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXDPRESPRIMARY-28TN",
-   "title": "Tennessee Democratic presidential primary winner?",
-   "outcomes": 15,
-   "total_cost": 1.0032,
-   "edge": -0.0032,
-   "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
-   ],
-   "legs": [
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-JOSS",
-     "yes_ask": 0.21
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-AOC",
-     "yes_ask": 0.019
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-GNEW",
-     "yes_ask": 0.11
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-PBUT",
-     "yes_ask": 0.067
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-ABES",
-     "yes_ask": 0.057
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-JSHA",
-     "yes_ask": 0.061
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-KHAR",
-     "yes_ask": 0.11
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-JTAL",
-     "yes_ask": 0.019
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-MKEL",
-     "yes_ask": 0.044
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-AELS",
-     "yes_ask": 0.046
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-RWAR",
-     "yes_ask": 0.051
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-WMOO",
-     "yes_ask": 0.026
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-JPRI",
-     "yes_ask": 0.037
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-RKHA",
-     "yes_ask": 0.029
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-REMA",
-     "yes_ask": 0.057
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXNEXTNATOSECGEN-99",
    "title": "Who will be the next Secretary General of NATO?",
    "outcomes": 8,
@@ -3150,43 +3150,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXHOUSTONMAYOR-27",
-   "title": "Houston Mayor winner?",
-   "outcomes": 4,
-   "total_cost": 1.0061,
-   "edge": -0.0061,
-   "titles": [
-    "John Whitmire",
-    "Chris Hollins",
-    "Edward Pollard",
-    "Neeloy Azad"
-   ],
-   "legs": [
-    {
-     "ticker": "KXHOUSTONMAYOR-27-JWHI",
-     "yes_ask": 0.42
-    },
-    {
-     "ticker": "KXHOUSTONMAYOR-27-CHOL",
-     "yes_ask": 0.26
-    },
-    {
-     "ticker": "KXHOUSTONMAYOR-27-EPOL",
-     "yes_ask": 0.089
-    },
-    {
-     "ticker": "KXHOUSTONMAYOR-27-NAZA",
-     "yes_ask": 0.19
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXRPRESPRIMARY-28ID",
    "title": "Idaho Republican presidential caucus winner?",
    "outcomes": 6,
-   "total_cost": 1.0086,
-   "edge": -0.0086,
+   "total_cost": 1.0075,
+   "edge": -0.0075,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -3210,7 +3178,7 @@
     },
     {
      "ticker": "KXRPRESPRIMARY-28ID-TCAR",
-     "yes_ask": 0.086
+     "yes_ask": 0.085
     },
     {
      "ticker": "KXRPRESPRIMARY-28ID-TMAS",
@@ -3818,125 +3786,117 @@
  ],
  "crypto": [
   {
-   "coin": "LTC",
-   "buy_venue": "Gemini",
-   "buy_ask": 39.87,
+   "coin": "DOT",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.51567,
    "sell_venue": "Kraken",
-   "sell_bid": 39.9,
-   "gross_pct": 0.075,
-   "net_pct": -1.925,
+   "sell_bid": 0.5159,
+   "gross_pct": 0.045,
+   "net_pct": -1.955,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "BTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 48337.59,
+   "coin": "LINK",
+   "buy_venue": "Gemini",
+   "buy_ask": 7.51608,
    "sell_venue": "Kraken",
-   "sell_bid": 48347.5,
-   "gross_pct": 0.021,
-   "net_pct": -1.979,
+   "sell_bid": 7.5182,
+   "gross_pct": 0.028,
+   "net_pct": -1.972,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LTC",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 39.907,
+   "sell_venue": "Coinbase",
+   "sell_bid": 39.912,
+   "gross_pct": 0.013,
+   "net_pct": -1.987,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ETH",
+   "buy_venue": "Gemini",
+   "buy_ask": 1545.15,
+   "sell_venue": "Coinbase",
+   "sell_bid": 1545.34,
+   "gross_pct": 0.012,
+   "net_pct": -1.988,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "XRP",
    "buy_venue": "Bitstamp",
-   "buy_ask": 0.75477,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.7548,
-   "gross_pct": 0.004,
-   "net_pct": -1.996,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ETH",
-   "buy_venue": "Coinbase",
-   "buy_ask": 1548.46,
+   "buy_ask": 0.75053,
    "sell_venue": "Kraken",
-   "sell_bid": 1548.51,
-   "gross_pct": 0.003,
-   "net_pct": -1.997,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOGE",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.046348,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.046348,
-   "gross_pct": 0.0,
-   "net_pct": -2.0,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "SOL",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 59.496,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 59.495,
-   "gross_pct": -0.002,
-   "net_pct": -2.002,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOT",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 0.51611,
-   "sell_venue": "Kraken",
-   "sell_bid": 0.5161,
-   "gross_pct": -0.002,
-   "net_pct": -2.002,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LINK",
-   "buy_venue": "Coinbase",
-   "buy_ask": 7.542,
-   "sell_venue": "Kraken",
-   "sell_bid": 7.54144,
-   "gross_pct": -0.007,
-   "net_pct": -2.007,
+   "sell_bid": 0.75062,
+   "gross_pct": 0.012,
+   "net_pct": -1.988,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ADA",
    "buy_venue": "Coinbase",
-   "buy_ask": 0.12313,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 0.12312,
-   "gross_pct": -0.008,
-   "net_pct": -2.008,
+   "buy_ask": 0.1226,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.122609,
+   "gross_pct": 0.007,
+   "net_pct": -1.993,
    "venues": 3,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "SOL",
+   "buy_venue": "Gemini",
+   "buy_ask": 59.399,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 59.402,
+   "gross_pct": 0.005,
+   "net_pct": -1.995,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "BTC",
+   "buy_venue": "Coinbase",
+   "buy_ask": 48147.25,
+   "sell_venue": "Kraken",
+   "sell_bid": 48148.4,
+   "gross_pct": 0.002,
+   "net_pct": -1.998,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.046103,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.0461,
+   "gross_pct": -0.007,
+   "net_pct": -2.007,
+   "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "AVAX",
    "buy_venue": "Bitstamp",
-   "buy_ask": 5.5919,
+   "buy_ask": 5.5647,
    "sell_venue": "Bitstamp",
-   "sell_bid": 5.5911,
-   "gross_pct": -0.014,
-   "net_pct": -2.014,
+   "sell_bid": 5.5637,
+   "gross_pct": -0.018,
+   "net_pct": -2.018,
    "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
-  {
-   "title": "XRP price up in next 15 mins? \u2014 Target Price: $0.7537",
-   "yes_ask": 0.999,
-   "no_ask": 0.002,
-   "total": 1.0013,
-   "ticker": "KXXRP15M-26DEC290730-30",
-   "close": "2026-12-29T12:30:00Z"
-  },
   {
    "title": "Will Mark Kelly be the top ActBlue fundraiser on Jan 1 at 10:00 AM ET?",
    "yes_ask": 0.002,
@@ -3946,44 +3906,12 @@
    "close": "2027-01-01T14:59:00Z"
   },
   {
-   "title": "BTC price up in next 15 mins? \u2014 Target Price: $48,282.79",
-   "yes_ask": 0.998,
-   "no_ask": 0.003,
-   "total": 1.0015,
-   "ticker": "KXBTC15M-26DEC290730-30",
-   "close": "2026-12-29T12:30:00Z"
-  },
-  {
-   "title": "WTI Oil price up in next 15 mins? \u2014 Target Price: $80.08",
-   "yes_ask": 0.004,
-   "no_ask": 0.997,
-   "total": 1.0016,
-   "ticker": "KXWTI15M-26DEC290730-30",
-   "close": "2026-12-29T12:30:00Z"
-  },
-  {
-   "title": "ETH price up in next 15 mins? \u2014 Target Price: $1,547.72",
-   "yes_ask": 0.98,
-   "no_ask": 0.021,
-   "total": 1.0039,
-   "ticker": "KXETH15M-26DEC290730-30",
-   "close": "2026-12-29T12:30:00Z"
-  },
-  {
-   "title": "Gold price up in next 15 mins? \u2014 Target Price: $3,590.34",
-   "yes_ask": 0.95,
-   "no_ask": 0.051,
-   "total": 1.0078,
-   "ticker": "KXGOLD15M-26DEC290730-30",
-   "close": "2026-12-29T12:30:00Z"
-  },
-  {
-   "title": "BNB price up in next 15 mins? \u2014 Target Price: $459.24",
-   "yes_ask": 0.92,
-   "no_ask": 0.081,
-   "total": 1.0115,
-   "ticker": "KXBNB15M-26DEC290730-30",
-   "close": "2026-12-29T12:30:00Z"
+   "title": "WTI Oil price up in next 15 mins? \u2014 Target Price: $79.77",
+   "yes_ask": 0.942,
+   "no_ask": 0.059,
+   "total": 1.0088,
+   "ticker": "KXWTI15M-26DEC290845-45",
+   "close": "2026-12-29T13:45:00Z"
   },
   {
    "title": "Nick Cousins: First Goalscorer",
@@ -4002,22 +3930,6 @@
    "close": "2027-01-01T00:00:00Z"
   },
   {
-   "title": "Will the temp in Coastal Los Angeles be above 55.99\u00b0 on Dec 29, 2026 at 8am EST? \u2014 56\u00b0 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXTEMPLAXHS-26DEC2908-T55.99",
-   "close": "2026-12-29T13:00:00Z"
-  },
-  {
-   "title": "Will the temp in New York City be above 38.99\u00b0 on Dec 29, 2026 at 8am EST? \u2014 39\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXTEMPNYCHS-26DEC2908-T38.99",
-   "close": "2026-12-29T13:00:00Z"
-  },
-  {
    "title": "Will it rain in Los Angeles on Dec 30, 2026?",
    "yes_ask": 0.99,
    "no_ask": 0.02,
@@ -4034,12 +3946,44 @@
    "close": "2027-01-01T01:00:00Z"
   },
   {
+   "title": "Shenzhen Leopards wins by over 10.5 points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXCBASPREAD-26DEC290635NINLEO-LEO11",
+   "close": "2026-12-31T11:35:00Z"
+  },
+  {
    "title": "Jaden Bradley: 1st Touchdown",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXNFLFIRSTTD-27JAN02WASJAC-WASJBRADLEY86",
    "close": "2027-01-04T21:30:00Z"
+  },
+  {
+   "title": "Los Angeles C wins by over 21.5 points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBASPREAD-26DEC29LACIND-LAC22",
+   "close": "2027-01-01T00:00:00Z"
+  },
+  {
+   "title": "Brent Crude Oil price up in next 15 mins? \u2014 Target Price: $87.78",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXBRENT15M-26DEC290845-45",
+   "close": "2026-12-29T13:45:00Z"
+  },
+  {
+   "title": "Which of these cryptocurrencies will have the highest return from Dec 29 - 8:30AM EST to 8:45AM EST? \u2014 XRP",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXCRYPTOLEAD15M-26DEC290845-XRP",
+   "close": "2026-12-29T13:45:00Z"
   },
   {
    "title": "UNC Asheville wins by over 6.5 points",
@@ -4058,35 +4002,11 @@
    "close": "2026-12-31T19:00:00Z"
   },
   {
-   "title": "Omar Knani wins",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXITFMATCH-26DEC29DORKNA-KNA",
-   "close": "2027-01-05T09:30:00Z"
-  },
-  {
-   "title": "Ivan Dorokhov wins",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXITFMATCH-26DEC29DORKNA-DOR",
-   "close": "2027-01-05T09:30:00Z"
-  },
-  {
    "title": "Will average **gas prices** be above $3.4000? \u2014 Above 3.4000",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXAAAGASW-27JAN04-3.4000",
-   "close": "2027-01-04T04:59:00Z"
-  },
-  {
-   "title": "Will average **gas prices** be above $3.2400? \u2014 Above 3.2400",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXAAAGASW-27JAN04-3.2400",
    "close": "2027-01-04T04:59:00Z"
   },
   {
@@ -4106,27 +4026,19 @@
    "close": "2026-12-31T15:00:00Z"
   },
   {
-   "title": "Will Diesel Price on January 4, 2027 be above $4.94?",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXDIESELW-27JAN04-T4.94",
-   "close": "2027-01-04T04:59:00Z"
-  },
-  {
-   "title": "Will Diesel Price on January 4, 2027 be above $4.92?",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXDIESELW-27JAN04-T4.92",
-   "close": "2027-01-04T04:59:00Z"
-  },
-  {
-   "title": "Will Diesel Price on January 4, 2027 be above $4.72?",
+   "title": "Will Bad Bunny have above 27M daily views at any point during December 28, 2026 - January 3, 2027?",
    "yes_ask": 0.99,
    "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXDIESELW-27JAN04-T4.72",
+   "ticker": "KXYTVIEWSW-BAD27JAN03-27.0M",
+   "close": "2027-01-05T15:00:00Z"
+  },
+  {
+   "title": "Will Diesel Price on January 4, 2027 be above $4.90?",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXDIESELW-27JAN04-T4.90",
    "close": "2027-01-04T04:59:00Z"
   },
   {
@@ -4146,12 +4058,12 @@
    "close": "2026-12-30T04:59:00Z"
   },
   {
-   "title": "Will the maximum temperature be <59\u00b0 on Dec 29, 2026? \u2014 58\u00b0 or below",
+   "title": "Will the maximum temperature be 51-52\u00b0 on Dec 29, 2026? \u2014 51\u00b0 to 52\u00b0",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXHIGHTSATX-26DEC29-T59",
-   "close": "2026-12-30T05:59:00Z"
+   "ticker": "KXHIGHTATL-26DEC29-B51.5",
+   "close": "2026-12-30T04:59:00Z"
   },
   {
    "title": "Will the maximum temperature be 47-48\u00b0 on Dec 29, 2026? \u2014 47\u00b0 to 48\u00b0",
@@ -4162,12 +4074,68 @@
    "close": "2026-12-30T07:59:00Z"
   },
   {
-   "title": "Will the maximum temperature be 55-56\u00b0 on Dec 29, 2026? \u2014 55\u00b0 to 56\u00b0",
+   "title": "Will the maximum temperature be <56\u00b0 on Dec 29, 2026? \u2014 55\u00b0 or below",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXHIGHTLV-26DEC29-B55.5",
+   "ticker": "KXHIGHTSFO-26DEC29-T56",
    "close": "2026-12-30T07:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <62\u00b0 on Dec 29, 2026? \u2014 61\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHLAX-26DEC29-T62",
+   "close": "2026-12-30T07:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be 66-67\u00b0 on Dec 29, 2026? \u2014 66\u00b0 to 67\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHLAX-26DEC29-B66.5",
+   "close": "2026-12-30T07:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <46\u00b0 on Dec 29, 2026? \u2014 45\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHPHIL-26DEC29-T46",
+   "close": "2026-12-30T04:59:00Z"
+  },
+  {
+   "title": "Will the maximum temperature be <58\u00b0 on Dec 29, 2026? \u2014 57\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXHIGHAUS-26DEC29-T58",
+   "close": "2026-12-30T05:59:00Z"
+  },
+  {
+   "title": "Bitcoin price range on Dec 29, 2026? \u2014 $50,250 to 50,499.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-26DEC2917-B50375",
+   "close": "2026-12-29T22:00:00Z"
+  },
+  {
+   "title": "Bitcoin price range on Dec 29, 2026? \u2014 $50,000 to 50,249.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-26DEC2917-B50125",
+   "close": "2026-12-29T22:00:00Z"
+  },
+  {
+   "title": "Bitcoin price range on Dec 29, 2026? \u2014 $46,250 to 46,499.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-26DEC2917-B46375",
+   "close": "2026-12-29T22:00:00Z"
   }
  ],
  "paper": {
