@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T22:38:37.289306+00:00",
- "kalshi_markets": 23760,
- "poly_markets": 2025,
+ "generated_at": "2026-12-30T23:18:47.447576+00:00",
+ "kalshi_markets": 23420,
+ "poly_markets": 2056,
  "matched": 6,
  "arbs_found": 1,
  "rows": [
@@ -9,13 +9,13 @@
    "kalshi_title": "Ekaterina Yashina / Ksenia Zaytseva wins",
    "poly_title": "W35 Pune: Ekaterina Yashina vs Ksenia Zaytseva",
    "match_score": 0.57,
-   "kalshi_yes": 0.86,
-   "kalshi_no": 0.22,
+   "kalshi_yes": 0.85,
+   "kalshi_no": 0.25,
    "poly_yes": 0.08,
    "poly_no": 0.94,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 0.3121,
-   "edge": 0.6879,
+   "total_cost": 0.3432,
+   "edge": 0.6568,
    "verdict": "not proven",
    "date_gap_hours": 3.0,
    "kalshi_close": "2027-01-07T07:00:00Z",
@@ -31,12 +31,12 @@
    "poly_title": "Tyrese Maxey: Points O/U 25.5",
    "match_score": 1.0,
    "kalshi_yes": 0.64,
-   "kalshi_no": 0.37,
+   "kalshi_no": 0.38,
    "poly_yes": 0.49,
-   "poly_no": 0.66,
+   "poly_no": 0.98,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 0.8764,
-   "edge": 0.1236,
+   "total_cost": 0.8865,
+   "edge": 0.1135,
    "verdict": "CHECK RULES",
    "date_gap_hours": 48.0,
    "kalshi_close": "2027-01-02T02:00:00Z",
@@ -51,22 +51,43 @@
    "kalshi_title": "AJ Dybantsa: 20+ points",
    "poly_title": "AJ Dybantsa: Points O/U 20.5",
    "match_score": 1.0,
-   "kalshi_yes": 0.51,
-   "kalshi_no": 0.5,
-   "poly_yes": 0.48,
-   "poly_no": 0.53,
+   "kalshi_yes": 0.5,
+   "kalshi_no": 0.51,
+   "poly_yes": 0.47,
+   "poly_no": 0.62,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 0.9976,
-   "edge": 0.0024,
+   "total_cost": 0.9975,
+   "edge": 0.0025,
    "verdict": "not proven",
    "date_gap_hours": 48.0,
    "kalshi_close": "2027-01-02T00:30:00Z",
    "poly_close": "2026-12-31T00:30:00Z",
-   "kalshi_volume": 3197.86,
-   "poly_volume24h": 1683.212054,
+   "kalshi_volume": 4612.83,
+   "poly_volume24h": 5166.58941,
    "close": "2027-01-02T00:30:00Z",
    "ticker": "KXNBAPTS-26DEC30WASTOR-WASADYBANTSA4-20",
    "slug": "nba-was-tor-2026-12-30-points-aj-dybantsa-20pt5"
+  },
+  {
+   "kalshi_title": "Will THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH be Top US Netflix Movie on Jan 4, 2027?",
+   "poly_title": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
+   "match_score": 0.75,
+   "kalshi_yes": 0.1,
+   "kalshi_no": 0.95,
+   "poly_yes": 0.055,
+   "poly_no": 0.972,
+   "combo": "Polymarket YES + Kalshi NO",
+   "total_cost": 1.0084,
+   "edge": -0.0084,
+   "verdict": "not proven",
+   "date_gap_hours": 24.0,
+   "kalshi_close": "2027-01-05T04:59:00Z",
+   "poly_close": "2027-01-06T04:59:00Z",
+   "kalshi_volume": 16466.91,
+   "poly_volume24h": 2449.788694,
+   "close": "2027-01-05T04:59:00Z",
+   "ticker": "KXNETFLIXRANKMOVIE-27JAN04-THE",
+   "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20270105"
   },
   {
    "kalshi_title": "Will Emily in Paris: Season 6 be Top Global Netflix Show on Jan 4, 2027?",
@@ -109,27 +130,6 @@
    "close": "2027-01-05T04:59:00Z",
    "ticker": "KXNETFLIXRANKMOVIEGLOBAL-27JAN04-THE",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20270105"
-  },
-  {
-   "kalshi_title": "Will THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH be Top US Netflix Movie on Jan 4, 2027?",
-   "poly_title": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
-   "match_score": 0.75,
-   "kalshi_yes": 0.12,
-   "kalshi_no": 0.93,
-   "poly_yes": 0.093,
-   "poly_no": 0.945,
-   "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0276,
-   "edge": -0.0276,
-   "verdict": "not proven",
-   "date_gap_hours": 24.0,
-   "kalshi_close": "2027-01-05T04:59:00Z",
-   "poly_close": "2027-01-06T04:59:00Z",
-   "kalshi_volume": 16192.11,
-   "poly_volume24h": 2327.628694,
-   "close": "2027-01-05T04:59:00Z",
-   "ticker": "KXNETFLIXRANKMOVIE-27JAN04-THE",
-   "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20270105"
   }
  ],
  "event_arbs": [
@@ -810,8 +810,8 @@
    "event": "KXRTICKET-28NOV07",
    "title": "2028 Republican Presidential ticket",
    "outcomes": 26,
-   "total_cost": 0.695,
-   "edge": 0.305,
+   "total_cost": 0.6846,
+   "edge": 0.3154,
    "titles": [
     "JD Vance and Marco Rubio",
     "JD Vance and Erika Kirk",
@@ -832,7 +832,7 @@
    "legs": [
     {
      "ticker": "KXRTICKET-28NOV07-JVANMRUB",
-     "yes_ask": 0.17
+     "yes_ask": 0.16
     },
     {
      "ticker": "KXRTICKET-28NOV07-JVANEKIR",
@@ -1594,8 +1594,8 @@
    "event": "KXVPRESNOMR-28",
    "title": "2028 Republican VP nominee",
    "outcomes": 34,
-   "total_cost": 0.922,
-   "edge": 0.078,
+   "total_cost": 0.9231,
+   "edge": 0.0769,
    "titles": [
     "J.D. Vance",
     "Donald J. Trump",
@@ -1628,7 +1628,7 @@
     },
     {
      "ticker": "KXVPRESNOMR-28-RDS",
-     "yes_ask": 0.026
+     "yes_ask": 0.027
     },
     {
      "ticker": "KXVPRESNOMR-28-RFK",
@@ -3264,124 +3264,132 @@
  ],
  "crypto": [
   {
+   "coin": "ETH",
+   "buy_venue": "Gemini",
+   "buy_ask": 1584.12,
+   "sell_venue": "Kraken",
+   "sell_bid": 1584.64,
+   "gross_pct": 0.033,
+   "net_pct": -1.967,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
    "coin": "BTC",
    "buy_venue": "Gemini",
-   "buy_ask": 49601.39,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 49611.87,
-   "gross_pct": 0.021,
-   "net_pct": -1.979,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ETH",
-   "buy_venue": "Kraken",
-   "buy_ask": 1584.04,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 1584.34,
-   "gross_pct": 0.019,
-   "net_pct": -1.981,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOT",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.5342,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.5343,
-   "gross_pct": 0.019,
-   "net_pct": -1.981,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "SOL",
-   "buy_venue": "Coinbase",
-   "buy_ask": 59.91,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 59.918,
-   "gross_pct": 0.013,
-   "net_pct": -1.987,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LTC",
-   "buy_venue": "Coinbase",
-   "buy_ask": 39.89,
+   "buy_ask": 49805.25,
    "sell_venue": "Kraken",
-   "sell_bid": 39.89,
-   "gross_pct": 0.0,
-   "net_pct": -2.0,
+   "sell_bid": 49816.0,
+   "gross_pct": 0.022,
+   "net_pct": -1.978,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "AVAX",
+   "buy_venue": "Kraken",
+   "buy_ask": 5.614,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 5.6146,
+   "gross_pct": 0.011,
+   "net_pct": -1.989,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOGE",
    "buy_venue": "Bitstamp",
-   "buy_ask": 0.046655,
+   "buy_ask": 0.046745,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.0467484,
+   "gross_pct": 0.007,
+   "net_pct": -1.993,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "SOL",
+   "buy_venue": "Gemini",
+   "buy_ask": 60.069,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.046654,
-   "gross_pct": -0.002,
-   "net_pct": -2.002,
+   "sell_bid": 60.071,
+   "gross_pct": 0.003,
+   "net_pct": -1.997,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "XRP",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.75415,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.75417,
+   "gross_pct": 0.003,
+   "net_pct": -1.997,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ADA",
    "buy_venue": "Kraken",
-   "buy_ask": 0.125073,
+   "buy_ask": 0.1252,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.12507,
-   "gross_pct": -0.002,
-   "net_pct": -2.002,
+   "sell_bid": 0.1252,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
    "venues": 3,
    "verdict": "not proven"
   },
   {
-   "coin": "XRP",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 0.75333,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.7533,
-   "gross_pct": -0.004,
-   "net_pct": -2.004,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.5971,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 5.5965,
-   "gross_pct": -0.011,
-   "net_pct": -2.011,
+   "coin": "LTC",
+   "buy_venue": "Gemini",
+   "buy_ask": 39.79,
+   "sell_venue": "Kraken",
+   "sell_bid": 39.79,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "LINK",
    "buy_venue": "Coinbase",
-   "buy_ask": 7.552,
-   "sell_venue": "Coinbase",
-   "sell_bid": 7.55,
-   "gross_pct": -0.026,
-   "net_pct": -2.026,
+   "buy_ask": 7.559,
+   "sell_venue": "Kraken",
+   "sell_bid": 7.55831,
+   "gross_pct": -0.009,
+   "net_pct": -2.009,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOT",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.5347,
+   "sell_venue": "Gemini",
+   "sell_bid": 0.5345,
+   "gross_pct": -0.037,
+   "net_pct": -2.037,
    "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
   {
-   "title": "Will the temp in Coastal Los Angeles be above 61.99\u00b0 on Dec 30, 2026 at 6pm EST? \u2014 62\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
+   "title": "Caleb Wilson player points escalator",
+   "yes_ask": 0.0279,
+   "no_ask": 0.9806,
+   "total": 1.0118,
+   "ticker": "KXNBAESCALATORPTS-26DEC30BOSCHI-CHICWILSON8",
+   "close": "2027-01-02T01:00:00Z"
+  },
+  {
+   "title": "Kentucky over 41.5 points scored",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXTEMPLAXHS-26DEC3018-T61.99",
-   "close": "2026-12-30T23:00:00Z"
+   "ticker": "KXNCAAFTEAMTOTAL-26DEC30PSUUK-UK42",
+   "close": "2027-01-01T20:00:00Z"
   },
   {
    "title": "Full Game: Over 70.5 points scored",
@@ -3390,14 +3398,6 @@
    "total": 1.0121,
    "ticker": "KXNCAAFTOTAL-26DEC30PSUUK-71",
    "close": "2027-01-01T20:00:00Z"
-  },
-  {
-   "title": "Dallas Mavericks (Lonzo) wins",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXEBASKETBALLGAME-26DEC301725LONZKYLE-LONZ",
-   "close": "2027-01-13T22:25:00Z"
   },
   {
    "title": "T.J. Hockenson: 3+ touchdowns",
@@ -3424,6 +3424,14 @@
    "close": "2027-01-02T03:00:00Z"
   },
   {
+   "title": "Jordan Eberle: 3+ goals",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLGOAL-26DEC30SEAVAN-SEAJEBERLE7-3",
+   "close": "2027-01-02T02:30:00Z"
+  },
+  {
    "title": "Konata Mumpfield: 3+ touchdowns",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -3438,6 +3446,30 @@
    "total": 1.0121,
    "ticker": "KXNFLTD-27JAN03NYGDAL-DALDPRESCOTT4-3",
    "close": "2027-01-05T18:00:00Z"
+  },
+  {
+   "title": "Tennessee Tech wins by over 33.5 points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNCAAMBSPREAD-26DEC30TNTCWOF-TNTC34",
+   "close": "2027-01-01T23:00:00Z"
+  },
+  {
+   "title": "Ryan Shea: First Goalscorer",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLFIRSTGOAL-26DEC30EDMBOS-EDMRSHEA6",
+   "close": "2027-01-02T00:30:00Z"
+  },
+  {
+   "title": "Jake Walman: First Goalscorer",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNHLFIRSTGOAL-26DEC30EDMBOS-EDMJWALMAN96",
+   "close": "2027-01-02T00:30:00Z"
   },
   {
    "title": "Alex Formenton: First Goalscorer",
@@ -3501,6 +3533,14 @@
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXDIESELD-26DEC31-T4.890",
+   "close": "2026-12-31T04:59:00Z"
+  },
+  {
+   "title": "Will Diesel Price on December 31, 2026 be above $4.885?",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXDIESELD-26DEC31-T4.885",
    "close": "2026-12-31T04:59:00Z"
   },
   {
@@ -3574,46 +3614,6 @@
    "total": 1.0121,
    "ticker": "KXHIGHTNOLA-26DEC31-T60",
    "close": "2027-01-01T05:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 50-51\u00b0 on Dec 31, 2026? \u2014 50\u00b0 to 51\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHPHIL-26DEC31-B50.5",
-   "close": "2027-01-01T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 44-45\u00b0 on Dec 31, 2026? \u2014 44\u00b0 to 45\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHPHIL-26DEC31-B44.5",
-   "close": "2027-01-01T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be <70\u00b0 on Dec 31, 2026? \u2014 69\u00b0 or below",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHMIA-26DEC31-T70",
-   "close": "2027-01-01T04:59:00Z"
-  },
-  {
-   "title": "Will the maximum temperature be 48-49\u00b0 on Dec 31, 2026? \u2014 48\u00b0 to 49\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHCHI-26DEC31-B48.5",
-   "close": "2027-01-01T05:59:00Z"
-  },
-  {
-   "title": "Brandin Podziemski: Triple Double",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBA3D-26DEC30HOUGSW-GSWBPODZIEMSKI2",
-   "close": "2027-01-02T03:00:00Z"
   }
  ],
  "paper": {
