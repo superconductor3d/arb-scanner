@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T09:00:45.570526+00:00",
- "kalshi_markets": 20094,
- "poly_markets": 2074,
+ "generated_at": "2026-12-31T09:52:58.080573+00:00",
+ "kalshi_markets": 20044,
+ "poly_markets": 2060,
  "matched": 3,
  "arbs_found": 0,
  "rows": [
@@ -33,10 +33,10 @@
    "kalshi_yes": 0.96,
    "kalshi_no": 0.08,
    "poly_yes": 0.95,
-   "poly_no": 0.08,
-   "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.0352,
-   "edge": -0.0352,
+   "poly_no": 0.07,
+   "combo": "Kalshi YES + Polymarket NO",
+   "total_cost": 1.0327,
+   "edge": -0.0327,
    "verdict": "not proven",
    "date_gap_hours": 24.0,
    "kalshi_close": "2027-01-05T04:59:00Z",
@@ -53,11 +53,11 @@
    "match_score": 0.75,
    "kalshi_yes": 0.93,
    "kalshi_no": 0.15,
-   "poly_yes": 0.9,
-   "poly_no": 0.13,
-   "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 1.059,
-   "edge": -0.059,
+   "poly_yes": 0.93,
+   "poly_no": 0.12,
+   "combo": "Kalshi YES + Polymarket NO",
+   "total_cost": 1.0546,
+   "edge": -0.0546,
    "verdict": "not proven",
    "date_gap_hours": 24.0,
    "kalshi_close": "2027-01-05T04:59:00Z",
@@ -439,8 +439,8 @@
    "event": "KXDTICKET-28NOV07",
    "title": "2028 Democratic Presidential ticket",
    "outcomes": 27,
-   "total_cost": 0.6885,
-   "edge": 0.3115,
+   "total_cost": 0.7332,
+   "edge": 0.2668,
    "titles": [
     "Gavin Newsom and Gretchen Whitmer",
     "Gavin Newsom and Alexandria Ocasio-Cortez",
@@ -465,7 +465,7 @@
     },
     {
      "ticker": "KXDTICKET-28NOV07-GNEWAOC",
-     "yes_ask": 0.02
+     "yes_ask": 0.029
     },
     {
      "ticker": "KXDTICKET-28NOV07-GNEWABES",
@@ -473,7 +473,7 @@
     },
     {
      "ticker": "KXDTICKET-28NOV07-GNEWJOSS",
-     "yes_ask": 0.021
+     "yes_ask": 0.037
     },
     {
      "ticker": "KXDTICKET-28NOV07-GNEWRGAL",
@@ -537,7 +537,7 @@
     },
     {
      "ticker": "KXDTICKET-28NOV07-PBUTGWHI",
-     "yes_ask": 0.03
+     "yes_ask": 0.037
     },
     {
      "ticker": "KXDTICKET-28NOV07-JSHAGWHI",
@@ -553,7 +553,7 @@
     },
     {
      "ticker": "KXDTICKET-28NOV07-KHARAOC",
-     "yes_ask": 0.02
+     "yes_ask": 0.03
     },
     {
      "ticker": "KXDTICKET-28NOV07-JOSSABES",
@@ -665,8 +665,8 @@
    "event": "KXRTICKET-28NOV07",
    "title": "2028 Republican Presidential ticket",
    "outcomes": 26,
-   "total_cost": 0.8208,
-   "edge": 0.1792,
+   "total_cost": 0.8453,
+   "edge": 0.1547,
    "titles": [
     "JD Vance and Marco Rubio",
     "JD Vance and Erika Kirk",
@@ -691,7 +691,7 @@
     },
     {
      "ticker": "KXRTICKET-28NOV07-JVANEKIR",
-     "yes_ask": 0.02
+     "yes_ask": 0.043
     },
     {
      "ticker": "KXRTICKET-28NOV07-MRUBJVAN",
@@ -962,8 +962,8 @@
    "event": "KXVPRESNOMR-28",
    "title": "2028 Republican VP nominee",
    "outcomes": 34,
-   "total_cost": 0.9115,
-   "edge": 0.0885,
+   "total_cost": 0.9136,
+   "edge": 0.0864,
    "titles": [
     "J.D. Vance",
     "Donald J. Trump",
@@ -1100,7 +1100,7 @@
     },
     {
      "ticker": "KXVPRESNOMR-28-TMAS",
-     "yes_ask": 0.028
+     "yes_ask": 0.03
     },
     {
      "ticker": "KXVPRESNOMR-28-MTG",
@@ -2131,66 +2131,66 @@
  ],
  "crypto": [
   {
-   "coin": "BTC",
+   "coin": "SOL",
    "buy_venue": "Gemini",
-   "buy_ask": 50885.74,
+   "buy_ask": 60.508,
    "sell_venue": "Kraken",
-   "sell_bid": 50903.4,
-   "gross_pct": 0.035,
-   "net_pct": -1.965,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOGE",
-   "buy_venue": "Gemini",
-   "buy_ask": 0.04798,
-   "sell_venue": "Kraken",
-   "sell_bid": 0.0479965,
-   "gross_pct": 0.034,
-   "net_pct": -1.966,
+   "sell_bid": 60.54,
+   "gross_pct": 0.053,
+   "net_pct": -1.947,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ETH",
    "buy_venue": "Gemini",
-   "buy_ask": 1633.01,
+   "buy_ask": 1633.67,
    "sell_venue": "Kraken",
-   "sell_bid": 1633.33,
+   "sell_bid": 1634.15,
+   "gross_pct": 0.029,
+   "net_pct": -1.971,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "BTC",
+   "buy_venue": "Coinbase",
+   "buy_ask": 50853.45,
+   "sell_venue": "Kraken",
+   "sell_bid": 50865.6,
+   "gross_pct": 0.024,
+   "net_pct": -1.976,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Gemini",
+   "buy_ask": 0.0479,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.0479095,
    "gross_pct": 0.02,
    "net_pct": -1.98,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "LTC",
+   "coin": "AVAX",
    "buy_venue": "Coinbase",
-   "buy_ask": 41.495,
-   "sell_venue": "Kraken",
-   "sell_bid": 41.5,
-   "gross_pct": 0.012,
-   "net_pct": -1.988,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "XRP",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.7611,
+   "buy_ask": 5.682,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.76115,
+   "sell_bid": 5.6824,
    "gross_pct": 0.007,
    "net_pct": -1.993,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "SOL",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 60.647,
-   "sell_venue": "Kraken",
-   "sell_bid": 60.65,
+   "coin": "XRP",
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.7589,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.75894,
    "gross_pct": 0.005,
    "net_pct": -1.995,
    "venues": 4,
@@ -2198,45 +2198,45 @@
   },
   {
    "coin": "ADA",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 0.12951,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.1295,
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.12926,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.12925,
    "gross_pct": -0.008,
    "net_pct": -2.008,
    "venues": 3,
    "verdict": "not proven"
   },
   {
-   "coin": "AVAX",
+   "coin": "LTC",
    "buy_venue": "Bitstamp",
-   "buy_ask": 5.7075,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 5.7066,
-   "gross_pct": -0.016,
-   "net_pct": -2.016,
+   "buy_ask": 41.415,
+   "sell_venue": "Kraken",
+   "sell_bid": 41.41,
+   "gross_pct": -0.012,
+   "net_pct": -2.012,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOT",
    "buy_venue": "Bitstamp",
-   "buy_ask": 0.54784,
+   "buy_ask": 0.54761,
    "sell_venue": "Kraken",
-   "sell_bid": 0.5477,
-   "gross_pct": -0.026,
-   "net_pct": -2.026,
+   "sell_bid": 0.5475,
+   "gross_pct": -0.02,
+   "net_pct": -2.02,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "LINK",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 7.7076,
-   "sell_venue": "Coinbase",
-   "sell_bid": 7.705,
-   "gross_pct": -0.034,
-   "net_pct": -2.034,
+   "buy_venue": "Coinbase",
+   "buy_ask": 7.695,
+   "sell_venue": "Kraken",
+   "sell_bid": 7.69279,
+   "gross_pct": -0.029,
+   "net_pct": -2.029,
    "venues": 4,
    "verdict": "not proven"
   }
@@ -2379,14 +2379,6 @@
    "close": "2026-12-31T22:00:00Z"
   },
   {
-   "title": "Bitcoin price range on Dec 31, 2026? \u2014 $48,250 to 48,499.99",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXBTC-26DEC3117-B48375",
-   "close": "2026-12-31T22:00:00Z"
-  },
-  {
    "title": "Ethereum price at Dec 31, 2026 at 5pm EST? \u2014 $1,510 or above",
    "yes_ask": 0.99,
    "no_ask": 0.02,
@@ -2481,6 +2473,14 @@
    "total": 1.0121,
    "ticker": "KXNFLFIRSTTD-27JAN03PHISF-PHIEMOORE19",
    "close": "2027-01-05T21:25:00Z"
+  },
+  {
+   "title": "Jalen Nailor: 2+ touchdowns",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNFLTD-27JAN03LVARI-LVJNAILOR9-2",
+   "close": "2027-01-05T21:05:00Z"
   }
  ],
  "paper": {
