@@ -1,37 +1,16 @@
 {
- "generated_at": "2027-01-02T03:46:20.020027+00:00",
- "kalshi_markets": 22879,
- "poly_markets": 2027,
- "matched": 2,
+ "generated_at": "2027-01-02T04:31:53.892954+00:00",
+ "kalshi_markets": 23046,
+ "poly_markets": 2063,
+ "matched": 1,
  "arbs_found": 0,
  "rows": [
-  {
-   "kalshi_title": "Will Yunchaokete Bu win the Cruz Hewitt vs Yunchaokete Bu match by a set score of 2-1? \u2014 Yunchaokete Bu wins 2-1",
-   "poly_title": "Set Handicap: Yunchaokete Bu (-1.5) vs Cruz Hewitt (+1.5)",
-   "match_score": 0.67,
-   "kalshi_yes": 0.66,
-   "kalshi_no": 0.4,
-   "poly_yes": 0.01,
-   "poly_no": 0.995,
-   "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 0.4269,
-   "edge": 0.5731,
-   "verdict": "not proven",
-   "date_gap_hours": 166.5,
-   "kalshi_close": "2027-01-16T00:00:00Z",
-   "poly_close": "2027-01-09T01:30:00Z",
-   "kalshi_volume": 5588.37,
-   "poly_volume24h": 3182.147883,
-   "close": "2027-01-16T00:00:00Z",
-   "ticker": "KXATPEXACTMATCH-27JAN01HEWYUN-YUN21",
-   "slug": "atp-hewitt-bu-2027-01-01-set-handicap-away-1pt5"
-  },
   {
    "kalshi_title": "Will Philip Sekulic win the Titouan Droguet vs Philip Sekulic match by a set score of 2-1? \u2014 Philip Sekulic wins 2-1",
    "poly_title": "Set Handicap: Titouan Droguet (-1.5) vs Philip Sekulic (+1.5)",
    "match_score": 0.67,
    "kalshi_yes": 0.12,
-   "kalshi_no": 0.9,
+   "kalshi_no": 0.91,
    "poly_yes": 0.56,
    "poly_no": 0.47,
    "combo": "Kalshi YES + Polymarket NO",
@@ -605,8 +584,8 @@
    "event": "KXDTICKET-28NOV07",
    "title": "2028 Democratic Presidential ticket",
    "outcomes": 27,
-   "total_cost": 0.6506,
-   "edge": 0.3494,
+   "total_cost": 0.6484,
+   "edge": 0.3516,
    "titles": [
     "Gavin Newsom and Gretchen Whitmer",
     "Gavin Newsom and Alexandria Ocasio-Cortez",
@@ -643,7 +622,7 @@
     },
     {
      "ticker": "KXDTICKET-28NOV07-GNEWRGAL",
-     "yes_ask": 0.019
+     "yes_ask": 0.018
     },
     {
      "ticker": "KXDTICKET-28NOV07-GNEWPBUT",
@@ -723,7 +702,7 @@
     },
     {
      "ticker": "KXDTICKET-28NOV07-JOSSABES",
-     "yes_ask": 0.038
+     "yes_ask": 0.037
     },
     {
      "ticker": "KXDTICKET-28NOV07-JOSSPBUT",
@@ -971,8 +950,8 @@
    "event": "KXXISUCCESSOR-45JAN01",
    "title": "Who will be named as Xi Jinping's successor?",
    "outcomes": 16,
-   "total_cost": 0.7648,
-   "edge": 0.2352,
+   "total_cost": 0.7543,
+   "edge": 0.2457,
    "titles": [
     "Ding Xuexiang",
     "Chen Jining",
@@ -1001,7 +980,7 @@
     },
     {
      "ticker": "KXXISUCCESSOR-45JAN01-LQIA",
-     "yes_ask": 0.18
+     "yes_ask": 0.17
     },
     {
      "ticker": "KXXISUCCESSOR-45JAN01-CQI",
@@ -2493,140 +2472,11 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXDPRESPRIMARY-28TN",
-   "title": "Tennessee Democratic presidential primary winner?",
-   "outcomes": 15,
-   "total_cost": 1.0078,
-   "edge": -0.0078,
-   "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
-   ],
-   "legs": [
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-JOSS",
-     "yes_ask": 0.21
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-AOC",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-GNEW",
-     "yes_ask": 0.09
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-PBUT",
-     "yes_ask": 0.063
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-ABES",
-     "yes_ask": 0.06
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-JSHA",
-     "yes_ask": 0.083
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-KHAR",
-     "yes_ask": 0.079
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-JTAL",
-     "yes_ask": 0.024
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-MKEL",
-     "yes_ask": 0.044
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-AELS",
-     "yes_ask": 0.046
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-RWAR",
-     "yes_ask": 0.056
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-WMOO",
-     "yes_ask": 0.051
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-JPRI",
-     "yes_ask": 0.037
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-RKHA",
-     "yes_ask": 0.041
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28TN-REMA",
-     "yes_ask": 0.043
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXRPRESPRIMARY-28TN",
-   "title": "Tennessee Republican presidential primary winner?",
-   "outcomes": 6,
-   "total_cost": 1.0085,
-   "edge": -0.0085,
-   "titles": [
-    "J.D. Vance",
-    "Marco Rubio",
-    "Ron DeSantis",
-    "Tucker Carlson",
-    "Thomas Massie",
-    "John McEntee"
-   ],
-   "legs": [
-    {
-     "ticker": "KXRPRESPRIMARY-28TN-JVAN",
-     "yes_ask": 0.32
-    },
-    {
-     "ticker": "KXRPRESPRIMARY-28TN-MRUB",
-     "yes_ask": 0.24
-    },
-    {
-     "ticker": "KXRPRESPRIMARY-28TN-RDES",
-     "yes_ask": 0.19
-    },
-    {
-     "ticker": "KXRPRESPRIMARY-28TN-TCAR",
-     "yes_ask": 0.073
-    },
-    {
-     "ticker": "KXRPRESPRIMARY-28TN-TMAS",
-     "yes_ask": 0.065
-    },
-    {
-     "ticker": "KXRPRESPRIMARY-28TN-JMCE",
-     "yes_ask": 0.068
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXDPRESPRIMARY-28NE",
    "title": "Nebraska Democratic presidential primary winner?",
    "outcomes": 15,
-   "total_cost": 1.0086,
-   "edge": -0.0086,
+   "total_cost": 1.0065,
+   "edge": -0.0065,
    "titles": [
     "Jon Ossoff",
     "Alexandria Ocasio-Cortez",
@@ -2675,7 +2525,7 @@
     },
     {
      "ticker": "KXDPRESPRIMARY-28NE-JTAL",
-     "yes_ask": 0.052
+     "yes_ask": 0.05
     },
     {
      "ticker": "KXDPRESPRIMARY-28NE-MKEL",
@@ -2704,6 +2554,48 @@
     {
      "ticker": "KXDPRESPRIMARY-28NE-REMA",
      "yes_ask": 0.039
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXRPRESPRIMARY-28TN",
+   "title": "Tennessee Republican presidential primary winner?",
+   "outcomes": 6,
+   "total_cost": 1.0085,
+   "edge": -0.0085,
+   "titles": [
+    "J.D. Vance",
+    "Marco Rubio",
+    "Ron DeSantis",
+    "Tucker Carlson",
+    "Thomas Massie",
+    "John McEntee"
+   ],
+   "legs": [
+    {
+     "ticker": "KXRPRESPRIMARY-28TN-JVAN",
+     "yes_ask": 0.32
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28TN-MRUB",
+     "yes_ask": 0.24
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28TN-RDES",
+     "yes_ask": 0.19
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28TN-TCAR",
+     "yes_ask": 0.073
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28TN-TMAS",
+     "yes_ask": 0.065
+    },
+    {
+     "ticker": "KXRPRESPRIMARY-28TN-JMCE",
+     "yes_ask": 0.068
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -3090,148 +2982,140 @@
  ],
  "crypto": [
   {
+   "coin": "AVAX",
+   "buy_venue": "Gemini",
+   "buy_ask": 5.306,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 5.3084,
+   "gross_pct": 0.045,
+   "net_pct": -1.955,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
    "coin": "XRP",
    "buy_venue": "Kraken",
-   "buy_ask": 0.7233,
+   "buy_ask": 0.72143,
    "sell_venue": "Bitstamp",
-   "sell_bid": 0.72359,
-   "gross_pct": 0.04,
-   "net_pct": -1.96,
+   "sell_bid": 0.72155,
+   "gross_pct": 0.017,
+   "net_pct": -1.983,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ETH",
+   "buy_venue": "Coinbase",
+   "buy_ask": 1535.84,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 1536.0,
+   "gross_pct": 0.01,
+   "net_pct": -1.99,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "BTC",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 47291.23,
+   "buy_venue": "Coinbase",
+   "buy_ask": 47058.5,
    "sell_venue": "Kraken",
-   "sell_bid": 47304.9,
-   "gross_pct": 0.029,
-   "net_pct": -1.971,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOGE",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 0.043846,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.04385,
+   "sell_bid": 47062.8,
    "gross_pct": 0.009,
    "net_pct": -1.991,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "ETH",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 1543.78,
-   "sell_venue": "Kraken",
-   "sell_bid": 1543.91,
-   "gross_pct": 0.008,
-   "net_pct": -1.992,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LINK",
-   "buy_venue": "Coinbase",
-   "buy_ask": 7.169,
-   "sell_venue": "Kraken",
-   "sell_bid": 7.16918,
-   "gross_pct": 0.003,
-   "net_pct": -1.997,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "SOL",
-   "buy_venue": "Kraken",
-   "buy_ask": 58.12,
-   "sell_venue": "Coinbase",
-   "sell_bid": 58.12,
-   "gross_pct": 0.0,
-   "net_pct": -2.0,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
    "coin": "ADA",
    "buy_venue": "Bitstamp",
-   "buy_ask": 0.12121,
+   "buy_ask": 0.12005,
    "sell_venue": "Coinbase",
-   "sell_bid": 0.12121,
+   "sell_bid": 0.12005,
    "gross_pct": 0.0,
    "net_pct": -2.0,
    "venues": 3,
    "verdict": "not proven"
   },
   {
-   "coin": "AVAX",
-   "buy_venue": "Gemini",
-   "buy_ask": 5.338,
+   "coin": "SOL",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 57.731,
    "sell_venue": "Coinbase",
-   "sell_bid": 5.338,
-   "gross_pct": 0.0,
-   "net_pct": -2.0,
+   "sell_bid": 57.73,
+   "gross_pct": -0.002,
+   "net_pct": -2.002,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "LTC",
    "buy_venue": "Kraken",
-   "buy_ask": 38.62,
+   "buy_ask": 38.55,
    "sell_venue": "Coinbase",
-   "sell_bid": 38.611,
-   "gross_pct": -0.023,
-   "net_pct": -2.023,
+   "sell_bid": 38.549,
+   "gross_pct": -0.003,
+   "net_pct": -2.003,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LINK",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 7.1207,
+   "sell_venue": "Kraken",
+   "sell_bid": 7.12039,
+   "gross_pct": -0.004,
+   "net_pct": -2.004,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.0437462,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.043744,
+   "gross_pct": -0.005,
+   "net_pct": -2.005,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "DOT",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.505,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.5046,
-   "gross_pct": -0.079,
-   "net_pct": -2.079,
+   "buy_venue": "Kraken",
+   "buy_ask": 0.5012,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.5011,
+   "gross_pct": -0.02,
+   "net_pct": -2.02,
    "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
   {
-   "title": "Jabari Smith Jr. player threes escalator",
-   "yes_ask": 0.026,
-   "no_ask": 0.9741,
-   "total": 1.0037,
-   "ticker": "KXNBAESCALATOR3PT-27JAN01DALHOU-HOUJSMITH10",
-   "close": "2027-01-04T01:30:00Z"
+   "title": "Payton Pritchard player points escalator",
+   "yes_ask": 0.01,
+   "no_ask": 0.9939,
+   "total": 1.0051,
+   "ticker": "KXNBAESCALATORPTS-27JAN01BOSUTA-BOSPPRITCHARD11",
+   "close": "2027-01-04T02:30:00Z"
   },
   {
-   "title": "Will the temp in New York City be above 30.99\u00b0 on Jan 1, 2027 at 11pm EST? \u2014 31\u00b0 or above",
+   "title": "Will the temp in New York City be above 30.99\u00b0 on Jan 2, 2027 at 12am EST? \u2014 31\u00b0 or above",
    "yes_ask": 0.99,
    "no_ask": 0.02,
    "total": 1.0121,
-   "ticker": "KXTEMPNYCHS-27JAN0123-T30.99",
-   "close": "2027-01-02T04:00:00Z"
+   "ticker": "KXTEMPNYCHS-27JAN0200-T30.99",
+   "close": "2027-01-02T05:00:00Z"
   },
   {
-   "title": "Houston over 98.5 points scored",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXNBATEAMTOTAL-27JAN01DALHOU-HOU99",
-   "close": "2027-01-04T01:30:00Z"
-  },
-  {
-   "title": "Tari Eason: 20+ points",
+   "title": "Will the temp in Miami be above 61.99\u00b0 on Jan 2, 2027 at 12am EST? \u2014 62\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBAPTS-27JAN01DALHOU-HOUTEASON17-20",
-   "close": "2027-01-04T01:30:00Z"
+   "ticker": "KXTEMPMIAH-27JAN0200-T61.99",
+   "close": "2027-01-02T05:00:00Z"
   },
   {
    "title": "Baylor Scheierman: Double Double",
@@ -3250,44 +3134,36 @@
    "close": "2027-01-04T06:30:00Z"
   },
   {
-   "title": "Sam Hauser: 5+ threes",
+   "title": "Over 134.5 points scored",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXKBLTOTAL-27JAN020000SONDAE-135",
+   "close": "2027-01-04T05:00:00Z"
+  },
+  {
+   "title": "Sam Hauser: 3+ threes",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSSHAUSER30-5",
+   "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSSHAUSER30-3",
    "close": "2027-01-04T02:30:00Z"
   },
   {
-   "title": "Baylor Scheierman: 5+ threes",
+   "title": "Baylor Scheierman: 3+ threes",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSBSCHEIERMAN55-5",
+   "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSBSCHEIERMAN55-3",
    "close": "2027-01-04T02:30:00Z"
   },
   {
-   "title": "Baylor Scheierman: 4+ threes",
+   "title": "Keyonte George: 30+ points",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSBSCHEIERMAN55-4",
+   "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-30",
    "close": "2027-01-04T02:30:00Z"
-  },
-  {
-   "title": "Sam Hauser: 15+ points",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSSHAUSER30-15",
-   "close": "2027-01-04T02:30:00Z"
-  },
-  {
-   "title": "Naji Marshall: 2+ combined steals and blocks",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBASTOCK-27JAN01DALHOU-DALNMARSHALL3-2",
-   "close": "2027-01-04T01:30:00Z"
   },
   {
    "title": "Final score Draw 2-2?",
@@ -3378,6 +3254,22 @@
    "close": "2027-01-03T06:59:00Z"
   },
   {
+   "title": "Bitcoin price range on Jan 8, 2027? \u2014 $41,500 to 41,999.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-27JAN0817-B41750",
+   "close": "2027-01-08T22:00:00Z"
+  },
+  {
+   "title": "Bitcoin price range on Jan 8, 2027? \u2014 $41,000 to 41,499.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-27JAN0817-B41250",
+   "close": "2027-01-08T22:00:00Z"
+  },
+  {
    "title": "Bitcoin price on Jan 8, 2027? \u2014 $36,500 or above",
    "yes_ask": 0.99,
    "no_ask": 0.02,
@@ -3402,6 +3294,14 @@
    "close": "2027-01-02T22:00:00Z"
   },
   {
+   "title": "Bitcoin price range on Jan 2, 2027? \u2014 $49,000 to 49,249.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-27JAN0217-B49125",
+   "close": "2027-01-02T22:00:00Z"
+  },
+  {
    "title": "Bitcoin price range on Jan 2, 2027? \u2014 $45,000 to 45,249.99",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -3418,27 +3318,19 @@
    "close": "2027-01-02T22:00:00Z"
   },
   {
+   "title": "Bitcoin price range on Jan 2, 2027? \u2014 $44,500 to 44,749.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-27JAN0217-B44625",
+   "close": "2027-01-02T22:00:00Z"
+  },
+  {
    "title": "Ripple price at Jan 2, 2027 at 5pm EST? \u2014 $0.75991 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXXRPD-27JAN0217-T0.7599",
-   "close": "2027-01-02T22:00:00Z"
-  },
-  {
-   "title": "Bitcoin price on Jan 2, 2027? \u2014 $50,500 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXBTCD-27JAN0217-T50499.99",
-   "close": "2027-01-02T22:00:00Z"
-  },
-  {
-   "title": "Bitcoin price on Jan 2, 2027? \u2014 $50,250 or above",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXBTCD-27JAN0217-T50249.99",
    "close": "2027-01-02T22:00:00Z"
   }
  ],
