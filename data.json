@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T11:45:27.952703+00:00",
- "kalshi_markets": 26114,
- "poly_markets": 2067,
+ "generated_at": "2027-01-02T12:20:04.631016+00:00",
+ "kalshi_markets": 27342,
+ "poly_markets": 2051,
  "matched": 2,
  "arbs_found": 0,
  "rows": [
@@ -11,11 +11,11 @@
    "match_score": 1.0,
    "kalshi_yes": 0.98,
    "kalshi_no": 0.04,
-   "poly_yes": 0.56,
-   "poly_no": 0.48,
+   "poly_yes": 0.57,
+   "poly_no": 0.47,
    "combo": "Polymarket YES + Kalshi NO",
-   "total_cost": 0.6027,
-   "edge": 0.3973,
+   "total_cost": 0.6127,
+   "edge": 0.3873,
    "verdict": "not proven",
    "date_gap_hours": 48.0,
    "kalshi_close": "2027-01-05T01:00:00Z",
@@ -3120,93 +3120,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXDPRESPRIMARY-28FL",
-   "title": "Florida Democratic presidential primary winner?",
-   "outcomes": 15,
-   "total_cost": 1.0098,
-   "edge": -0.0098,
-   "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
-   ],
-   "legs": [
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-JOSS",
-     "yes_ask": 0.26
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-AOC",
-     "yes_ask": 0.025
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-GNEW",
-     "yes_ask": 0.097
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-PBUT",
-     "yes_ask": 0.075
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-ABES",
-     "yes_ask": 0.059
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-JSHA",
-     "yes_ask": 0.059
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-KHAR",
-     "yes_ask": 0.078
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-JTAL",
-     "yes_ask": 0.028
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-MKEL",
-     "yes_ask": 0.031
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-AELS",
-     "yes_ask": 0.036
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-RWAR",
-     "yes_ask": 0.052
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-WMOO",
-     "yes_ask": 0.039
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-JPRI",
-     "yes_ask": 0.052
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-RKHA",
-     "yes_ask": 0.035
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28FL-REMA",
-     "yes_ask": 0.024
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXRPRESPRIMARY-28NM",
    "title": "New Mexico Republican presidential primary winner?",
    "outcomes": 6,
@@ -3383,93 +3296,6 @@
     {
      "ticker": "KXDPRESPRIMARY-28WA-REMA",
      "yes_ask": 0.04
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXDPRESPRIMARY-28AL",
-   "title": "Alabama Democratic presidential primary winner?",
-   "outcomes": 15,
-   "total_cost": 1.0146,
-   "edge": -0.0146,
-   "titles": [
-    "Jon Ossoff",
-    "Alexandria Ocasio-Cortez",
-    "Gavin Newsom",
-    "Pete Buttigieg",
-    "Andy Beshear",
-    "Josh Shapiro",
-    "Kamala Harris",
-    "James Talarico",
-    "Mark Kelly",
-    "Abdul El-Sayed",
-    "Raphael Warnock",
-    "Wes Moore",
-    "J.B. Pritzker",
-    "Ro Khanna",
-    "Rahm Emanuel"
-   ],
-   "legs": [
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-JOSS",
-     "yes_ask": 0.23
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-AOC",
-     "yes_ask": 0.027
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-GNEW",
-     "yes_ask": 0.065
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-PBUT",
-     "yes_ask": 0.06
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-ABES",
-     "yes_ask": 0.039
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-JSHA",
-     "yes_ask": 0.045
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-KHAR",
-     "yes_ask": 0.12
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-JTAL",
-     "yes_ask": 0.035
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-MKEL",
-     "yes_ask": 0.029
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-AELS",
-     "yes_ask": 0.045
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-RWAR",
-     "yes_ask": 0.081
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-WMOO",
-     "yes_ask": 0.064
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-JPRI",
-     "yes_ask": 0.047
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-RKHA",
-     "yes_ask": 0.032
-    },
-    {
-     "ticker": "KXDPRESPRIMARY-28AL-REMA",
-     "yes_ask": 0.035
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -3851,112 +3677,112 @@
  ],
  "crypto": [
   {
-   "coin": "DOT",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.4971,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.4977,
-   "gross_pct": 0.121,
-   "net_pct": -1.879,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOGE",
-   "buy_venue": "Kraken",
-   "buy_ask": 0.043764,
-   "sell_venue": "Gemini",
-   "sell_bid": 0.0438,
-   "gross_pct": 0.082,
-   "net_pct": -1.918,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
    "coin": "SOL",
    "buy_venue": "Gemini",
-   "buy_ask": 57.52,
+   "buy_ask": 57.602,
    "sell_venue": "Bitstamp",
-   "sell_bid": 57.551,
-   "gross_pct": 0.054,
-   "net_pct": -1.946,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "BTC",
-   "buy_venue": "Kraken",
-   "buy_ask": 47093.6,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 47100.96,
-   "gross_pct": 0.016,
-   "net_pct": -1.984,
+   "sell_bid": 57.631,
+   "gross_pct": 0.05,
+   "net_pct": -1.95,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ETH",
    "buy_venue": "Gemini",
-   "buy_ask": 1527.8,
+   "buy_ask": 1531.01,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 1531.73,
+   "gross_pct": 0.047,
+   "net_pct": -1.953,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "AVAX",
+   "buy_venue": "Gemini",
+   "buy_ask": 5.279,
    "sell_venue": "Coinbase",
-   "sell_bid": 1527.92,
-   "gross_pct": 0.008,
-   "net_pct": -1.992,
+   "sell_bid": 5.28,
+   "gross_pct": 0.019,
+   "net_pct": -1.981,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "BTC",
+   "buy_venue": "Kraken",
+   "buy_ask": 47092.9,
+   "sell_venue": "Coinbase",
+   "sell_bid": 47101.0,
+   "gross_pct": 0.017,
+   "net_pct": -1.983,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.0438682,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.04387,
+   "gross_pct": 0.004,
+   "net_pct": -1.996,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "XRP",
    "buy_venue": "Kraken",
-   "buy_ask": 0.71974,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.7198,
-   "gross_pct": 0.008,
-   "net_pct": -1.992,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ADA",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 0.11754,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.11753,
-   "gross_pct": -0.009,
-   "net_pct": -2.009,
-   "venues": 3,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "AVAX",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 5.289,
+   "buy_ask": 0.72083,
    "sell_venue": "Bitstamp",
-   "sell_bid": 5.2884,
-   "gross_pct": -0.011,
-   "net_pct": -2.011,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "LINK",
-   "buy_venue": "Coinbase",
-   "buy_ask": 7.087,
-   "sell_venue": "Kraken",
-   "sell_bid": 7.08608,
-   "gross_pct": -0.013,
-   "net_pct": -2.013,
+   "sell_bid": 0.72082,
+   "gross_pct": -0.001,
+   "net_pct": -2.001,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "LTC",
    "buy_venue": "Kraken",
-   "buy_ask": 38.4,
+   "buy_ask": 38.48,
    "sell_venue": "Coinbase",
-   "sell_bid": 38.392,
-   "gross_pct": -0.021,
-   "net_pct": -2.021,
+   "sell_bid": 38.479,
+   "gross_pct": -0.003,
+   "net_pct": -2.003,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ADA",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.117702,
+   "sell_venue": "Coinbase",
+   "sell_bid": 0.11768,
+   "gross_pct": -0.019,
+   "net_pct": -2.019,
+   "venues": 3,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "LINK",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 7.0819,
+   "sell_venue": "Kraken",
+   "sell_bid": 7.0802,
+   "gross_pct": -0.024,
+   "net_pct": -2.024,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOT",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.498,
+   "sell_venue": "Coinbase",
+   "sell_bid": 0.4978,
+   "gross_pct": -0.04,
+   "net_pct": -2.04,
    "venues": 4,
    "verdict": "not proven"
   }
@@ -4019,6 +3845,14 @@
    "close": "2027-01-05T00:00:00Z"
   },
   {
+   "title": "Guangdong Southern Tigers wins by over 22.5 points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXCBASPREAD-27JAN020635BRFGST-GST23",
+   "close": "2027-01-04T11:35:00Z"
+  },
+  {
    "title": "James Harden: Triple Double",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -4064,14 +3898,6 @@
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXTRUMPAPPROVE-27JAN02-E38.0",
-   "close": "2027-01-02T17:59:00Z"
-  },
-  {
-   "title": "Will Trump's RCP approval average be above 38.2 on Jan 2, 2027? \u2014 Above 38.2%",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXTRUMPAPPROVE-27JAN02-A38.2",
    "close": "2027-01-02T17:59:00Z"
   },
   {
@@ -4147,14 +3973,6 @@
    "close": "2027-01-03T04:59:00Z"
   },
   {
-   "title": "Will the maximum temperature be 46-47\u00b0 on Jan 2, 2027? \u2014 46\u00b0 to 47\u00b0",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXHIGHNY-27JAN02-B46.5",
-   "close": "2027-01-03T04:59:00Z"
-  },
-  {
    "title": "Will the minimum temperature be <45\u00b0 on Jan 2, 2027? \u2014 44\u00b0 or below",
    "yes_ask": 0.02,
    "no_ask": 0.99,
@@ -4163,44 +3981,52 @@
    "close": "2027-01-03T06:59:00Z"
   },
   {
-   "title": "Kowloon City wins by more than 2.5 goals?",
+   "title": "Will the minimum temperature be <30\u00b0 on Jan 2, 2027? \u2014 29\u00b0 or below",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXHKPLSPREAD-27JAN02KOWSHA-KOW3",
-   "close": "2027-01-04T10:00:00Z"
+   "ticker": "KXLOWTSEA-27JAN02-T30",
+   "close": "2027-01-03T07:59:00Z"
   },
   {
-   "title": "Over 129.5 points scored",
+   "title": "Will the minimum temperature be 54-55\u00b0 on Jan 2, 2027? \u2014 54\u00b0 to 55\u00b0",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXLOWTMIA-27JAN02-B54.5",
+   "close": "2027-01-03T04:59:00Z"
+  },
+  {
+   "title": "Will the temp in Chicago Metro Area be above 35.99\u00b0 on Jan 2, 2027 at 8am EST? \u2014 36\u00b0 or above",
    "yes_ask": 0.98,
    "no_ask": 0.03,
    "total": 1.0135,
-   "ticker": "KXCBATOTAL-27JAN020635LEOZGB-130",
+   "ticker": "KXTEMPCHIHS-27JAN0208-T35.99",
+   "close": "2027-01-02T13:00:00Z"
+  },
+  {
+   "title": "Will the temp in New York City be above 33.99\u00b0 on Jan 2, 2027 at 8am EST? \u2014 34\u00b0 or above",
+   "yes_ask": 0.98,
+   "no_ask": 0.03,
+   "total": 1.0135,
+   "ticker": "KXTEMPNYCHS-27JAN0208-T33.99",
+   "close": "2027-01-02T13:00:00Z"
+  },
+  {
+   "title": "Diogo Dalot: 1+ goals",
+   "yes_ask": 0.03,
+   "no_ask": 0.98,
+   "total": 1.0135,
+   "ticker": "KXEPLGOAL-27JAN02BRIMUN-MUNDDALOT2-1",
+   "close": "2027-01-04T12:30:00Z"
+  },
+  {
+   "title": "Over 169.5 points scored",
+   "yes_ask": 0.98,
+   "no_ask": 0.03,
+   "total": 1.0135,
+   "ticker": "KXCBATOTAL-27JAN020635LIAFST-170",
    "close": "2027-01-04T11:35:00Z"
-  },
-  {
-   "title": "Karl-Anthony Towns: Triple Double",
-   "yes_ask": 0.03,
-   "no_ask": 0.98,
-   "total": 1.0135,
-   "ticker": "KXNBA3DPROT-27JAN02NYKDEN-NYKKTOWNS32",
-   "close": "2027-01-04T22:00:00Z"
-  },
-  {
-   "title": "Charlotte wins by over 25.5 points",
-   "yes_ask": 0.03,
-   "no_ask": 0.98,
-   "total": 1.0135,
-   "ticker": "KXNBASPREAD-27JAN02CLECHA-CHA26",
-   "close": "2027-01-04T18:00:00Z"
-  },
-  {
-   "title": "Los Angeles L wins by over 33.5 points",
-   "yes_ask": 0.03,
-   "no_ask": 0.98,
-   "total": 1.0135,
-   "ticker": "KXNBASPREAD-27JAN02LALCHI-LAL34",
-   "close": "2027-01-05T01:00:00Z"
   }
  ],
  "paper": {
