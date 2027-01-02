@@ -1,47 +1,26 @@
 {
- "generated_at": "2027-01-02T01:15:08.255465+00:00",
- "kalshi_markets": 23997,
- "poly_markets": 2026,
- "matched": 2,
+ "generated_at": "2027-01-02T02:09:38.350784+00:00",
+ "kalshi_markets": 23609,
+ "poly_markets": 2030,
+ "matched": 1,
  "arbs_found": 0,
  "rows": [
-  {
-   "kalshi_title": "Nikola Vu\u010devi\u0107: 20+ points",
-   "poly_title": "Nikola Vu\u010devi\u0107: Points O/U 9.5",
-   "match_score": 0.8,
-   "kalshi_yes": 0.05,
-   "kalshi_no": 0.96,
-   "poly_yes": 0.58,
-   "poly_no": 0.59,
-   "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 0.6434,
-   "edge": 0.3566,
-   "verdict": "not proven",
-   "date_gap_hours": 48.0,
-   "kalshi_close": "2027-01-04T00:30:00Z",
-   "poly_close": "2027-01-02T00:30:00Z",
-   "kalshi_volume": 636.67,
-   "poly_volume24h": 1525.0,
-   "close": "2027-01-04T00:30:00Z",
-   "ticker": "KXNBAPTS-27JAN01ORLDET-ORLNVUCEVIC9-20",
-   "slug": "nba-orl-det-2027-01-01-points-nikola-vucevic-9pt5"
-  },
   {
    "kalshi_title": "Will Cruz Hewitt win the Cruz Hewitt vs Yunchaokete Bu match by a set score of 2-1? \u2014 Cruz Hewitt wins 2-1",
    "poly_title": "Set Handicap: Yunchaokete Bu (-1.5) vs Cruz Hewitt (+1.5)",
    "match_score": 0.67,
-   "kalshi_yes": 0.13,
-   "kalshi_no": 0.94,
+   "kalshi_yes": 0.11,
+   "kalshi_no": 0.91,
    "poly_yes": 0.52,
    "poly_no": 0.51,
    "combo": "Kalshi YES + Polymarket NO",
-   "total_cost": 0.648,
-   "edge": 0.352,
+   "total_cost": 0.6269,
+   "edge": 0.3731,
    "verdict": "not proven",
    "date_gap_hours": 166.5,
    "kalshi_close": "2027-01-16T00:00:00Z",
    "poly_close": "2027-01-09T01:30:00Z",
-   "kalshi_volume": 0.0,
+   "kalshi_volume": 2900.0,
    "poly_volume24h": 2541.499216,
    "close": "2027-01-16T00:00:00Z",
    "ticker": "KXATPEXACTMATCH-27JAN01HEWYUN-HEW21",
@@ -367,43 +346,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXNEXTATLFED-30JAN01",
-   "title": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
-   "outcomes": 5,
-   "total_cost": 0.5726,
-   "edge": 0.4274,
-   "titles": [
-    "Rebecca Patterson",
-    "Michael Faulkender",
-    "Marc Sumerlin",
-    "Paula Tkac",
-    "David Altig"
-   ],
-   "legs": [
-    {
-     "ticker": "KXNEXTATLFED-30JAN01-RPAT",
-     "yes_ask": 0.09
-    },
-    {
-     "ticker": "KXNEXTATLFED-30JAN01-MFAU",
-     "yes_ask": 0.2
-    },
-    {
-     "ticker": "KXNEXTATLFED-30JAN01-MSUM",
-     "yes_ask": 0.16
-    },
-    {
-     "ticker": "KXNEXTATLFED-30JAN01-PTKA",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXNEXTATLFED-30JAN01-DALT",
-     "yes_ask": 0.07
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXRTICKET-28NOV07",
    "title": "2028 Republican Presidential ticket",
    "outcomes": 26,
@@ -597,6 +539,43 @@
     {
      "ticker": "KXPUTINZELENSKYYLOCATION-28-AUT",
      "yes_ask": 0.04
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXNEXTATLFED-30JAN01",
+   "title": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
+   "outcomes": 5,
+   "total_cost": 0.6147,
+   "edge": 0.3853,
+   "titles": [
+    "Rebecca Patterson",
+    "Michael Faulkender",
+    "Marc Sumerlin",
+    "Paula Tkac",
+    "David Altig"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-RPAT",
+     "yes_ask": 0.1
+    },
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-MFAU",
+     "yes_ask": 0.2
+    },
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-MSUM",
+     "yes_ask": 0.18
+    },
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-PTKA",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXNEXTATLFED-30JAN01-DALT",
+     "yes_ask": 0.08
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -824,8 +803,8 @@
    "event": "KXPRESMATCHUP-28NOV07",
    "title": "2028 Presidential matchup",
    "outcomes": 30,
-   "total_cost": 0.6853,
-   "edge": 0.3147,
+   "total_cost": 0.6864,
+   "edge": 0.3136,
    "titles": [
     "Gavin Newsom v. JD Vance",
     "Gavin Newsom v. Marco Rubio",
@@ -882,7 +861,7 @@
     },
     {
      "ticker": "KXPRESMATCHUP-28NOV07-KHARMRUB",
-     "yes_ask": 0.019
+     "yes_ask": 0.018
     },
     {
      "ticker": "KXPRESMATCHUP-28NOV07-PBUTJVAN",
@@ -898,7 +877,7 @@
     },
     {
      "ticker": "KXPRESMATCHUP-28NOV07-ABESMRUB",
-     "yes_ask": 0.01
+     "yes_ask": 0.012
     },
     {
      "ticker": "KXPRESMATCHUP-28NOV07-JTALJVAN",
@@ -1685,38 +1664,6 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
-   "event": "KXPRESTAIWAN-28",
-   "title": "Taiwan presidential election winner?",
-   "outcomes": 4,
-   "total_cost": 0.9094,
-   "edge": 0.0906,
-   "titles": [
-    "William Lai",
-    "Hou Yu-ih",
-    "Terry Gou",
-    "Cheng Li-wun"
-   ],
-   "legs": [
-    {
-     "ticker": "KXPRESTAIWAN-28-WLAI",
-     "yes_ask": 0.76
-    },
-    {
-     "ticker": "KXPRESTAIWAN-28-HYUI",
-     "yes_ask": 0.068
-    },
-    {
-     "ticker": "KXPRESTAIWAN-28-TGOU",
-     "yes_ask": 0.01
-    },
-    {
-     "ticker": "KXPRESTAIWAN-28-CLIW",
-     "yes_ask": 0.05
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
    "event": "KXRPRESPRIMARY-28AS",
    "title": "American Samoa Republican presidential caucus winner?",
    "outcomes": 6,
@@ -1781,6 +1728,38 @@
     {
      "ticker": "KXPHILIPPINESSENATE-28-PDP",
      "yes_ask": 0.27
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
+   "event": "KXPRESTAIWAN-28",
+   "title": "Taiwan presidential election winner?",
+   "outcomes": 4,
+   "total_cost": 0.9287,
+   "edge": 0.0713,
+   "titles": [
+    "William Lai",
+    "Hou Yu-ih",
+    "Terry Gou",
+    "Cheng Li-wun"
+   ],
+   "legs": [
+    {
+     "ticker": "KXPRESTAIWAN-28-WLAI",
+     "yes_ask": 0.78
+    },
+    {
+     "ticker": "KXPRESTAIWAN-28-HYUI",
+     "yes_ask": 0.068
+    },
+    {
+     "ticker": "KXPRESTAIWAN-28-TGOU",
+     "yes_ask": 0.01
+    },
+    {
+     "ticker": "KXPRESTAIWAN-28-CLIW",
+     "yes_ask": 0.05
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -1982,8 +1961,8 @@
    "event": "KXRPRESPRIMARY-28DE",
    "title": "Delaware Republican presidential primary winner?",
    "outcomes": 6,
-   "total_cost": 0.9647,
-   "edge": 0.0353,
+   "total_cost": 0.9636,
+   "edge": 0.0364,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -2007,7 +1986,7 @@
     },
     {
      "ticker": "KXRPRESPRIMARY-28DE-TCAR",
-     "yes_ask": 0.031
+     "yes_ask": 0.03
     },
     {
      "ticker": "KXRPRESPRIMARY-28DE-TMAS",
@@ -2016,43 +1995,6 @@
     {
      "ticker": "KXRPRESPRIMARY-28DE-JMCE",
      "yes_ask": 0.081
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXNFLENDSTREAK-40NYJ",
-   "title": "New York J: To Break Playoff Drought",
-   "outcomes": 5,
-   "total_cost": 0.9694,
-   "edge": 0.0306,
-   "titles": [
-    "2026-27 season",
-    "2027-28 season",
-    "2028-29 season",
-    "2029-30 season",
-    "2030-31 season"
-   ],
-   "legs": [
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-2627",
-     "yes_ask": 0.04
-    },
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-2728",
-     "yes_ask": 0.31
-    },
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-2829",
-     "yes_ask": 0.27
-    },
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-2930",
-     "yes_ask": 0.17
-    },
-    {
-     "ticker": "KXNFLENDSTREAK-40NYJ-3031",
-     "yes_ask": 0.13
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -2147,6 +2089,43 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXNFLENDSTREAK-40NYJ",
+   "title": "New York J: To Break Playoff Drought",
+   "outcomes": 5,
+   "total_cost": 0.9797,
+   "edge": 0.0203,
+   "titles": [
+    "2026-27 season",
+    "2027-28 season",
+    "2028-29 season",
+    "2029-30 season",
+    "2030-31 season"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-2627",
+     "yes_ask": 0.04
+    },
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-2728",
+     "yes_ask": 0.32
+    },
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-2829",
+     "yes_ask": 0.27
+    },
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-2930",
+     "yes_ask": 0.17
+    },
+    {
+     "ticker": "KXNFLENDSTREAK-40NYJ-3031",
+     "yes_ask": 0.13
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXSOMALILANDHOUSE-28OCT07",
    "title": "Next Somaliland parliamentary election winner?",
    "outcomes": 3,
@@ -2177,8 +2156,8 @@
    "event": "KXRPRESPRIMARY-28OH",
    "title": "Ohio Republican presidential primary winner?",
    "outcomes": 6,
-   "total_cost": 0.9866,
-   "edge": 0.0134,
+   "total_cost": 0.9855,
+   "edge": 0.0145,
    "titles": [
     "J.D. Vance",
     "Marco Rubio",
@@ -2206,7 +2185,7 @@
     },
     {
      "ticker": "KXRPRESPRIMARY-28OH-TMAS",
-     "yes_ask": 0.06
+     "yes_ask": 0.059
     },
     {
      "ticker": "KXRPRESPRIMARY-28OH-JMCE",
@@ -2580,6 +2559,58 @@
    "verdict": "not proven \u2014 outcome list may be incomplete"
   },
   {
+   "event": "KXNEXTNATOSECGEN-99",
+   "title": "Who will be the next Secretary General of NATO?",
+   "outcomes": 8,
+   "total_cost": 1.0041,
+   "edge": -0.0041,
+   "titles": [
+    "Klaus Iohannis",
+    "Kaja Kallas",
+    "Ben Wallace",
+    "Mette Frederiksen",
+    "Ursula von der Leyen",
+    "Petr Pavel",
+    "Alexander Stubb",
+    "Keir Starmer"
+   ],
+   "legs": [
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-KIOH",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-KKAL",
+     "yes_ask": 0.16
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-BWAL",
+     "yes_ask": 0.02
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-MFRE",
+     "yes_ask": 0.31
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-ULEY",
+     "yes_ask": 0.05
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-PPAV",
+     "yes_ask": 0.07
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-ASTU",
+     "yes_ask": 0.13
+    },
+    {
+     "ticker": "KXNEXTNATOSECGEN-99-KSTA",
+     "yes_ask": 0.19
+    }
+   ],
+   "verdict": "not proven \u2014 outcome list may be incomplete"
+  },
+  {
    "event": "KXRPRESPRIMARY-28RI",
    "title": "Rhode Island Republican presidential primary winner?",
    "outcomes": 6,
@@ -2872,58 +2903,6 @@
     {
      "ticker": "KXRPRESPRIMARY-28AR-JMCE",
      "yes_ask": 0.061
-    }
-   ],
-   "verdict": "not proven \u2014 outcome list may be incomplete"
-  },
-  {
-   "event": "KXNEXTNATOSECGEN-99",
-   "title": "Who will be the next Secretary General of NATO?",
-   "outcomes": 8,
-   "total_cost": 1.0147,
-   "edge": -0.0147,
-   "titles": [
-    "Klaus Iohannis",
-    "Kaja Kallas",
-    "Ben Wallace",
-    "Mette Frederiksen",
-    "Ursula von der Leyen",
-    "Petr Pavel",
-    "Alexander Stubb",
-    "Keir Starmer"
-   ],
-   "legs": [
-    {
-     "ticker": "KXNEXTNATOSECGEN-99-KIOH",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXNEXTNATOSECGEN-99-KKAL",
-     "yes_ask": 0.16
-    },
-    {
-     "ticker": "KXNEXTNATOSECGEN-99-BWAL",
-     "yes_ask": 0.02
-    },
-    {
-     "ticker": "KXNEXTNATOSECGEN-99-MFRE",
-     "yes_ask": 0.31
-    },
-    {
-     "ticker": "KXNEXTNATOSECGEN-99-ULEY",
-     "yes_ask": 0.05
-    },
-    {
-     "ticker": "KXNEXTNATOSECGEN-99-PPAV",
-     "yes_ask": 0.08
-    },
-    {
-     "ticker": "KXNEXTNATOSECGEN-99-ASTU",
-     "yes_ask": 0.13
-    },
-    {
-     "ticker": "KXNEXTNATOSECGEN-99-KSTA",
-     "yes_ask": 0.19
     }
    ],
    "verdict": "not proven \u2014 outcome list may be incomplete"
@@ -3303,196 +3282,204 @@
  ],
  "crypto": [
   {
-   "coin": "LINK",
-   "buy_venue": "Gemini",
-   "buy_ask": 7.13946,
-   "sell_venue": "Coinbase",
-   "sell_bid": 7.146,
-   "gross_pct": 0.092,
-   "net_pct": -1.908,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
    "coin": "AVAX",
    "buy_venue": "Gemini",
-   "buy_ask": 5.336,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 5.3384,
-   "gross_pct": 0.045,
-   "net_pct": -1.955,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "DOGE",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 0.043525,
-   "sell_venue": "Coinbase",
-   "sell_bid": 0.04354,
-   "gross_pct": 0.034,
-   "net_pct": -1.966,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "ETH",
-   "buy_venue": "Gemini",
-   "buy_ask": 1539.9,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 1540.38,
-   "gross_pct": 0.031,
-   "net_pct": -1.969,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "BTC",
-   "buy_venue": "Kraken",
-   "buy_ask": 46933.4,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 46938.52,
-   "gross_pct": 0.011,
-   "net_pct": -1.989,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "XRP",
-   "buy_venue": "Bitstamp",
-   "buy_ask": 0.71894,
+   "buy_ask": 5.355,
    "sell_venue": "Kraken",
-   "sell_bid": 0.71894,
-   "gross_pct": 0.0,
-   "net_pct": -2.0,
+   "sell_bid": 5.358,
+   "gross_pct": 0.056,
+   "net_pct": -1.944,
    "venues": 4,
    "verdict": "not proven"
   },
   {
-   "coin": "DOT",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.5035,
+   "coin": "LINK",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 7.2023,
    "sell_venue": "Kraken",
-   "sell_bid": 0.5035,
-   "gross_pct": 0.0,
-   "net_pct": -2.0,
-   "venues": 4,
-   "verdict": "not proven"
-  },
-  {
-   "coin": "SOL",
-   "buy_venue": "Kraken",
-   "buy_ask": 57.78,
-   "sell_venue": "Bitstamp",
-   "sell_bid": 57.779,
-   "gross_pct": -0.002,
-   "net_pct": -2.002,
+   "sell_bid": 7.20548,
+   "gross_pct": 0.044,
+   "net_pct": -1.956,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "LTC",
    "buy_venue": "Kraken",
-   "buy_ask": 38.46,
+   "buy_ask": 38.9,
    "sell_venue": "Coinbase",
-   "sell_bid": 38.456,
-   "gross_pct": -0.01,
-   "net_pct": -2.01,
+   "sell_bid": 38.91,
+   "gross_pct": 0.026,
+   "net_pct": -1.974,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOGE",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.043962,
+   "sell_venue": "Coinbase",
+   "sell_bid": 0.04397,
+   "gross_pct": 0.018,
+   "net_pct": -1.982,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "ETH",
+   "buy_venue": "Coinbase",
+   "buy_ask": 1548.94,
+   "sell_venue": "Kraken",
+   "sell_bid": 1549.08,
+   "gross_pct": 0.009,
+   "net_pct": -1.991,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "SOL",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 58.175,
+   "sell_venue": "Kraken",
+   "sell_bid": 58.18,
+   "gross_pct": 0.009,
+   "net_pct": -1.991,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "BTC",
+   "buy_venue": "Bitstamp",
+   "buy_ask": 47252.72,
+   "sell_venue": "Kraken",
+   "sell_bid": 47255.3,
+   "gross_pct": 0.005,
+   "net_pct": -1.995,
+   "venues": 4,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "XRP",
+   "buy_venue": "Kraken",
+   "buy_ask": 0.72393,
+   "sell_venue": "Bitstamp",
+   "sell_bid": 0.72393,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
    "venues": 4,
    "verdict": "not proven"
   },
   {
    "coin": "ADA",
-   "buy_venue": "Coinbase",
-   "buy_ask": 0.1203,
+   "buy_venue": "Bitstamp",
+   "buy_ask": 0.12129,
    "sell_venue": "Coinbase",
-   "sell_bid": 0.12028,
-   "gross_pct": -0.017,
-   "net_pct": -2.017,
+   "sell_bid": 0.12129,
+   "gross_pct": 0.0,
+   "net_pct": -2.0,
    "venues": 3,
+   "verdict": "not proven"
+  },
+  {
+   "coin": "DOT",
+   "buy_venue": "Coinbase",
+   "buy_ask": 0.5085,
+   "sell_venue": "Kraken",
+   "sell_bid": 0.5084,
+   "gross_pct": -0.02,
+   "net_pct": -2.02,
+   "venues": 4,
    "verdict": "not proven"
   }
  ],
  "kalshi_board": [
   {
-   "title": "Keaton Wagler player threes escalator",
-   "yes_ask": 0.0127,
-   "no_ask": 0.99,
-   "total": 1.0043,
-   "ticker": "KXNBAESCALATOR3PT-27JAN01LACTOR-LACKWAGLER1",
-   "close": "2027-01-04T00:30:00Z"
-  },
-  {
-   "title": "Keaton Wagler player points escalator",
-   "yes_ask": 0.0221,
-   "no_ask": 0.98,
-   "total": 1.0051,
-   "ticker": "KXNBAESCALATORPTS-27JAN01LACTOR-LACKWAGLER1",
-   "close": "2027-01-04T00:30:00Z"
-  },
-  {
    "title": "Brandon Ingram player threes escalator",
-   "yes_ask": 0.0166,
+   "yes_ask": 0.0101,
    "no_ask": 0.99,
-   "total": 1.0085,
+   "total": 1.0015,
    "ticker": "KXNBAESCALATOR3PT-27JAN01LACTOR-LACBINGRAM7",
    "close": "2027-01-04T00:30:00Z"
   },
   {
    "title": "Kevin Durant player threes escalator",
-   "yes_ask": 0.0228,
-   "no_ask": 0.9865,
-   "total": 1.0119,
+   "yes_ask": 0.0103,
+   "no_ask": 0.99,
+   "total": 1.0018,
    "ticker": "KXNBAESCALATOR3PT-27JAN01DALHOU-HOUKDURANT7",
    "close": "2027-01-04T01:30:00Z"
   },
   {
-   "title": "Will the temp in New York City be above 31.99\u00b0 on Jan 1, 2027 at 9pm EST? \u2014 32\u00b0 or above",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXTEMPNYCHS-27JAN0121-T31.99",
-   "close": "2027-01-02T02:00:00Z"
-  },
-  {
-   "title": "Full Game: Over 100.5 points scored",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXNCAAWBTOTAL-27JAN01VALPBRAD-101",
-   "close": "2027-01-04T00:00:00Z"
-  },
-  {
-   "title": "Jamal Shead: 20+ points",
-   "yes_ask": 0.02,
+   "title": "LeBron James player threes escalator",
+   "yes_ask": 0.0109,
    "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBAPTS-27JAN01LACTOR-TORJSHEAD1-20",
+   "total": 1.0024,
+   "ticker": "KXNBAESCALATOR3PT-27JAN01PHIMIL-PHILJAMES23",
+   "close": "2027-01-04T01:00:00Z"
+  },
+  {
+   "title": "Desmond Bane player points escalator",
+   "yes_ask": 0.0309,
+   "no_ask": 0.97,
+   "total": 1.0051,
+   "ticker": "KXNBAESCALATORPTS-27JAN01ORLDET-ORLDBANE3",
    "close": "2027-01-04T00:30:00Z"
   },
   {
-   "title": "Ville Koivunen: 2+ assists",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLAST-27JAN01MINPIT-PITVKOIVUNEN41-2",
-   "close": "2027-01-03T23:00:00Z"
-  },
-  {
-   "title": "Keaton Wagler: 8+ assists",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBAAST-27JAN01LACTOR-LACKWAGLER1-8",
+   "title": "Brandon Ingram player points escalator",
+   "yes_ask": 0.025,
+   "no_ask": 0.9799,
+   "total": 1.0081,
+   "ticker": "KXNBAESCALATORPTS-27JAN01LACTOR-LACBINGRAM7",
    "close": "2027-01-04T00:30:00Z"
   },
   {
-   "title": "Baylor Scheierman: Points leader",
+   "title": "Will the temp in Coastal Los Angeles be above 55.99\u00b0 on Jan 1, 2027 at 10pm EST? \u2014 56\u00b0 or above",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
-   "ticker": "KXNBAPTSLEADER-27JAN01BOSUTA-BOSBSCHEIERMAN55",
-   "close": "2027-01-04T02:30:00Z"
+   "ticker": "KXTEMPLAXHS-27JAN0122-T55.99",
+   "close": "2027-01-02T03:00:00Z"
+  },
+  {
+   "title": "Anfernee Simons: 20+ points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBAPTS-27JAN01PHIMIL-PHIASIMONS5-20",
+   "close": "2027-01-04T01:00:00Z"
+  },
+  {
+   "title": "Jamal Shead: 4+ threes",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBA3PT-27JAN01LACTOR-TORJSHEAD1-4",
+   "close": "2027-01-04T00:30:00Z"
+  },
+  {
+   "title": "Jamal Shead: 6+ rebounds",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBAREB-27JAN01LACTOR-TORJSHEAD1-6",
+   "close": "2027-01-04T00:30:00Z"
+  },
+  {
+   "title": "Immanuel Quickley: 25+ points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBAPTS-27JAN01LACTOR-TORIQUICKLEY5-25",
+   "close": "2027-01-04T00:30:00Z"
+  },
+  {
+   "title": "Brayden Burries: 25+ points",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXNBAPTS-27JAN01PHIMIL-MILBBURRIES0-25",
+   "close": "2027-01-04T01:00:00Z"
   },
   {
    "title": "Keaton Wagler: Double Double",
@@ -3503,44 +3490,12 @@
    "close": "2027-01-04T00:30:00Z"
   },
   {
-   "title": "Keaton Wagler: 25+ points",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNBAPTS-27JAN01LACTOR-LACKWAGLER1-25",
-   "close": "2027-01-04T00:30:00Z"
-  },
-  {
-   "title": "Hayden Large: 1st Touchdown",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNFLFIRSTTD-27JAN03DETCHI-CHIHLARGE43",
-   "close": "2027-01-05T21:25:00Z"
-  },
-  {
    "title": "Final score Draw 2-2?",
    "yes_ask": 0.02,
    "no_ask": 0.99,
    "total": 1.0121,
    "ticker": "KXLALIGASCORE-27JAN03RMAGET-RMA2GET2",
    "close": "2027-01-05T21:15:00Z"
-  },
-  {
-   "title": "Will Trump's RCP approval average be below 37.6 on Jan 2, 2027? \u2014 Below 37.6%",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXTRUMPAPPROVE-27JAN02-U37.6",
-   "close": "2027-01-02T17:59:00Z"
-  },
-  {
-   "title": "Will Trump's RCP approval average be exactly 37.6 on Jan 2, 2027? \u2014 37.6%",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXTRUMPAPPROVE-27JAN02-E37.6",
-   "close": "2027-01-02T17:59:00Z"
   },
   {
    "title": "Will Trump's RCP approval average be above 38.2 on Jan 2, 2027? \u2014 Above 38.2%",
@@ -3557,46 +3512,6 @@
    "total": 1.0121,
    "ticker": "KXNFLTD-27JAN03PITTEN-TENDBELLINGER82-2",
    "close": "2027-01-05T18:00:00Z"
-  },
-  {
-   "title": "Sidney Crosby: 2+ goals",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLGOAL-27JAN01MINPIT-PITSCROSBY87-2",
-   "close": "2027-01-03T23:00:00Z"
-  },
-  {
-   "title": "Ryan Hartman: 2+ goals",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLGOAL-27JAN01MINPIT-MINRHARTMAN38-2",
-   "close": "2027-01-03T23:00:00Z"
-  },
-  {
-   "title": "Matt Boldy: 3+ goals",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLGOAL-27JAN01MINPIT-MINMBOLDY12-3",
-   "close": "2027-01-03T23:00:00Z"
-  },
-  {
-   "title": "Blake Coleman: 2+ goals",
-   "yes_ask": 0.02,
-   "no_ask": 0.99,
-   "total": 1.0121,
-   "ticker": "KXNHLGOAL-27JAN01MINPIT-MINBCOLEMAN20-2",
-   "close": "2027-01-03T23:00:00Z"
-  },
-  {
-   "title": "Will Diesel Price on January 2, 2027 be above $4.830?",
-   "yes_ask": 0.99,
-   "no_ask": 0.02,
-   "total": 1.0121,
-   "ticker": "KXDIESELD-27JAN02-T4.830",
-   "close": "2027-01-02T04:59:00Z"
   },
   {
    "title": "Will average **gas prices** be above $3.3450?",
@@ -3653,6 +3568,70 @@
    "total": 1.0121,
    "ticker": "KXHIGHCHI-27JAN02-B44.5",
    "close": "2027-01-03T05:59:00Z"
+  },
+  {
+   "title": "Will the minimum temperature be <45\u00b0 on Jan 2, 2027? \u2014 44\u00b0 or below",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXLOWTPHX-27JAN02-T45",
+   "close": "2027-01-03T06:59:00Z"
+  },
+  {
+   "title": "Bitcoin price range on Jan 8, 2027? \u2014 $41,500 to 41,999.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-27JAN0817-B41750",
+   "close": "2027-01-08T22:00:00Z"
+  },
+  {
+   "title": "Bitcoin price on Jan 8, 2027? \u2014 $36,500 or above",
+   "yes_ask": 0.99,
+   "no_ask": 0.02,
+   "total": 1.0121,
+   "ticker": "KXBTCD-27JAN0817-T36499.99",
+   "close": "2027-01-08T22:00:00Z"
+  },
+  {
+   "title": "Ethereum price at Jan 2, 2027 at 5pm EST? \u2014 $1,400 to 1,439.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXETH-27JAN0217-B1420",
+   "close": "2027-01-02T22:00:00Z"
+  },
+  {
+   "title": "Bitcoin price range on Jan 2, 2027? \u2014 $49,250 to 49,499.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-27JAN0217-B49375",
+   "close": "2027-01-02T22:00:00Z"
+  },
+  {
+   "title": "Bitcoin price range on Jan 2, 2027? \u2014 $44,750 to 44,999.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-27JAN0217-B44875",
+   "close": "2027-01-02T22:00:00Z"
+  },
+  {
+   "title": "Bitcoin price range on Jan 2, 2027? \u2014 $44,500 to 44,749.99",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTC-27JAN0217-B44625",
+   "close": "2027-01-02T22:00:00Z"
+  },
+  {
+   "title": "Bitcoin price on Jan 2, 2027? \u2014 $50,500 or above",
+   "yes_ask": 0.02,
+   "no_ask": 0.99,
+   "total": 1.0121,
+   "ticker": "KXBTCD-27JAN0217-T50499.99",
+   "close": "2027-01-02T22:00:00Z"
   }
  ],
  "paper": {
